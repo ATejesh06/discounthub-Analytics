@@ -1,0 +1,1351 @@
+product_id,product_name,category,gender,brand,retailer,original_price,selling_price,discount_percentage,season,rating,stock
+P0001,ModeLane Women Kurti 001,Kurti,Women,ModeLane,FashionHub,2823.0,1270.35,55.0,All Season,4.3,108
+P0001,ModeLane Women Kurti 001,Kurti,Women,ModeLane,MegaWear,2823.0,1242.12,56.0,All Season,4.3,77
+P0001,ModeLane Women Kurti 001,Kurti,Women,ModeLane,TrendCart,2823.0,2456.01,13.0,All Season,4.3,126
+P0002,StyleWorks Men Shirt 002,Shirt,Men,StyleWorks,TrendCart,5588.0,4973.32,11.0,All Season,4.6,83
+P0002,StyleWorks Men Shirt 002,Shirt,Men,StyleWorks,StyleMart,5588.0,2067.56,63.0,All Season,4.6,9
+P0002,StyleWorks Men Shirt 002,Shirt,Men,StyleWorks,MegaWear,5588.0,2179.32,61.0,All Season,4.6,124
+P0003,TrendStreet Women Dress 003,Dress,Women,TrendStreet,FashionHub,4321.0,3586.43,17.0,Winter,4.9,54
+P0003,TrendStreet Women Dress 003,Dress,Women,TrendStreet,MegaWear,4321.0,2808.65,35.0,Winter,4.9,75
+P0003,TrendStreet Women Dress 003,Dress,Women,TrendStreet,TrendCart,4321.0,4018.53,7.0,Winter,4.9,82
+P0004,ClassicFit Women Dress 004,Dress,Women,ClassicFit,MegaWear,4569.0,1964.67,57.0,Winter,3.5,28
+P0004,ClassicFit Women Dress 004,Dress,Women,ClassicFit,TrendCart,4569.0,2969.85,35.0,Winter,3.5,19
+P0004,ClassicFit Women Dress 004,Dress,Women,ClassicFit,StyleMart,4569.0,2284.5,50.0,Winter,3.5,71
+P0005,BlueOak Men Shirt 005,Shirt,Men,BlueOak,FashionHub,5664.0,2322.24,59.0,Winter,4.6,65
+P0005,BlueOak Men Shirt 005,Shirt,Men,BlueOak,MegaWear,5664.0,2378.88,58.0,Winter,4.6,127
+P0005,BlueOak Men Shirt 005,Shirt,Men,BlueOak,StyleMart,5664.0,3964.8,30.0,Winter,4.6,135
+P0006,BlueOak Women Top 006,Top,Women,BlueOak,FashionHub,1181.0,755.84,36.0,All Season,2.8,106
+P0006,BlueOak Women Top 006,Top,Women,BlueOak,MegaWear,1181.0,909.37,23.0,All Season,2.8,117
+P0006,BlueOak Women Top 006,Top,Women,BlueOak,TrendCart,1181.0,696.79,41.0,All Season,2.8,69
+P0007,StyleWorks Women Dress 007,Dress,Women,StyleWorks,TrendCart,1773.0,797.85,55.0,Summer,4.3,86
+P0007,StyleWorks Women Dress 007,Dress,Women,StyleWorks,StyleMart,1773.0,957.42,46.0,Summer,4.3,85
+P0007,StyleWorks Women Dress 007,Dress,Women,StyleWorks,MegaWear,1773.0,1046.07,41.0,Summer,4.3,13
+P0008,BlueOak Men Shirt 008,Shirt,Men,BlueOak,FashionHub,571.0,531.03,7.0,Winter,3.3,35
+P0008,BlueOak Men Shirt 008,Shirt,Men,BlueOak,MegaWear,571.0,234.11,59.0,Winter,3.3,8
+P0008,BlueOak Men Shirt 008,Shirt,Men,BlueOak,StyleMart,571.0,222.69,61.0,Winter,3.3,42
+P0009,BlueOak Men Shirt 009,Shirt,Men,BlueOak,TrendCart,1106.0,464.52,58.0,Monsoon,4.5,48
+P0009,BlueOak Men Shirt 009,Shirt,Men,BlueOak,StyleMart,1106.0,929.04,16.0,Monsoon,4.5,50
+P0009,BlueOak Men Shirt 009,Shirt,Men,BlueOak,MegaWear,1106.0,1039.64,6.0,Monsoon,4.5,16
+P0010,BlueOak Women Dress 010,Dress,Women,BlueOak,FashionHub,2985.0,1880.55,37.0,Monsoon,3.9,67
+P0010,BlueOak Women Dress 010,Dress,Women,BlueOak,TrendCart,2985.0,2537.25,15.0,Monsoon,3.9,57
+P0010,BlueOak Women Dress 010,Dress,Women,BlueOak,MegaWear,2985.0,2388.0,20.0,Monsoon,3.9,45
+P0011,CottonCraft Women Kurti 011,Kurti,Women,CottonCraft,MegaWear,5773.0,2828.77,51.0,Summer,3.1,69
+P0011,CottonCraft Women Kurti 011,Kurti,Women,CottonCraft,FashionHub,5773.0,4502.94,22.0,Summer,3.1,115
+P0011,CottonCraft Women Kurti 011,Kurti,Women,CottonCraft,StyleMart,5773.0,1847.36,68.0,Summer,3.1,39
+P0012,TrendStreet Women Kurti 012,Kurti,Women,TrendStreet,StyleMart,2915.0,1428.35,51.0,Monsoon,3.0,30
+P0012,TrendStreet Women Kurti 012,Kurti,Women,TrendStreet,TrendCart,2915.0,1399.2,52.0,Monsoon,3.0,46
+P0012,TrendStreet Women Kurti 012,Kurti,Women,TrendStreet,FashionHub,2915.0,1224.3,58.0,Monsoon,3.0,87
+P0013,NovaWear Men Shirt 013,Shirt,Men,NovaWear,TrendCart,508.0,289.56,43.0,All Season,4.4,14
+P0013,NovaWear Men Shirt 013,Shirt,Men,NovaWear,StyleMart,508.0,269.24,47.0,All Season,4.4,94
+P0013,NovaWear Men Shirt 013,Shirt,Men,NovaWear,MegaWear,508.0,457.2,10.0,All Season,4.4,114
+P0014,StyleWorks Men Shirt 014,Shirt,Men,StyleWorks,TrendCart,3165.0,1360.95,57.0,Summer,3.1,25
+P0014,StyleWorks Men Shirt 014,Shirt,Men,StyleWorks,MegaWear,3165.0,2405.4,24.0,Summer,3.1,139
+P0014,StyleWorks Men Shirt 014,Shirt,Men,StyleWorks,FashionHub,3165.0,949.5,70.0,Summer,3.1,87
+P0015,Everyday Co. Men Jacket 015,Jacket,Men,Everyday Co.,StyleMart,2049.0,1844.1,10.0,Summer,4.9,41
+P0015,Everyday Co. Men Jacket 015,Jacket,Men,Everyday Co.,FashionHub,2049.0,1290.87,37.0,Summer,4.9,101
+P0015,Everyday Co. Men Jacket 015,Jacket,Men,Everyday Co.,TrendCart,2049.0,1290.87,37.0,Summer,4.9,66
+P0016,Everyday Co. Women Handbag 016,Handbag,Women,Everyday Co.,StyleMart,3050.0,2348.5,23.0,All Season,3.5,3
+P0016,Everyday Co. Women Handbag 016,Handbag,Women,Everyday Co.,FashionHub,3050.0,2165.5,29.0,All Season,3.5,124
+P0016,Everyday Co. Women Handbag 016,Handbag,Women,Everyday Co.,MegaWear,3050.0,2897.5,5.0,All Season,3.5,135
+P0017,Everyday Co. Men Jeans 017,Jeans,Men,Everyday Co.,FashionHub,2166.0,1039.68,52.0,Summer,4.3,141
+P0017,Everyday Co. Men Jeans 017,Jeans,Men,Everyday Co.,TrendCart,2166.0,974.7,55.0,Summer,4.3,48
+P0017,Everyday Co. Men Jeans 017,Jeans,Men,Everyday Co.,MegaWear,2166.0,1906.08,12.0,Summer,4.3,92
+P0018,NorthPeak Men Sneakers 018,Sneakers,Men,NorthPeak,StyleMart,608.0,194.56,68.0,Summer,3.6,47
+P0018,NorthPeak Men Sneakers 018,Sneakers,Men,NorthPeak,TrendCart,608.0,498.56,18.0,Summer,3.6,143
+P0018,NorthPeak Men Sneakers 018,Sneakers,Men,NorthPeak,FashionHub,608.0,328.32,46.0,Summer,3.6,43
+P0019,NorthPeak Women Handbag 019,Handbag,Women,NorthPeak,StyleMart,5950.0,1785.0,70.0,All Season,3.2,22
+P0019,NorthPeak Women Handbag 019,Handbag,Women,NorthPeak,TrendCart,5950.0,2201.5,63.0,All Season,3.2,13
+P0019,NorthPeak Women Handbag 019,Handbag,Women,NorthPeak,FashionHub,5950.0,2737.0,54.0,All Season,3.2,127
+P0020,StyleWorks Kids Jacket 020,Jacket,Kids,StyleWorks,MegaWear,3304.0,1222.48,63.0,Winter,4.5,14
+P0020,StyleWorks Kids Jacket 020,Jacket,Kids,StyleWorks,FashionHub,3304.0,1552.88,53.0,Winter,4.5,112
+P0020,StyleWorks Kids Jacket 020,Jacket,Kids,StyleWorks,StyleMart,3304.0,2312.8,30.0,Winter,4.5,39
+P0021,NorthPeak Kids Jacket 021,Jacket,Kids,NorthPeak,FashionHub,577.0,323.12,44.0,Summer,4.6,108
+P0021,NorthPeak Kids Jacket 021,Jacket,Kids,NorthPeak,MegaWear,577.0,219.26,62.0,Summer,4.6,6
+P0021,NorthPeak Kids Jacket 021,Jacket,Kids,NorthPeak,StyleMart,577.0,478.91,17.0,Summer,4.6,42
+P0022,CottonCraft Women Top 022,Top,Women,CottonCraft,MegaWear,5841.0,4497.57,23.0,Winter,3.1,19
+P0022,CottonCraft Women Top 022,Top,Women,CottonCraft,FashionHub,5841.0,5490.54,6.0,Winter,3.1,102
+P0022,CottonCraft Women Top 022,Top,Women,CottonCraft,StyleMart,5841.0,1869.12,68.0,Winter,3.1,18
+P0023,BlueOak Women Handbag 023,Handbag,Women,BlueOak,MegaWear,4689.0,2203.83,53.0,Monsoon,3.2,124
+P0023,BlueOak Women Handbag 023,Handbag,Women,BlueOak,StyleMart,4689.0,4079.43,13.0,Monsoon,3.2,65
+P0023,BlueOak Women Handbag 023,Handbag,Women,BlueOak,FashionHub,4689.0,4079.43,13.0,Monsoon,3.2,85
+P0024,ClassicFit Women Handbag 024,Handbag,Women,ClassicFit,TrendCart,2084.0,666.88,68.0,Summer,4.3,139
+P0024,ClassicFit Women Handbag 024,Handbag,Women,ClassicFit,FashionHub,2084.0,1312.92,37.0,Summer,4.3,3
+P0024,ClassicFit Women Handbag 024,Handbag,Women,ClassicFit,MegaWear,2084.0,1167.04,44.0,Summer,4.3,83
+P0025,StyleWorks Women Handbag 025,Handbag,Women,StyleWorks,TrendCart,4449.0,1512.66,66.0,Summer,3.7,111
+P0025,StyleWorks Women Handbag 025,Handbag,Women,StyleWorks,FashionHub,4449.0,1868.58,58.0,Summer,3.7,65
+P0025,StyleWorks Women Handbag 025,Handbag,Women,StyleWorks,MegaWear,4449.0,2891.85,35.0,Summer,3.7,95
+P0026,BlueOak Men Jacket 026,Jacket,Men,BlueOak,StyleMart,1010.0,454.5,55.0,Winter,4.6,91
+P0026,BlueOak Men Jacket 026,Jacket,Men,BlueOak,FashionHub,1010.0,343.4,66.0,Winter,4.6,131
+P0026,BlueOak Men Jacket 026,Jacket,Men,BlueOak,MegaWear,1010.0,464.6,54.0,Winter,4.6,91
+P0027,CottonCraft Women Dress 027,Dress,Women,CottonCraft,StyleMart,5587.0,4413.73,21.0,Winter,4.2,40
+P0027,CottonCraft Women Dress 027,Dress,Women,CottonCraft,TrendCart,5587.0,4469.6,20.0,Winter,4.2,150
+P0027,CottonCraft Women Dress 027,Dress,Women,CottonCraft,MegaWear,5587.0,2570.02,54.0,Winter,4.2,126
+P0028,NovaWear Men Sneakers 028,Sneakers,Men,NovaWear,FashionHub,771.0,269.85,65.0,Winter,3.1,21
+P0028,NovaWear Men Sneakers 028,Sneakers,Men,NovaWear,TrendCart,771.0,269.85,65.0,Winter,3.1,139
+P0028,NovaWear Men Sneakers 028,Sneakers,Men,NovaWear,StyleMart,771.0,431.76,44.0,Winter,3.1,24
+P0029,StyleWorks Men Shirt 029,Shirt,Men,StyleWorks,TrendCart,2950.0,2714.0,8.0,Summer,2.8,64
+P0029,StyleWorks Men Shirt 029,Shirt,Men,StyleWorks,FashionHub,2950.0,1652.0,44.0,Summer,2.8,77
+P0029,StyleWorks Men Shirt 029,Shirt,Men,StyleWorks,StyleMart,2950.0,1504.5,49.0,Summer,2.8,121
+P0030,ClassicFit Men Jeans 030,Jeans,Men,ClassicFit,FashionHub,3224.0,1192.88,63.0,Monsoon,4.7,35
+P0030,ClassicFit Men Jeans 030,Jeans,Men,ClassicFit,StyleMart,3224.0,2579.2,20.0,Monsoon,4.7,37
+P0030,ClassicFit Men Jeans 030,Jeans,Men,ClassicFit,MegaWear,3224.0,1708.72,47.0,Monsoon,4.7,86
+P0031,UrbanThread Women Top 031,Top,Women,UrbanThread,FashionHub,438.0,402.96,8.0,Winter,4.0,61
+P0031,UrbanThread Women Top 031,Top,Women,UrbanThread,StyleMart,438.0,148.92,66.0,Winter,4.0,104
+P0031,UrbanThread Women Top 031,Top,Women,UrbanThread,TrendCart,438.0,389.82,11.0,Winter,4.0,126
+P0032,NorthPeak Kids Jacket 032,Jacket,Kids,NorthPeak,StyleMart,5884.0,2765.48,53.0,Winter,4.5,20
+P0032,NorthPeak Kids Jacket 032,Jacket,Kids,NorthPeak,TrendCart,5884.0,2412.44,59.0,Winter,4.5,80
+P0032,NorthPeak Kids Jacket 032,Jacket,Kids,NorthPeak,MegaWear,5884.0,4354.16,26.0,Winter,4.5,77
+P0033,ModeLane Kids Jacket 033,Jacket,Kids,ModeLane,MegaWear,4790.0,3065.6,36.0,Winter,4.2,24
+P0033,ModeLane Kids Jacket 033,Jacket,Kids,ModeLane,TrendCart,4790.0,3257.2,32.0,Winter,4.2,91
+P0033,ModeLane Kids Jacket 033,Jacket,Kids,ModeLane,FashionHub,4790.0,3832.0,20.0,Winter,4.2,51
+P0034,TrendStreet Men Jeans 034,Jeans,Men,TrendStreet,FashionHub,2232.0,1138.32,49.0,Winter,4.3,138
+P0034,TrendStreet Men Jeans 034,Jeans,Men,TrendStreet,MegaWear,2232.0,870.48,61.0,Winter,4.3,72
+P0034,TrendStreet Men Jeans 034,Jeans,Men,TrendStreet,StyleMart,2232.0,1004.4,55.0,Winter,4.3,49
+P0035,NovaWear Women Handbag 035,Handbag,Women,NovaWear,TrendCart,3138.0,2384.88,24.0,Monsoon,4.6,26
+P0035,NovaWear Women Handbag 035,Handbag,Women,NovaWear,StyleMart,3138.0,1474.86,53.0,Monsoon,4.6,5
+P0035,NovaWear Women Handbag 035,Handbag,Women,NovaWear,MegaWear,3138.0,2573.16,18.0,Monsoon,4.6,90
+P0036,ClassicFit Kids Shoes 036,Shoes,Kids,ClassicFit,TrendCart,1138.0,694.18,39.0,All Season,3.0,141
+P0036,ClassicFit Kids Shoes 036,Shoes,Kids,ClassicFit,StyleMart,1138.0,546.24,52.0,All Season,3.0,20
+P0036,ClassicFit Kids Shoes 036,Shoes,Kids,ClassicFit,MegaWear,1138.0,364.16,68.0,All Season,3.0,144
+P0037,Everyday Co. Kids Dress 037,Dress,Kids,Everyday Co.,FashionHub,2892.0,1648.44,43.0,All Season,4.5,7
+P0037,Everyday Co. Kids Dress 037,Dress,Kids,Everyday Co.,MegaWear,2892.0,2573.88,11.0,All Season,4.5,78
+P0037,Everyday Co. Kids Dress 037,Dress,Kids,Everyday Co.,StyleMart,2892.0,1590.6,45.0,All Season,4.5,25
+P0038,UrbanThread Women Dress 038,Dress,Women,UrbanThread,FashionHub,3604.0,2198.44,39.0,Winter,3.9,74
+P0038,UrbanThread Women Dress 038,Dress,Women,UrbanThread,MegaWear,3604.0,2883.2,20.0,Winter,3.9,90
+P0038,UrbanThread Women Dress 038,Dress,Women,UrbanThread,TrendCart,3604.0,3099.44,14.0,Winter,3.9,140
+P0039,StyleWorks Men Jacket 039,Jacket,Men,StyleWorks,MegaWear,4437.0,2262.87,49.0,Summer,4.2,110
+P0039,StyleWorks Men Jacket 039,Jacket,Men,StyleWorks,StyleMart,4437.0,3239.01,27.0,Summer,4.2,111
+P0039,StyleWorks Men Jacket 039,Jacket,Men,StyleWorks,TrendCart,4437.0,1597.32,64.0,Summer,4.2,123
+P0040,TrendStreet Men Jacket 040,Jacket,Men,TrendStreet,TrendCart,2438.0,1438.42,41.0,Monsoon,3.1,66
+P0040,TrendStreet Men Jacket 040,Jacket,Men,TrendStreet,MegaWear,2438.0,1145.86,53.0,Monsoon,3.1,57
+P0040,TrendStreet Men Jacket 040,Jacket,Men,TrendStreet,FashionHub,2438.0,2121.06,13.0,Monsoon,3.1,110
+P0041,ClassicFit Women Handbag 041,Handbag,Women,ClassicFit,StyleMart,2419.0,1161.12,52.0,All Season,3.9,127
+P0041,ClassicFit Women Handbag 041,Handbag,Women,ClassicFit,FashionHub,2419.0,798.27,67.0,All Season,3.9,63
+P0041,ClassicFit Women Handbag 041,Handbag,Women,ClassicFit,MegaWear,2419.0,2128.72,12.0,All Season,3.9,40
+P0042,StyleWorks Women Handbag 042,Handbag,Women,StyleWorks,MegaWear,1081.0,518.88,52.0,Winter,4.3,124
+P0042,StyleWorks Women Handbag 042,Handbag,Women,StyleWorks,FashionHub,1081.0,724.27,33.0,Winter,4.3,44
+P0042,StyleWorks Women Handbag 042,Handbag,Women,StyleWorks,StyleMart,1081.0,345.92,68.0,Winter,4.3,69
+P0043,CottonCraft Women Dress 043,Dress,Women,CottonCraft,FashionHub,3286.0,1215.82,63.0,All Season,4.5,103
+P0043,CottonCraft Women Dress 043,Dress,Women,CottonCraft,StyleMart,3286.0,2530.22,23.0,All Season,4.5,117
+P0043,CottonCraft Women Dress 043,Dress,Women,CottonCraft,TrendCart,3286.0,1314.4,60.0,All Season,4.5,6
+P0044,UrbanThread Kids T-Shirt 044,T-Shirt,Kids,UrbanThread,MegaWear,4126.0,3259.54,21.0,Summer,3.0,36
+P0044,UrbanThread Kids T-Shirt 044,T-Shirt,Kids,UrbanThread,StyleMart,4126.0,2723.16,34.0,Summer,3.0,21
+P0044,UrbanThread Kids T-Shirt 044,T-Shirt,Kids,UrbanThread,TrendCart,4126.0,1609.14,61.0,Summer,3.0,117
+P0045,ClassicFit Men T-Shirt 045,T-Shirt,Men,ClassicFit,TrendCart,2016.0,1128.96,44.0,Monsoon,2.9,147
+P0045,ClassicFit Men T-Shirt 045,T-Shirt,Men,ClassicFit,MegaWear,2016.0,866.88,57.0,Monsoon,2.9,145
+P0045,ClassicFit Men T-Shirt 045,T-Shirt,Men,ClassicFit,FashionHub,2016.0,1612.8,20.0,Monsoon,2.9,43
+P0046,BlueOak Men Sneakers 046,Sneakers,Men,BlueOak,StyleMart,4884.0,3223.44,34.0,All Season,4.5,6
+P0046,BlueOak Men Sneakers 046,Sneakers,Men,BlueOak,MegaWear,4884.0,3174.6,35.0,All Season,4.5,30
+P0046,BlueOak Men Sneakers 046,Sneakers,Men,BlueOak,TrendCart,4884.0,4297.92,12.0,All Season,4.5,18
+P0047,TrendStreet Women Jeans 047,Jeans,Women,TrendStreet,MegaWear,3469.0,2879.27,17.0,Monsoon,4.7,2
+P0047,TrendStreet Women Jeans 047,Jeans,Women,TrendStreet,FashionHub,3469.0,2705.82,22.0,Monsoon,4.7,15
+P0047,TrendStreet Women Jeans 047,Jeans,Women,TrendStreet,TrendCart,3469.0,1699.81,51.0,Monsoon,4.7,78
+P0048,Everyday Co. Women Handbag 048,Handbag,Women,Everyday Co.,StyleMart,704.0,478.72,32.0,Summer,2.9,26
+P0048,Everyday Co. Women Handbag 048,Handbag,Women,Everyday Co.,TrendCart,704.0,499.84,29.0,Summer,2.9,13
+P0048,Everyday Co. Women Handbag 048,Handbag,Women,Everyday Co.,FashionHub,704.0,316.8,55.0,Summer,2.9,27
+P0049,ModeLane Kids Dress 049,Dress,Kids,ModeLane,MegaWear,3439.0,1134.87,67.0,All Season,4.2,81
+P0049,ModeLane Kids Dress 049,Dress,Kids,ModeLane,TrendCart,3439.0,2613.64,24.0,All Season,4.2,63
+P0049,ModeLane Kids Dress 049,Dress,Kids,ModeLane,StyleMart,3439.0,1960.23,43.0,All Season,4.2,81
+P0050,ModeLane Women Kurti 050,Kurti,Women,ModeLane,MegaWear,5666.0,4929.42,13.0,Summer,3.9,18
+P0050,ModeLane Women Kurti 050,Kurti,Women,ModeLane,FashionHub,5666.0,1756.46,69.0,Summer,3.9,20
+P0050,ModeLane Women Kurti 050,Kurti,Women,ModeLane,StyleMart,5666.0,1869.78,67.0,Summer,3.9,41
+P0051,ModeLane Men Jacket 051,Jacket,Men,ModeLane,StyleMart,4798.0,3886.38,19.0,Monsoon,4.2,143
+P0051,ModeLane Men Jacket 051,Jacket,Men,ModeLane,FashionHub,4798.0,2734.86,43.0,Monsoon,4.2,90
+P0051,ModeLane Men Jacket 051,Jacket,Men,ModeLane,MegaWear,4798.0,3598.5,25.0,Monsoon,4.2,138
+P0052,ModeLane Women Dress 052,Dress,Women,ModeLane,FashionHub,3054.0,1801.86,41.0,Summer,4.1,97
+P0052,ModeLane Women Dress 052,Dress,Women,ModeLane,MegaWear,3054.0,1740.78,43.0,Summer,4.1,98
+P0052,ModeLane Women Dress 052,Dress,Women,ModeLane,StyleMart,3054.0,1679.7,45.0,Summer,4.1,47
+P0053,Everyday Co. Women Top 053,Top,Women,Everyday Co.,StyleMart,1502.0,705.94,53.0,Winter,4.2,84
+P0053,Everyday Co. Women Top 053,Top,Women,Everyday Co.,TrendCart,1502.0,555.74,63.0,Winter,4.2,19
+P0053,Everyday Co. Women Top 053,Top,Women,Everyday Co.,MegaWear,1502.0,525.7,65.0,Winter,4.2,128
+P0054,NorthPeak Women Jeans 054,Jeans,Women,NorthPeak,StyleMart,4878.0,4487.76,8.0,Summer,4.6,10
+P0054,NorthPeak Women Jeans 054,Jeans,Women,NorthPeak,TrendCart,4878.0,1853.64,62.0,Summer,4.6,127
+P0054,NorthPeak Women Jeans 054,Jeans,Women,NorthPeak,FashionHub,4878.0,1999.98,59.0,Summer,4.6,8
+P0055,CottonCraft Men Shirt 055,Shirt,Men,CottonCraft,MegaWear,3129.0,1282.89,59.0,Summer,3.5,106
+P0055,CottonCraft Men Shirt 055,Shirt,Men,CottonCraft,TrendCart,3129.0,1220.31,61.0,Summer,3.5,62
+P0055,CottonCraft Men Shirt 055,Shirt,Men,CottonCraft,FashionHub,3129.0,2221.59,29.0,Summer,3.5,107
+P0056,BlueOak Women Dress 056,Dress,Women,BlueOak,FashionHub,1069.0,716.23,33.0,Monsoon,4.9,46
+P0056,BlueOak Women Dress 056,Dress,Women,BlueOak,TrendCart,1069.0,481.05,55.0,Monsoon,4.9,103
+P0056,BlueOak Women Dress 056,Dress,Women,BlueOak,MegaWear,1069.0,919.34,14.0,Monsoon,4.9,106
+P0057,BlueOak Women Handbag 057,Handbag,Women,BlueOak,TrendCart,2267.0,1926.95,15.0,Summer,3.3,63
+P0057,BlueOak Women Handbag 057,Handbag,Women,BlueOak,MegaWear,2267.0,906.8,60.0,Summer,3.3,138
+P0057,BlueOak Women Handbag 057,Handbag,Women,BlueOak,StyleMart,2267.0,680.1,70.0,Summer,3.3,144
+P0058,NovaWear Kids Dress 058,Dress,Kids,NovaWear,MegaWear,5944.0,2377.6,60.0,Monsoon,3.8,114
+P0058,NovaWear Kids Dress 058,Dress,Kids,NovaWear,StyleMart,5944.0,5527.92,7.0,Monsoon,3.8,65
+P0058,NovaWear Kids Dress 058,Dress,Kids,NovaWear,FashionHub,5944.0,3804.16,36.0,Monsoon,3.8,70
+P0059,StyleWorks Men Jeans 059,Jeans,Men,StyleWorks,FashionHub,1765.0,1111.95,37.0,All Season,2.9,150
+P0059,StyleWorks Men Jeans 059,Jeans,Men,StyleWorks,TrendCart,1765.0,1006.05,43.0,All Season,2.9,109
+P0059,StyleWorks Men Jeans 059,Jeans,Men,StyleWorks,StyleMart,1765.0,1111.95,37.0,All Season,2.9,2
+P0060,NovaWear Men T-Shirt 060,T-Shirt,Men,NovaWear,StyleMart,5123.0,2817.65,45.0,All Season,4.2,8
+P0060,NovaWear Men T-Shirt 060,T-Shirt,Men,NovaWear,MegaWear,5123.0,2459.04,52.0,All Season,4.2,55
+P0060,NovaWear Men T-Shirt 060,T-Shirt,Men,NovaWear,TrendCart,5123.0,2356.58,54.0,All Season,4.2,81
+P0061,NovaWear Men Sneakers 061,Sneakers,Men,NovaWear,TrendCart,2253.0,788.55,65.0,Winter,4.5,46
+P0061,NovaWear Men Sneakers 061,Sneakers,Men,NovaWear,StyleMart,2253.0,1284.21,43.0,Winter,4.5,18
+P0061,NovaWear Men Sneakers 061,Sneakers,Men,NovaWear,MegaWear,2253.0,878.67,61.0,Winter,4.5,58
+P0062,NovaWear Women Top 062,Top,Women,NovaWear,FashionHub,3374.0,2361.8,30.0,Monsoon,3.7,26
+P0062,NovaWear Women Top 062,Top,Women,NovaWear,TrendCart,3374.0,3205.3,5.0,Monsoon,3.7,51
+P0062,NovaWear Women Top 062,Top,Women,NovaWear,MegaWear,3374.0,2530.5,25.0,Monsoon,3.7,28
+P0063,ClassicFit Men Jacket 063,Jacket,Men,ClassicFit,StyleMart,4267.0,3285.59,23.0,Winter,3.5,25
+P0063,ClassicFit Men Jacket 063,Jacket,Men,ClassicFit,MegaWear,4267.0,2090.83,51.0,Winter,3.5,79
+P0063,ClassicFit Men Jacket 063,Jacket,Men,ClassicFit,FashionHub,4267.0,2304.18,46.0,Winter,3.5,107
+P0064,NovaWear Women Handbag 064,Handbag,Women,NovaWear,TrendCart,3073.0,1659.42,46.0,All Season,4.8,118
+P0064,NovaWear Women Handbag 064,Handbag,Women,NovaWear,MegaWear,3073.0,1997.45,35.0,All Season,4.8,130
+P0064,NovaWear Women Handbag 064,Handbag,Women,NovaWear,StyleMart,3073.0,2796.43,9.0,All Season,4.8,17
+P0065,ModeLane Women Handbag 065,Handbag,Women,ModeLane,MegaWear,4037.0,3068.12,24.0,Monsoon,4.2,124
+P0065,ModeLane Women Handbag 065,Handbag,Women,ModeLane,FashionHub,4037.0,1897.39,53.0,Monsoon,4.2,146
+P0065,ModeLane Women Handbag 065,Handbag,Women,ModeLane,TrendCart,4037.0,1857.02,54.0,Monsoon,4.2,96
+P0066,NorthPeak Men Jeans 066,Jeans,Men,NorthPeak,MegaWear,628.0,464.72,26.0,Monsoon,3.9,147
+P0066,NorthPeak Men Jeans 066,Jeans,Men,NorthPeak,StyleMart,628.0,502.4,20.0,Monsoon,3.9,62
+P0066,NorthPeak Men Jeans 066,Jeans,Men,NorthPeak,TrendCart,628.0,571.48,9.0,Monsoon,3.9,119
+P0067,Everyday Co. Men Jeans 067,Jeans,Men,Everyday Co.,MegaWear,3425.0,2431.75,29.0,All Season,4.8,143
+P0067,Everyday Co. Men Jeans 067,Jeans,Men,Everyday Co.,TrendCart,3425.0,3151.0,8.0,All Season,4.8,55
+P0067,Everyday Co. Men Jeans 067,Jeans,Men,Everyday Co.,FashionHub,3425.0,3014.0,12.0,All Season,4.8,140
+P0068,BlueOak Women Kurti 068,Kurti,Women,BlueOak,TrendCart,4731.0,1703.16,64.0,Summer,4.4,35
+P0068,BlueOak Women Kurti 068,Kurti,Women,BlueOak,StyleMart,4731.0,4210.59,11.0,Summer,4.4,93
+P0068,BlueOak Women Kurti 068,Kurti,Women,BlueOak,MegaWear,4731.0,3784.8,20.0,Summer,4.4,129
+P0069,Everyday Co. Men Sneakers 069,Sneakers,Men,Everyday Co.,StyleMart,1871.0,954.21,49.0,Monsoon,2.9,38
+P0069,Everyday Co. Men Sneakers 069,Sneakers,Men,Everyday Co.,MegaWear,1871.0,1496.8,20.0,Monsoon,2.9,62
+P0069,Everyday Co. Men Sneakers 069,Sneakers,Men,Everyday Co.,TrendCart,1871.0,729.69,61.0,Monsoon,2.9,79
+P0070,ClassicFit Kids Shorts 070,Shorts,Kids,ClassicFit,StyleMart,2073.0,787.74,62.0,Monsoon,3.7,28
+P0070,ClassicFit Kids Shorts 070,Shorts,Kids,ClassicFit,TrendCart,2073.0,1057.23,49.0,Monsoon,3.7,12
+P0070,ClassicFit Kids Shorts 070,Shorts,Kids,ClassicFit,FashionHub,2073.0,1057.23,49.0,Monsoon,3.7,51
+P0071,NovaWear Women Jeans 071,Jeans,Women,NovaWear,MegaWear,3387.0,1964.46,42.0,All Season,3.5,28
+P0071,NovaWear Women Jeans 071,Jeans,Women,NovaWear,TrendCart,3387.0,1016.1,70.0,All Season,3.5,129
+P0071,NovaWear Women Jeans 071,Jeans,Women,NovaWear,StyleMart,3387.0,1659.63,51.0,All Season,3.5,110
+P0072,ModeLane Women Jeans 072,Jeans,Women,ModeLane,MegaWear,5524.0,3977.28,28.0,Summer,3.1,30
+P0072,ModeLane Women Jeans 072,Jeans,Women,ModeLane,StyleMart,5524.0,3259.16,41.0,Summer,3.1,2
+P0072,ModeLane Women Jeans 072,Jeans,Women,ModeLane,FashionHub,5524.0,4198.24,24.0,Summer,3.1,68
+P0073,CottonCraft Women Handbag 073,Handbag,Women,CottonCraft,StyleMart,2917.0,2246.09,23.0,Winter,4.9,52
+P0073,CottonCraft Women Handbag 073,Handbag,Women,CottonCraft,TrendCart,2917.0,1050.12,64.0,Winter,4.9,58
+P0073,CottonCraft Women Handbag 073,Handbag,Women,CottonCraft,MegaWear,2917.0,2333.6,20.0,Winter,4.9,84
+P0074,CottonCraft Kids Shorts 074,Shorts,Kids,CottonCraft,MegaWear,3364.0,1311.96,61.0,All Season,4.1,36
+P0074,CottonCraft Kids Shorts 074,Shorts,Kids,CottonCraft,TrendCart,3364.0,2556.64,24.0,All Season,4.1,48
+P0074,CottonCraft Kids Shorts 074,Shorts,Kids,CottonCraft,StyleMart,3364.0,2825.76,16.0,All Season,4.1,23
+P0075,NorthPeak Kids T-Shirt 075,T-Shirt,Kids,NorthPeak,StyleMart,738.0,472.32,36.0,Monsoon,4.5,143
+P0075,NorthPeak Kids T-Shirt 075,T-Shirt,Kids,NorthPeak,TrendCart,738.0,221.4,70.0,Monsoon,4.5,88
+P0075,NorthPeak Kids T-Shirt 075,T-Shirt,Kids,NorthPeak,MegaWear,738.0,376.38,49.0,Monsoon,4.5,38
+P0076,NorthPeak Kids Jacket 076,Jacket,Kids,NorthPeak,FashionHub,4809.0,3558.66,26.0,Winter,4.0,144
+P0076,NorthPeak Kids Jacket 076,Jacket,Kids,NorthPeak,TrendCart,4809.0,2115.96,56.0,Winter,4.0,77
+P0076,NorthPeak Kids Jacket 076,Jacket,Kids,NorthPeak,MegaWear,4809.0,1635.06,66.0,Winter,4.0,65
+P0077,ClassicFit Men Sneakers 077,Sneakers,Men,ClassicFit,TrendCart,4538.0,2949.7,35.0,Summer,2.9,39
+P0077,ClassicFit Men Sneakers 077,Sneakers,Men,ClassicFit,MegaWear,4538.0,2768.18,39.0,Summer,2.9,119
+P0077,ClassicFit Men Sneakers 077,Sneakers,Men,ClassicFit,FashionHub,4538.0,3403.5,25.0,Summer,2.9,7
+P0078,BlueOak Men T-Shirt 078,T-Shirt,Men,BlueOak,StyleMart,2552.0,1607.76,37.0,All Season,4.3,59
+P0078,BlueOak Men T-Shirt 078,T-Shirt,Men,BlueOak,FashionHub,2552.0,2041.6,20.0,All Season,4.3,62
+P0078,BlueOak Men T-Shirt 078,T-Shirt,Men,BlueOak,TrendCart,2552.0,2194.72,14.0,All Season,4.3,0
+P0079,NovaWear Men Shirt 079,Shirt,Men,NovaWear,StyleMart,1309.0,877.03,33.0,Summer,3.9,83
+P0079,NovaWear Men Shirt 079,Shirt,Men,NovaWear,TrendCart,1309.0,575.96,56.0,Summer,3.9,70
+P0079,NovaWear Men Shirt 079,Shirt,Men,NovaWear,FashionHub,1309.0,523.6,60.0,Summer,3.9,79
+P0080,Everyday Co. Men Jeans 080,Jeans,Men,Everyday Co.,StyleMart,1756.0,1387.24,21.0,All Season,4.3,140
+P0080,Everyday Co. Men Jeans 080,Jeans,Men,Everyday Co.,FashionHub,1756.0,1123.84,36.0,All Season,4.3,7
+P0080,Everyday Co. Men Jeans 080,Jeans,Men,Everyday Co.,TrendCart,1756.0,1106.28,37.0,All Season,4.3,69
+P0081,StyleWorks Women Dress 081,Dress,Women,StyleWorks,TrendCart,3779.0,3136.57,17.0,Summer,3.1,123
+P0081,StyleWorks Women Dress 081,Dress,Women,StyleWorks,MegaWear,3779.0,3514.47,7.0,Summer,3.1,23
+P0081,StyleWorks Women Dress 081,Dress,Women,StyleWorks,FashionHub,3779.0,3325.52,12.0,Summer,3.1,106
+P0082,UrbanThread Men Jacket 082,Jacket,Men,UrbanThread,FashionHub,3586.0,2151.6,40.0,Summer,4.7,93
+P0082,UrbanThread Men Jacket 082,Jacket,Men,UrbanThread,MegaWear,3586.0,2330.9,35.0,Summer,4.7,24
+P0082,UrbanThread Men Jacket 082,Jacket,Men,UrbanThread,StyleMart,3586.0,1290.96,64.0,Summer,4.7,116
+P0083,NorthPeak Kids Shorts 083,Shorts,Kids,NorthPeak,MegaWear,1790.0,1288.8,28.0,All Season,3.8,110
+P0083,NorthPeak Kids Shorts 083,Shorts,Kids,NorthPeak,StyleMart,1790.0,751.8,58.0,All Season,3.8,22
+P0083,NorthPeak Kids Shorts 083,Shorts,Kids,NorthPeak,TrendCart,1790.0,1324.6,26.0,All Season,3.8,82
+P0084,NorthPeak Women Kurti 084,Kurti,Women,NorthPeak,MegaWear,1610.0,756.7,53.0,Monsoon,3.5,52
+P0084,NorthPeak Women Kurti 084,Kurti,Women,NorthPeak,FashionHub,1610.0,1127.0,30.0,Monsoon,3.5,2
+P0084,NorthPeak Women Kurti 084,Kurti,Women,NorthPeak,TrendCart,1610.0,788.9,51.0,Monsoon,3.5,24
+P0085,TrendStreet Women Handbag 085,Handbag,Women,TrendStreet,TrendCart,2087.0,1815.69,13.0,Monsoon,3.5,117
+P0085,TrendStreet Women Handbag 085,Handbag,Women,TrendStreet,FashionHub,2087.0,1794.82,14.0,Monsoon,3.5,101
+P0085,TrendStreet Women Handbag 085,Handbag,Women,TrendStreet,MegaWear,2087.0,1043.5,50.0,Monsoon,3.5,9
+P0086,StyleWorks Women Dress 086,Dress,Women,StyleWorks,FashionHub,5952.0,4166.4,30.0,Winter,2.8,19
+P0086,StyleWorks Women Dress 086,Dress,Women,StyleWorks,TrendCart,5952.0,3452.16,42.0,Winter,2.8,135
+P0086,StyleWorks Women Dress 086,Dress,Women,StyleWorks,StyleMart,5952.0,5297.28,11.0,Winter,2.8,132
+P0087,BlueOak Women Dress 087,Dress,Women,BlueOak,StyleMart,1420.0,738.4,48.0,Winter,2.9,147
+P0087,BlueOak Women Dress 087,Dress,Women,BlueOak,TrendCart,1420.0,568.0,60.0,Winter,2.9,28
+P0087,BlueOak Women Dress 087,Dress,Women,BlueOak,FashionHub,1420.0,1334.8,6.0,Winter,2.9,7
+P0088,NovaWear Men Shirt 088,Shirt,Men,NovaWear,TrendCart,5292.0,2434.32,54.0,All Season,4.1,102
+P0088,NovaWear Men Shirt 088,Shirt,Men,NovaWear,FashionHub,5292.0,3175.2,40.0,All Season,4.1,109
+P0088,NovaWear Men Shirt 088,Shirt,Men,NovaWear,MegaWear,5292.0,2381.4,55.0,All Season,4.1,85
+P0089,ClassicFit Women Kurti 089,Kurti,Women,ClassicFit,FashionHub,1237.0,754.57,39.0,Winter,3.9,64
+P0089,ClassicFit Women Kurti 089,Kurti,Women,ClassicFit,StyleMart,1237.0,853.53,31.0,Winter,3.9,141
+P0089,ClassicFit Women Kurti 089,Kurti,Women,ClassicFit,TrendCart,1237.0,1100.93,11.0,Winter,3.9,116
+P0090,StyleWorks Women Handbag 090,Handbag,Women,StyleWorks,MegaWear,4221.0,1477.35,65.0,Winter,4.9,129
+P0090,StyleWorks Women Handbag 090,Handbag,Women,StyleWorks,FashionHub,4221.0,1308.51,69.0,Winter,4.9,137
+P0090,StyleWorks Women Handbag 090,Handbag,Women,StyleWorks,TrendCart,4221.0,3334.59,21.0,Winter,4.9,32
+P0091,TrendStreet Women Handbag 091,Handbag,Women,TrendStreet,FashionHub,4007.0,1883.29,53.0,All Season,3.6,80
+P0091,TrendStreet Women Handbag 091,Handbag,Women,TrendStreet,StyleMart,4007.0,1763.08,56.0,All Season,3.6,143
+P0091,TrendStreet Women Handbag 091,Handbag,Women,TrendStreet,TrendCart,4007.0,2324.06,42.0,All Season,3.6,67
+P0092,BlueOak Kids T-Shirt 092,T-Shirt,Kids,BlueOak,StyleMart,5246.0,3409.9,35.0,All Season,3.0,3
+P0092,BlueOak Kids T-Shirt 092,T-Shirt,Kids,BlueOak,TrendCart,5246.0,4301.72,18.0,All Season,3.0,147
+P0092,BlueOak Kids T-Shirt 092,T-Shirt,Kids,BlueOak,FashionHub,5246.0,1573.8,70.0,All Season,3.0,56
+P0093,NovaWear Women Handbag 093,Handbag,Women,NovaWear,MegaWear,3919.0,2664.92,32.0,Winter,3.5,1
+P0093,NovaWear Women Handbag 093,Handbag,Women,NovaWear,FashionHub,3919.0,2194.64,44.0,Winter,3.5,86
+P0093,NovaWear Women Handbag 093,Handbag,Women,NovaWear,StyleMart,3919.0,1332.46,66.0,Winter,3.5,76
+P0094,CottonCraft Men Shirt 094,Shirt,Men,CottonCraft,TrendCart,2511.0,2310.12,8.0,Winter,3.1,51
+P0094,CottonCraft Men Shirt 094,Shirt,Men,CottonCraft,MegaWear,2511.0,2360.34,6.0,Winter,3.1,144
+P0094,CottonCraft Men Shirt 094,Shirt,Men,CottonCraft,FashionHub,2511.0,1205.28,52.0,Winter,3.1,36
+P0095,TrendStreet Men Shirt 095,Shirt,Men,TrendStreet,MegaWear,3670.0,2238.7,39.0,All Season,3.4,8
+P0095,TrendStreet Men Shirt 095,Shirt,Men,TrendStreet,TrendCart,3670.0,2385.5,35.0,All Season,3.4,68
+P0095,TrendStreet Men Shirt 095,Shirt,Men,TrendStreet,FashionHub,3670.0,2862.6,22.0,All Season,3.4,19
+P0096,UrbanThread Women Dress 096,Dress,Women,UrbanThread,MegaWear,5771.0,5020.77,13.0,Summer,3.9,44
+P0096,UrbanThread Women Dress 096,Dress,Women,UrbanThread,FashionHub,5771.0,4328.25,25.0,Summer,3.9,115
+P0096,UrbanThread Women Dress 096,Dress,Women,UrbanThread,StyleMart,5771.0,4385.96,24.0,Summer,3.9,132
+P0097,ClassicFit Kids T-Shirt 097,T-Shirt,Kids,ClassicFit,TrendCart,3837.0,2877.75,25.0,All Season,4.9,33
+P0097,ClassicFit Kids T-Shirt 097,T-Shirt,Kids,ClassicFit,FashionHub,3837.0,2263.83,41.0,All Season,4.9,64
+P0097,ClassicFit Kids T-Shirt 097,T-Shirt,Kids,ClassicFit,StyleMart,3837.0,3414.93,11.0,All Season,4.9,123
+P0098,ModeLane Women Handbag 098,Handbag,Women,ModeLane,TrendCart,3436.0,2439.56,29.0,Monsoon,3.4,88
+P0098,ModeLane Women Handbag 098,Handbag,Women,ModeLane,StyleMart,3436.0,2095.96,39.0,Monsoon,3.4,111
+P0098,ModeLane Women Handbag 098,Handbag,Women,ModeLane,FashionHub,3436.0,1614.92,53.0,Monsoon,3.4,44
+P0099,ModeLane Men Sneakers 099,Sneakers,Men,ModeLane,MegaWear,1020.0,897.6,12.0,All Season,4.5,35
+P0099,ModeLane Men Sneakers 099,Sneakers,Men,ModeLane,FashionHub,1020.0,367.2,64.0,All Season,4.5,109
+P0099,ModeLane Men Sneakers 099,Sneakers,Men,ModeLane,TrendCart,1020.0,907.8,11.0,All Season,4.5,58
+P0100,BlueOak Kids Shorts 100,Shorts,Kids,BlueOak,FashionHub,1404.0,1221.48,13.0,Monsoon,3.8,128
+P0100,BlueOak Kids Shorts 100,Shorts,Kids,BlueOak,MegaWear,1404.0,814.32,42.0,Monsoon,3.8,132
+P0100,BlueOak Kids Shorts 100,Shorts,Kids,BlueOak,TrendCart,1404.0,645.84,54.0,Monsoon,3.8,51
+P0101,NorthPeak Women Kurti 101,Kurti,Women,NorthPeak,MegaWear,2264.0,996.16,56.0,Summer,3.2,49
+P0101,NorthPeak Women Kurti 101,Kurti,Women,NorthPeak,FashionHub,2264.0,1381.04,39.0,Summer,3.2,42
+P0101,NorthPeak Women Kurti 101,Kurti,Women,NorthPeak,TrendCart,2264.0,1426.32,37.0,Summer,3.2,68
+P0102,NovaWear Women Jeans 102,Jeans,Women,NovaWear,MegaWear,2832.0,1132.8,60.0,Winter,3.1,143
+P0102,NovaWear Women Jeans 102,Jeans,Women,NovaWear,TrendCart,2832.0,2435.52,14.0,Winter,3.1,24
+P0102,NovaWear Women Jeans 102,Jeans,Women,NovaWear,FashionHub,2832.0,2010.72,29.0,Winter,3.1,83
+P0103,NorthPeak Men T-Shirt 103,T-Shirt,Men,NorthPeak,TrendCart,5295.0,2912.25,45.0,Summer,3.1,10
+P0103,NorthPeak Men T-Shirt 103,T-Shirt,Men,NorthPeak,MegaWear,5295.0,3441.75,35.0,Summer,3.1,146
+P0103,NorthPeak Men T-Shirt 103,T-Shirt,Men,NorthPeak,FashionHub,5295.0,3653.55,31.0,Summer,3.1,79
+P0104,NovaWear Men Shirt 104,Shirt,Men,NovaWear,MegaWear,5935.0,2433.35,59.0,Summer,4.4,139
+P0104,NovaWear Men Shirt 104,Shirt,Men,NovaWear,StyleMart,5935.0,2967.5,50.0,Summer,4.4,51
+P0104,NovaWear Men Shirt 104,Shirt,Men,NovaWear,TrendCart,5935.0,3501.65,41.0,Summer,4.4,7
+P0105,TrendStreet Men T-Shirt 105,T-Shirt,Men,TrendStreet,MegaWear,4081.0,1428.35,65.0,Monsoon,4.5,80
+P0105,TrendStreet Men T-Shirt 105,T-Shirt,Men,TrendStreet,TrendCart,4081.0,2734.27,33.0,Monsoon,4.5,43
+P0105,TrendStreet Men T-Shirt 105,T-Shirt,Men,TrendStreet,StyleMart,4081.0,2162.93,47.0,Monsoon,4.5,113
+P0106,NorthPeak Kids T-Shirt 106,T-Shirt,Kids,NorthPeak,TrendCart,1972.0,867.68,56.0,All Season,3.8,95
+P0106,NorthPeak Kids T-Shirt 106,T-Shirt,Kids,NorthPeak,FashionHub,1972.0,1242.36,37.0,All Season,3.8,59
+P0106,NorthPeak Kids T-Shirt 106,T-Shirt,Kids,NorthPeak,MegaWear,1972.0,1676.2,15.0,All Season,3.8,139
+P0107,TrendStreet Men Shirt 107,Shirt,Men,TrendStreet,StyleMart,4428.0,1461.24,67.0,Winter,4.3,79
+P0107,TrendStreet Men Shirt 107,Shirt,Men,TrendStreet,FashionHub,4428.0,3232.44,27.0,Winter,4.3,83
+P0107,TrendStreet Men Shirt 107,Shirt,Men,TrendStreet,MegaWear,4428.0,3719.52,16.0,Winter,4.3,13
+P0108,Everyday Co. Kids Shoes 108,Shoes,Kids,Everyday Co.,TrendCart,624.0,411.84,34.0,All Season,4.8,80
+P0108,Everyday Co. Kids Shoes 108,Shoes,Kids,Everyday Co.,MegaWear,624.0,287.04,54.0,All Season,4.8,99
+P0108,Everyday Co. Kids Shoes 108,Shoes,Kids,Everyday Co.,FashionHub,624.0,524.16,16.0,All Season,4.8,45
+P0109,CottonCraft Kids Shoes 109,Shoes,Kids,CottonCraft,StyleMart,4513.0,2798.06,38.0,Monsoon,3.7,109
+P0109,CottonCraft Kids Shoes 109,Shoes,Kids,CottonCraft,MegaWear,4513.0,1624.68,64.0,Monsoon,3.7,49
+P0109,CottonCraft Kids Shoes 109,Shoes,Kids,CottonCraft,FashionHub,4513.0,3068.84,32.0,Monsoon,3.7,28
+P0110,BlueOak Men Jacket 110,Jacket,Men,BlueOak,TrendCart,2684.0,2335.08,13.0,Winter,3.1,98
+P0110,BlueOak Men Jacket 110,Jacket,Men,BlueOak,MegaWear,2684.0,1261.48,53.0,Winter,3.1,100
+P0110,BlueOak Men Jacket 110,Jacket,Men,BlueOak,FashionHub,2684.0,2013.0,25.0,Winter,3.1,2
+P0111,StyleWorks Men Sneakers 111,Sneakers,Men,StyleWorks,FashionHub,1308.0,1137.96,13.0,All Season,4.7,131
+P0111,StyleWorks Men Sneakers 111,Sneakers,Men,StyleWorks,StyleMart,1308.0,1007.16,23.0,All Season,4.7,115
+P0111,StyleWorks Men Sneakers 111,Sneakers,Men,StyleWorks,TrendCart,1308.0,1124.88,14.0,All Season,4.7,42
+P0112,ClassicFit Women Top 112,Top,Women,ClassicFit,FashionHub,5496.0,3132.72,43.0,Monsoon,4.0,92
+P0112,ClassicFit Women Top 112,Top,Women,ClassicFit,StyleMart,5496.0,2528.16,54.0,Monsoon,4.0,38
+P0112,ClassicFit Women Top 112,Top,Women,ClassicFit,MegaWear,5496.0,4122.0,25.0,Monsoon,4.0,94
+P0113,ClassicFit Men Jacket 113,Jacket,Men,ClassicFit,StyleMart,3308.0,1257.04,62.0,Winter,4.3,145
+P0113,ClassicFit Men Jacket 113,Jacket,Men,ClassicFit,MegaWear,3308.0,1819.4,45.0,Winter,4.3,54
+P0113,ClassicFit Men Jacket 113,Jacket,Men,ClassicFit,FashionHub,3308.0,2183.28,34.0,Winter,4.3,26
+P0114,CottonCraft Kids Jacket 114,Jacket,Kids,CottonCraft,MegaWear,2203.0,925.26,58.0,All Season,3.9,36
+P0114,CottonCraft Kids Jacket 114,Jacket,Kids,CottonCraft,StyleMart,2203.0,1520.07,31.0,All Season,3.9,137
+P0114,CottonCraft Kids Jacket 114,Jacket,Kids,CottonCraft,TrendCart,2203.0,726.99,67.0,All Season,3.9,139
+P0115,ClassicFit Kids Jacket 115,Jacket,Kids,ClassicFit,FashionHub,516.0,335.4,35.0,Monsoon,4.5,105
+P0115,ClassicFit Kids Jacket 115,Jacket,Kids,ClassicFit,TrendCart,516.0,412.8,20.0,Monsoon,4.5,91
+P0115,ClassicFit Kids Jacket 115,Jacket,Kids,ClassicFit,MegaWear,516.0,273.48,47.0,Monsoon,4.5,95
+P0116,ModeLane Men Jeans 116,Jeans,Men,ModeLane,TrendCart,3680.0,2134.4,42.0,Winter,3.3,25
+P0116,ModeLane Men Jeans 116,Jeans,Men,ModeLane,StyleMart,3680.0,2612.8,29.0,Winter,3.3,1
+P0116,ModeLane Men Jeans 116,Jeans,Men,ModeLane,FashionHub,3680.0,3422.4,7.0,Winter,3.3,50
+P0117,NovaWear Women Dress 117,Dress,Women,NovaWear,TrendCart,1712.0,513.6,70.0,Summer,4.5,43
+P0117,NovaWear Women Dress 117,Dress,Women,NovaWear,StyleMart,1712.0,1420.96,17.0,Summer,4.5,142
+P0117,NovaWear Women Dress 117,Dress,Women,NovaWear,FashionHub,1712.0,1455.2,15.0,Summer,4.5,3
+P0118,NovaWear Women Jeans 118,Jeans,Women,NovaWear,StyleMart,5623.0,4442.17,21.0,Winter,3.0,40
+P0118,NovaWear Women Jeans 118,Jeans,Women,NovaWear,FashionHub,5623.0,3598.72,36.0,Winter,3.0,133
+P0118,NovaWear Women Jeans 118,Jeans,Women,NovaWear,MegaWear,5623.0,4554.63,19.0,Winter,3.0,100
+P0119,NovaWear Men Jacket 119,Jacket,Men,NovaWear,FashionHub,3622.0,1811.0,50.0,Summer,3.7,120
+P0119,NovaWear Men Jacket 119,Jacket,Men,NovaWear,StyleMart,3622.0,1883.44,48.0,Summer,3.7,0
+P0119,NovaWear Men Jacket 119,Jacket,Men,NovaWear,MegaWear,3622.0,1086.6,70.0,Summer,3.7,3
+P0120,StyleWorks Women Handbag 120,Handbag,Women,StyleWorks,FashionHub,932.0,782.88,16.0,Monsoon,4.9,64
+P0120,StyleWorks Women Handbag 120,Handbag,Women,StyleWorks,TrendCart,932.0,764.24,18.0,Monsoon,4.9,7
+P0120,StyleWorks Women Handbag 120,Handbag,Women,StyleWorks,StyleMart,932.0,661.72,29.0,Monsoon,4.9,101
+P0121,TrendStreet Men Jeans 121,Jeans,Men,TrendStreet,MegaWear,4213.0,1937.98,54.0,All Season,4.6,107
+P0121,TrendStreet Men Jeans 121,Jeans,Men,TrendStreet,TrendCart,4213.0,1811.59,57.0,All Season,4.6,25
+P0121,TrendStreet Men Jeans 121,Jeans,Men,TrendStreet,StyleMart,4213.0,2654.19,37.0,All Season,4.6,33
+P0122,Everyday Co. Men Sneakers 122,Sneakers,Men,Everyday Co.,MegaWear,5321.0,3299.02,38.0,All Season,3.1,7
+P0122,Everyday Co. Men Sneakers 122,Sneakers,Men,Everyday Co.,TrendCart,5321.0,4310.01,19.0,All Season,3.1,0
+P0122,Everyday Co. Men Sneakers 122,Sneakers,Men,Everyday Co.,FashionHub,5321.0,4788.9,10.0,All Season,3.1,65
+P0123,UrbanThread Women Dress 123,Dress,Women,UrbanThread,MegaWear,2292.0,893.88,61.0,Monsoon,4.6,40
+P0123,UrbanThread Women Dress 123,Dress,Women,UrbanThread,TrendCart,2292.0,939.72,59.0,Monsoon,4.6,83
+P0123,UrbanThread Women Dress 123,Dress,Women,UrbanThread,FashionHub,2292.0,1375.2,40.0,Monsoon,4.6,68
+P0124,ModeLane Men Sneakers 124,Sneakers,Men,ModeLane,TrendCart,2608.0,1564.8,40.0,Monsoon,3.4,113
+P0124,ModeLane Men Sneakers 124,Sneakers,Men,ModeLane,FashionHub,2608.0,1251.84,52.0,Monsoon,3.4,70
+P0124,ModeLane Men Sneakers 124,Sneakers,Men,ModeLane,StyleMart,2608.0,1956.0,25.0,Monsoon,3.4,55
+P0125,NorthPeak Men Jacket 125,Jacket,Men,NorthPeak,FashionHub,4031.0,3386.04,16.0,All Season,3.1,6
+P0125,NorthPeak Men Jacket 125,Jacket,Men,NorthPeak,TrendCart,4031.0,1652.71,59.0,All Season,3.1,9
+P0125,NorthPeak Men Jacket 125,Jacket,Men,NorthPeak,StyleMart,4031.0,2781.39,31.0,All Season,3.1,105
+P0126,ClassicFit Men Sneakers 126,Sneakers,Men,ClassicFit,FashionHub,4058.0,1298.56,68.0,Summer,3.7,131
+P0126,ClassicFit Men Sneakers 126,Sneakers,Men,ClassicFit,MegaWear,4058.0,2678.28,34.0,Summer,3.7,29
+P0126,ClassicFit Men Sneakers 126,Sneakers,Men,ClassicFit,TrendCart,4058.0,2231.9,45.0,Summer,3.7,33
+P0127,NorthPeak Women Handbag 127,Handbag,Women,NorthPeak,MegaWear,1809.0,886.41,51.0,Monsoon,4.0,70
+P0127,NorthPeak Women Handbag 127,Handbag,Women,NorthPeak,StyleMart,1809.0,1700.46,6.0,Monsoon,4.0,80
+P0127,NorthPeak Women Handbag 127,Handbag,Women,NorthPeak,TrendCart,1809.0,1664.28,8.0,Monsoon,4.0,140
+P0128,BlueOak Women Kurti 128,Kurti,Women,BlueOak,FashionHub,1856.0,1577.6,15.0,Winter,4.5,58
+P0128,BlueOak Women Kurti 128,Kurti,Women,BlueOak,TrendCart,1856.0,853.76,54.0,Winter,4.5,40
+P0128,BlueOak Women Kurti 128,Kurti,Women,BlueOak,MegaWear,1856.0,1614.72,13.0,Winter,4.5,78
+P0129,Everyday Co. Men Shirt 129,Shirt,Men,Everyday Co.,TrendCart,3979.0,1432.44,64.0,Monsoon,2.9,116
+P0129,Everyday Co. Men Shirt 129,Shirt,Men,Everyday Co.,MegaWear,3979.0,2108.87,47.0,Monsoon,2.9,117
+P0129,Everyday Co. Men Shirt 129,Shirt,Men,Everyday Co.,FashionHub,3979.0,3342.36,16.0,Monsoon,2.9,126
+P0130,NovaWear Women Handbag 130,Handbag,Women,NovaWear,StyleMart,3065.0,1992.25,35.0,All Season,2.9,29
+P0130,NovaWear Women Handbag 130,Handbag,Women,NovaWear,FashionHub,3065.0,2329.4,24.0,All Season,2.9,102
+P0130,NovaWear Women Handbag 130,Handbag,Women,NovaWear,MegaWear,3065.0,2881.1,6.0,All Season,2.9,32
+P0131,NorthPeak Men Shirt 131,Shirt,Men,NorthPeak,MegaWear,985.0,728.9,26.0,Winter,3.2,51
+P0131,NorthPeak Men Shirt 131,Shirt,Men,NorthPeak,FashionHub,985.0,709.2,28.0,Winter,3.2,36
+P0131,NorthPeak Men Shirt 131,Shirt,Men,NorthPeak,TrendCart,985.0,906.2,8.0,Winter,3.2,79
+P0132,ClassicFit Men Jeans 132,Jeans,Men,ClassicFit,MegaWear,3817.0,1755.82,54.0,Winter,4.8,16
+P0132,ClassicFit Men Jeans 132,Jeans,Men,ClassicFit,FashionHub,3817.0,3511.64,8.0,Winter,4.8,17
+P0132,ClassicFit Men Jeans 132,Jeans,Men,ClassicFit,TrendCart,3817.0,2481.05,35.0,Winter,4.8,93
+P0133,NovaWear Men T-Shirt 133,T-Shirt,Men,NovaWear,MegaWear,5789.0,5383.77,7.0,All Season,4.6,31
+P0133,NovaWear Men T-Shirt 133,T-Shirt,Men,NovaWear,StyleMart,5789.0,3994.41,31.0,All Season,4.6,9
+P0133,NovaWear Men T-Shirt 133,T-Shirt,Men,NovaWear,FashionHub,5789.0,4283.86,26.0,All Season,4.6,70
+P0134,ClassicFit Women Handbag 134,Handbag,Women,ClassicFit,StyleMart,4913.0,3733.88,24.0,All Season,5.0,146
+P0134,ClassicFit Women Handbag 134,Handbag,Women,ClassicFit,FashionHub,4913.0,1572.16,68.0,All Season,5.0,57
+P0134,ClassicFit Women Handbag 134,Handbag,Women,ClassicFit,MegaWear,4913.0,2063.46,58.0,All Season,5.0,60
+P0135,StyleWorks Women Jeans 135,Jeans,Women,StyleWorks,FashionHub,4064.0,2316.48,43.0,Winter,3.2,87
+P0135,StyleWorks Women Jeans 135,Jeans,Women,StyleWorks,StyleMart,4064.0,2926.08,28.0,Winter,3.2,100
+P0135,StyleWorks Women Jeans 135,Jeans,Women,StyleWorks,TrendCart,4064.0,2804.16,31.0,Winter,3.2,66
+P0136,CottonCraft Women Jeans 136,Jeans,Women,CottonCraft,MegaWear,5588.0,1788.16,68.0,All Season,3.7,85
+P0136,CottonCraft Women Jeans 136,Jeans,Women,CottonCraft,TrendCart,5588.0,3911.6,30.0,All Season,3.7,69
+P0136,CottonCraft Women Jeans 136,Jeans,Women,CottonCraft,StyleMart,5588.0,4246.88,24.0,All Season,3.7,99
+P0137,CottonCraft Women Top 137,Top,Women,CottonCraft,TrendCart,5832.0,2799.36,52.0,Winter,3.6,146
+P0137,CottonCraft Women Top 137,Top,Women,CottonCraft,FashionHub,5832.0,4082.4,30.0,Winter,3.6,130
+P0137,CottonCraft Women Top 137,Top,Women,CottonCraft,StyleMart,5832.0,4723.92,19.0,Winter,3.6,117
+P0138,Everyday Co. Women Jeans 138,Jeans,Women,Everyday Co.,MegaWear,1840.0,552.0,70.0,Monsoon,4.8,7
+P0138,Everyday Co. Women Jeans 138,Jeans,Women,Everyday Co.,FashionHub,1840.0,956.8,48.0,Monsoon,4.8,142
+P0138,Everyday Co. Women Jeans 138,Jeans,Women,Everyday Co.,StyleMart,1840.0,736.0,60.0,Monsoon,4.8,59
+P0139,Everyday Co. Kids Jacket 139,Jacket,Kids,Everyday Co.,TrendCart,5880.0,5527.2,6.0,Summer,2.9,50
+P0139,Everyday Co. Kids Jacket 139,Jacket,Kids,Everyday Co.,StyleMart,5880.0,2704.8,54.0,Summer,2.9,22
+P0139,Everyday Co. Kids Jacket 139,Jacket,Kids,Everyday Co.,MegaWear,5880.0,2293.2,61.0,Summer,2.9,36
+P0140,ModeLane Women Jeans 140,Jeans,Women,ModeLane,MegaWear,429.0,167.31,61.0,Monsoon,3.5,85
+P0140,ModeLane Women Jeans 140,Jeans,Women,ModeLane,StyleMart,429.0,394.68,8.0,Monsoon,3.5,40
+P0140,ModeLane Women Jeans 140,Jeans,Women,ModeLane,TrendCart,429.0,218.79,49.0,Monsoon,3.5,24
+P0141,ModeLane Women Dress 141,Dress,Women,ModeLane,FashionHub,1602.0,1329.66,17.0,Monsoon,4.9,140
+P0141,ModeLane Women Dress 141,Dress,Women,ModeLane,MegaWear,1602.0,897.12,44.0,Monsoon,4.9,145
+P0141,ModeLane Women Dress 141,Dress,Women,ModeLane,TrendCart,1602.0,608.76,62.0,Monsoon,4.9,87
+P0142,CottonCraft Men Jeans 142,Jeans,Men,CottonCraft,FashionHub,4940.0,1729.0,65.0,Monsoon,4.0,64
+P0142,CottonCraft Men Jeans 142,Jeans,Men,CottonCraft,StyleMart,4940.0,1679.6,66.0,Monsoon,4.0,55
+P0142,CottonCraft Men Jeans 142,Jeans,Men,CottonCraft,TrendCart,4940.0,4297.8,13.0,Monsoon,4.0,63
+P0143,TrendStreet Men Sneakers 143,Sneakers,Men,TrendStreet,FashionHub,1637.0,1538.78,6.0,All Season,3.4,141
+P0143,TrendStreet Men Sneakers 143,Sneakers,Men,TrendStreet,StyleMart,1637.0,998.57,39.0,All Season,3.4,76
+P0143,TrendStreet Men Sneakers 143,Sneakers,Men,TrendStreet,MegaWear,1637.0,1064.05,35.0,All Season,3.4,65
+P0144,BlueOak Men Jacket 144,Jacket,Men,BlueOak,TrendCart,4141.0,1325.12,68.0,Summer,4.2,78
+P0144,BlueOak Men Jacket 144,Jacket,Men,BlueOak,FashionHub,4141.0,1407.94,66.0,Summer,4.2,32
+P0144,BlueOak Men Jacket 144,Jacket,Men,BlueOak,MegaWear,4141.0,2733.06,34.0,Summer,4.2,21
+P0145,CottonCraft Men Shirt 145,Shirt,Men,CottonCraft,StyleMart,1439.0,446.09,69.0,Summer,4.9,37
+P0145,CottonCraft Men Shirt 145,Shirt,Men,CottonCraft,FashionHub,1439.0,1295.1,10.0,Summer,4.9,87
+P0145,CottonCraft Men Shirt 145,Shirt,Men,CottonCraft,TrendCart,1439.0,748.28,48.0,Summer,4.9,149
+P0146,CottonCraft Women Handbag 146,Handbag,Women,CottonCraft,FashionHub,2801.0,1792.64,36.0,Summer,2.9,144
+P0146,CottonCraft Women Handbag 146,Handbag,Women,CottonCraft,TrendCart,2801.0,1456.52,48.0,Summer,2.9,6
+P0146,CottonCraft Women Handbag 146,Handbag,Women,CottonCraft,MegaWear,2801.0,2296.82,18.0,Summer,2.9,106
+P0147,ClassicFit Men Shirt 147,Shirt,Men,ClassicFit,MegaWear,2575.0,2369.0,8.0,Summer,4.9,0
+P0147,ClassicFit Men Shirt 147,Shirt,Men,ClassicFit,TrendCart,2575.0,1030.0,60.0,Summer,4.9,141
+P0147,ClassicFit Men Shirt 147,Shirt,Men,ClassicFit,StyleMart,2575.0,2188.75,15.0,Summer,4.9,109
+P0148,NovaWear Kids Dress 148,Dress,Kids,NovaWear,TrendCart,3576.0,2717.76,24.0,Monsoon,3.8,46
+P0148,NovaWear Kids Dress 148,Dress,Kids,NovaWear,MegaWear,3576.0,1537.68,57.0,Monsoon,3.8,28
+P0148,NovaWear Kids Dress 148,Dress,Kids,NovaWear,FashionHub,3576.0,2217.12,38.0,Monsoon,3.8,43
+P0149,UrbanThread Kids T-Shirt 149,T-Shirt,Kids,UrbanThread,StyleMart,4173.0,1669.2,60.0,All Season,4.4,54
+P0149,UrbanThread Kids T-Shirt 149,T-Shirt,Kids,UrbanThread,MegaWear,4173.0,1377.09,67.0,All Season,4.4,94
+P0149,UrbanThread Kids T-Shirt 149,T-Shirt,Kids,UrbanThread,FashionHub,4173.0,3630.51,13.0,All Season,4.4,139
+P0150,CottonCraft Women Kurti 150,Kurti,Women,CottonCraft,MegaWear,3442.0,2237.3,35.0,All Season,4.9,68
+P0150,CottonCraft Women Kurti 150,Kurti,Women,CottonCraft,StyleMart,3442.0,1342.38,61.0,All Season,4.9,58
+P0150,CottonCraft Women Kurti 150,Kurti,Women,CottonCraft,TrendCart,3442.0,2650.34,23.0,All Season,4.9,54
+P0151,UrbanThread Women Dress 151,Dress,Women,UrbanThread,StyleMart,4452.0,2448.6,45.0,Summer,4.5,13
+P0151,UrbanThread Women Dress 151,Dress,Women,UrbanThread,MegaWear,4452.0,4140.36,7.0,Summer,4.5,47
+P0151,UrbanThread Women Dress 151,Dress,Women,UrbanThread,FashionHub,4452.0,3784.2,15.0,Summer,4.5,129
+P0152,NovaWear Kids Shorts 152,Shorts,Kids,NovaWear,MegaWear,1623.0,941.34,42.0,Winter,4.9,7
+P0152,NovaWear Kids Shorts 152,Shorts,Kids,NovaWear,TrendCart,1623.0,1168.56,28.0,Winter,4.9,23
+P0152,NovaWear Kids Shorts 152,Shorts,Kids,NovaWear,StyleMart,1623.0,551.82,66.0,Winter,4.9,9
+P0153,Everyday Co. Men T-Shirt 153,T-Shirt,Men,Everyday Co.,TrendCart,2439.0,1048.77,57.0,All Season,4.0,130
+P0153,Everyday Co. Men T-Shirt 153,T-Shirt,Men,Everyday Co.,MegaWear,2439.0,1341.45,45.0,All Season,4.0,98
+P0153,Everyday Co. Men T-Shirt 153,T-Shirt,Men,Everyday Co.,StyleMart,2439.0,926.82,62.0,All Season,4.0,94
+P0154,StyleWorks Men Sneakers 154,Sneakers,Men,StyleWorks,StyleMart,906.0,670.44,26.0,Winter,3.8,116
+P0154,StyleWorks Men Sneakers 154,Sneakers,Men,StyleWorks,FashionHub,906.0,788.22,13.0,Winter,3.8,81
+P0154,StyleWorks Men Sneakers 154,Sneakers,Men,StyleWorks,TrendCart,906.0,616.08,32.0,Winter,3.8,27
+P0155,BlueOak Men T-Shirt 155,T-Shirt,Men,BlueOak,StyleMart,1374.0,1154.16,16.0,Monsoon,3.8,107
+P0155,BlueOak Men T-Shirt 155,T-Shirt,Men,BlueOak,FashionHub,1374.0,467.16,66.0,Monsoon,3.8,115
+P0155,BlueOak Men T-Shirt 155,T-Shirt,Men,BlueOak,TrendCart,1374.0,1140.42,17.0,Monsoon,3.8,124
+P0156,Everyday Co. Women Dress 156,Dress,Women,Everyday Co.,FashionHub,3308.0,2050.96,38.0,Summer,3.8,72
+P0156,Everyday Co. Women Dress 156,Dress,Women,Everyday Co.,TrendCart,3308.0,1157.8,65.0,Summer,3.8,63
+P0156,Everyday Co. Women Dress 156,Dress,Women,Everyday Co.,StyleMart,3308.0,1025.48,69.0,Summer,3.8,10
+P0157,NorthPeak Women Top 157,Top,Women,NorthPeak,FashionHub,4429.0,1594.44,64.0,Monsoon,2.9,42
+P0157,NorthPeak Women Top 157,Top,Women,NorthPeak,StyleMart,4429.0,2834.56,36.0,Monsoon,2.9,108
+P0157,NorthPeak Women Top 157,Top,Women,NorthPeak,MegaWear,4429.0,4074.68,8.0,Monsoon,2.9,120
+P0158,TrendStreet Women Handbag 158,Handbag,Women,TrendStreet,FashionHub,4776.0,3629.76,24.0,All Season,4.2,52
+P0158,TrendStreet Women Handbag 158,Handbag,Women,TrendStreet,MegaWear,4776.0,3199.92,33.0,All Season,4.2,100
+P0158,TrendStreet Women Handbag 158,Handbag,Women,TrendStreet,TrendCart,4776.0,2101.44,56.0,All Season,4.2,101
+P0159,CottonCraft Kids Shoes 159,Shoes,Kids,CottonCraft,StyleMart,3753.0,2439.45,35.0,Winter,4.6,80
+P0159,CottonCraft Kids Shoes 159,Shoes,Kids,CottonCraft,FashionHub,3753.0,3039.93,19.0,Winter,4.6,90
+P0159,CottonCraft Kids Shoes 159,Shoes,Kids,CottonCraft,TrendCart,3753.0,1726.38,54.0,Winter,4.6,52
+P0160,CottonCraft Men T-Shirt 160,T-Shirt,Men,CottonCraft,TrendCart,3909.0,3479.01,11.0,Summer,4.8,144
+P0160,CottonCraft Men T-Shirt 160,T-Shirt,Men,CottonCraft,StyleMart,3909.0,1680.87,57.0,Summer,4.8,23
+P0160,CottonCraft Men T-Shirt 160,T-Shirt,Men,CottonCraft,MegaWear,3909.0,3009.93,23.0,Summer,4.8,29
+P0161,Everyday Co. Men Jeans 161,Jeans,Men,Everyday Co.,TrendCart,1457.0,1049.04,28.0,All Season,4.5,118
+P0161,Everyday Co. Men Jeans 161,Jeans,Men,Everyday Co.,MegaWear,1457.0,932.48,36.0,All Season,4.5,121
+P0161,Everyday Co. Men Jeans 161,Jeans,Men,Everyday Co.,FashionHub,1457.0,1253.02,14.0,All Season,4.5,58
+P0162,CottonCraft Men Jeans 162,Jeans,Men,CottonCraft,TrendCart,1111.0,888.8,20.0,Monsoon,4.4,118
+P0162,CottonCraft Men Jeans 162,Jeans,Men,CottonCraft,StyleMart,1111.0,633.27,43.0,Monsoon,4.4,112
+P0162,CottonCraft Men Jeans 162,Jeans,Men,CottonCraft,FashionHub,1111.0,977.68,12.0,Monsoon,4.4,123
+P0163,NovaWear Women Jeans 163,Jeans,Women,NovaWear,TrendCart,1949.0,1364.3,30.0,Summer,3.6,108
+P0163,NovaWear Women Jeans 163,Jeans,Women,NovaWear,FashionHub,1949.0,1559.2,20.0,Summer,3.6,137
+P0163,NovaWear Women Jeans 163,Jeans,Women,NovaWear,MegaWear,1949.0,896.54,54.0,Summer,3.6,26
+P0164,CottonCraft Men Jeans 164,Jeans,Men,CottonCraft,MegaWear,1131.0,678.6,40.0,Summer,3.5,115
+P0164,CottonCraft Men Jeans 164,Jeans,Men,CottonCraft,FashionHub,1131.0,1040.52,8.0,Summer,3.5,140
+P0164,CottonCraft Men Jeans 164,Jeans,Men,CottonCraft,StyleMart,1131.0,803.01,29.0,Summer,3.5,75
+P0165,NovaWear Women Dress 165,Dress,Women,NovaWear,FashionHub,3891.0,1673.13,57.0,All Season,4.1,54
+P0165,NovaWear Women Dress 165,Dress,Women,NovaWear,MegaWear,3891.0,2529.15,35.0,All Season,4.1,114
+P0165,NovaWear Women Dress 165,Dress,Women,NovaWear,TrendCart,3891.0,3501.9,10.0,All Season,4.1,107
+P0166,ModeLane Women Dress 166,Dress,Women,ModeLane,FashionHub,3167.0,950.1,70.0,Winter,4.0,16
+P0166,ModeLane Women Dress 166,Dress,Women,ModeLane,TrendCart,3167.0,1520.16,52.0,Winter,4.0,34
+P0166,ModeLane Women Dress 166,Dress,Women,ModeLane,MegaWear,3167.0,2628.61,17.0,Winter,4.0,119
+P0167,ClassicFit Kids Shoes 167,Shoes,Kids,ClassicFit,FashionHub,4139.0,3228.42,22.0,All Season,4.8,124
+P0167,ClassicFit Kids Shoes 167,Shoes,Kids,ClassicFit,TrendCart,4139.0,2276.45,45.0,All Season,4.8,94
+P0167,ClassicFit Kids Shoes 167,Shoes,Kids,ClassicFit,MegaWear,4139.0,1407.26,66.0,All Season,4.8,65
+P0168,BlueOak Women Top 168,Top,Women,BlueOak,FashionHub,2058.0,926.1,55.0,Summer,3.2,60
+P0168,BlueOak Women Top 168,Top,Women,BlueOak,TrendCart,2058.0,1893.36,8.0,Summer,3.2,125
+P0168,BlueOak Women Top 168,Top,Women,BlueOak,MegaWear,2058.0,1955.1,5.0,Summer,3.2,102
+P0169,StyleWorks Men Jacket 169,Jacket,Men,StyleWorks,MegaWear,1662.0,847.62,49.0,All Season,3.4,150
+P0169,StyleWorks Men Jacket 169,Jacket,Men,StyleWorks,TrendCart,1662.0,698.04,58.0,All Season,3.4,63
+P0169,StyleWorks Men Jacket 169,Jacket,Men,StyleWorks,StyleMart,1662.0,1329.6,20.0,All Season,3.4,145
+P0170,Everyday Co. Kids Shorts 170,Shorts,Kids,Everyday Co.,FashionHub,1880.0,1034.0,45.0,Summer,3.8,116
+P0170,Everyday Co. Kids Shorts 170,Shorts,Kids,Everyday Co.,MegaWear,1880.0,1071.6,43.0,Summer,3.8,57
+P0170,Everyday Co. Kids Shorts 170,Shorts,Kids,Everyday Co.,StyleMart,1880.0,883.6,53.0,Summer,3.8,126
+P0171,UrbanThread Men Jacket 171,Jacket,Men,UrbanThread,TrendCart,3602.0,2197.22,39.0,Monsoon,5.0,110
+P0171,UrbanThread Men Jacket 171,Jacket,Men,UrbanThread,FashionHub,3602.0,1512.84,58.0,Monsoon,5.0,115
+P0171,UrbanThread Men Jacket 171,Jacket,Men,UrbanThread,StyleMart,3602.0,3241.8,10.0,Monsoon,5.0,21
+P0172,StyleWorks Women Top 172,Top,Women,StyleWorks,TrendCart,2479.0,1165.13,53.0,Summer,3.2,130
+P0172,StyleWorks Women Top 172,Top,Women,StyleWorks,FashionHub,2479.0,1512.19,39.0,Summer,3.2,96
+P0172,StyleWorks Women Top 172,Top,Women,StyleWorks,StyleMart,2479.0,1165.13,53.0,Summer,3.2,104
+P0173,ModeLane Kids T-Shirt 173,T-Shirt,Kids,ModeLane,MegaWear,4053.0,1864.38,54.0,Winter,4.8,146
+P0173,ModeLane Kids T-Shirt 173,T-Shirt,Kids,ModeLane,FashionHub,4053.0,3607.17,11.0,Winter,4.8,62
+P0173,ModeLane Kids T-Shirt 173,T-Shirt,Kids,ModeLane,TrendCart,4053.0,2634.45,35.0,Winter,4.8,19
+P0174,ModeLane Men Jeans 174,Jeans,Men,ModeLane,FashionHub,2996.0,1587.88,47.0,Summer,4.6,40
+P0174,ModeLane Men Jeans 174,Jeans,Men,ModeLane,TrendCart,2996.0,1677.76,44.0,Summer,4.6,41
+P0174,ModeLane Men Jeans 174,Jeans,Men,ModeLane,MegaWear,2996.0,2636.48,12.0,Summer,4.6,38
+P0175,ClassicFit Men T-Shirt 175,T-Shirt,Men,ClassicFit,TrendCart,3274.0,3044.82,7.0,Winter,3.3,12
+P0175,ClassicFit Men T-Shirt 175,T-Shirt,Men,ClassicFit,FashionHub,3274.0,2782.9,15.0,Winter,3.3,118
+P0175,ClassicFit Men T-Shirt 175,T-Shirt,Men,ClassicFit,MegaWear,3274.0,1735.22,47.0,Winter,3.3,65
+P0176,CottonCraft Men Jacket 176,Jacket,Men,CottonCraft,TrendCart,5536.0,2159.04,61.0,Monsoon,4.7,130
+P0176,CottonCraft Men Jacket 176,Jacket,Men,CottonCraft,StyleMart,5536.0,3321.6,40.0,Monsoon,4.7,46
+P0176,CottonCraft Men Jacket 176,Jacket,Men,CottonCraft,FashionHub,5536.0,4927.04,11.0,Monsoon,4.7,93
+P0177,StyleWorks Women Kurti 177,Kurti,Women,StyleWorks,TrendCart,1080.0,410.4,62.0,All Season,4.9,28
+P0177,StyleWorks Women Kurti 177,Kurti,Women,StyleWorks,FashionHub,1080.0,658.8,39.0,All Season,4.9,148
+P0177,StyleWorks Women Kurti 177,Kurti,Women,StyleWorks,MegaWear,1080.0,496.8,54.0,All Season,4.9,6
+P0178,BlueOak Women Handbag 178,Handbag,Women,BlueOak,FashionHub,2010.0,1246.2,38.0,Winter,3.3,87
+P0178,BlueOak Women Handbag 178,Handbag,Women,BlueOak,MegaWear,2010.0,783.9,61.0,Winter,3.3,59
+P0178,BlueOak Women Handbag 178,Handbag,Women,BlueOak,TrendCart,2010.0,824.1,59.0,Winter,3.3,118
+P0179,NorthPeak Kids Shoes 179,Shoes,Kids,NorthPeak,StyleMart,4735.0,2036.05,57.0,Monsoon,4.3,68
+P0179,NorthPeak Kids Shoes 179,Shoes,Kids,NorthPeak,TrendCart,4735.0,1515.2,68.0,Monsoon,4.3,1
+P0179,NorthPeak Kids Shoes 179,Shoes,Kids,NorthPeak,FashionHub,4735.0,2272.8,52.0,Monsoon,4.3,122
+P0180,CottonCraft Kids Jacket 180,Jacket,Kids,CottonCraft,FashionHub,2370.0,1327.2,44.0,Winter,3.8,62
+P0180,CottonCraft Kids Jacket 180,Jacket,Kids,CottonCraft,TrendCart,2370.0,1303.5,45.0,Winter,3.8,132
+P0180,CottonCraft Kids Jacket 180,Jacket,Kids,CottonCraft,StyleMart,2370.0,2109.3,11.0,Winter,3.8,42
+P0181,CottonCraft Women Kurti 181,Kurti,Women,CottonCraft,FashionHub,3815.0,2784.95,27.0,All Season,4.7,35
+P0181,CottonCraft Women Kurti 181,Kurti,Women,CottonCraft,StyleMart,3815.0,2098.25,45.0,All Season,4.7,44
+P0181,CottonCraft Women Kurti 181,Kurti,Women,CottonCraft,TrendCart,3815.0,1983.8,48.0,All Season,4.7,141
+P0182,ModeLane Men Sneakers 182,Sneakers,Men,ModeLane,TrendCart,1631.0,1076.46,34.0,All Season,4.0,52
+P0182,ModeLane Men Sneakers 182,Sneakers,Men,ModeLane,StyleMart,1631.0,668.71,59.0,All Season,4.0,130
+P0182,ModeLane Men Sneakers 182,Sneakers,Men,ModeLane,MegaWear,1631.0,750.26,54.0,All Season,4.0,4
+P0183,ClassicFit Women Jeans 183,Jeans,Women,ClassicFit,FashionHub,5255.0,2417.3,54.0,Summer,4.4,110
+P0183,ClassicFit Women Jeans 183,Jeans,Women,ClassicFit,StyleMart,5255.0,1944.35,63.0,Summer,4.4,44
+P0183,ClassicFit Women Jeans 183,Jeans,Women,ClassicFit,MegaWear,5255.0,4256.55,19.0,Summer,4.4,82
+P0184,TrendStreet Women Jeans 184,Jeans,Women,TrendStreet,FashionHub,1774.0,1561.12,12.0,All Season,2.9,95
+P0184,TrendStreet Women Jeans 184,Jeans,Women,TrendStreet,TrendCart,1774.0,1259.54,29.0,All Season,2.9,112
+P0184,TrendStreet Women Jeans 184,Jeans,Women,TrendStreet,StyleMart,1774.0,603.16,66.0,All Season,2.9,80
+P0185,ModeLane Women Dress 185,Dress,Women,ModeLane,MegaWear,741.0,533.52,28.0,Monsoon,3.2,146
+P0185,ModeLane Women Dress 185,Dress,Women,ModeLane,FashionHub,741.0,422.37,43.0,Monsoon,3.2,19
+P0185,ModeLane Women Dress 185,Dress,Women,ModeLane,TrendCart,741.0,637.26,14.0,Monsoon,3.2,39
+P0186,BlueOak Kids Jacket 186,Jacket,Kids,BlueOak,MegaWear,5561.0,4615.63,17.0,All Season,3.2,18
+P0186,BlueOak Kids Jacket 186,Jacket,Kids,BlueOak,TrendCart,5561.0,3892.7,30.0,All Season,3.2,10
+P0186,BlueOak Kids Jacket 186,Jacket,Kids,BlueOak,FashionHub,5561.0,5060.51,9.0,All Season,3.2,149
+P0187,StyleWorks Men T-Shirt 187,T-Shirt,Men,StyleWorks,TrendCart,3355.0,1241.35,63.0,All Season,4.1,46
+P0187,StyleWorks Men T-Shirt 187,T-Shirt,Men,StyleWorks,FashionHub,3355.0,1778.15,47.0,All Season,4.1,66
+P0187,StyleWorks Men T-Shirt 187,T-Shirt,Men,StyleWorks,MegaWear,3355.0,2046.55,39.0,All Season,4.1,141
+P0188,TrendStreet Women Kurti 188,Kurti,Women,TrendStreet,StyleMart,2336.0,1588.48,32.0,Summer,3.2,23
+P0188,TrendStreet Women Kurti 188,Kurti,Women,TrendStreet,FashionHub,2336.0,1074.56,54.0,Summer,3.2,37
+P0188,TrendStreet Women Kurti 188,Kurti,Women,TrendStreet,TrendCart,2336.0,1004.48,57.0,Summer,3.2,127
+P0189,BlueOak Men Sneakers 189,Sneakers,Men,BlueOak,FashionHub,4015.0,3252.15,19.0,All Season,3.0,68
+P0189,BlueOak Men Sneakers 189,Sneakers,Men,BlueOak,MegaWear,4015.0,2007.5,50.0,All Season,3.0,98
+P0189,BlueOak Men Sneakers 189,Sneakers,Men,BlueOak,StyleMart,4015.0,1405.25,65.0,All Season,3.0,16
+P0190,NorthPeak Women Top 190,Top,Women,NorthPeak,TrendCart,2022.0,687.48,66.0,Winter,4.2,20
+P0190,NorthPeak Women Top 190,Top,Women,NorthPeak,MegaWear,2022.0,1496.28,26.0,Winter,4.2,104
+P0190,NorthPeak Women Top 190,Top,Women,NorthPeak,StyleMart,2022.0,1112.1,45.0,Winter,4.2,101
+P0191,UrbanThread Women Kurti 191,Kurti,Women,UrbanThread,MegaWear,4606.0,3039.96,34.0,Winter,3.7,125
+P0191,UrbanThread Women Kurti 191,Kurti,Women,UrbanThread,TrendCart,4606.0,2118.76,54.0,Winter,3.7,116
+P0191,UrbanThread Women Kurti 191,Kurti,Women,UrbanThread,FashionHub,4606.0,3684.8,20.0,Winter,3.7,127
+P0192,UrbanThread Women Handbag 192,Handbag,Women,UrbanThread,FashionHub,4657.0,1583.38,66.0,All Season,3.9,74
+P0192,UrbanThread Women Handbag 192,Handbag,Women,UrbanThread,MegaWear,4657.0,1490.24,68.0,All Season,3.9,79
+P0192,UrbanThread Women Handbag 192,Handbag,Women,UrbanThread,TrendCart,4657.0,2468.21,47.0,All Season,3.9,90
+P0193,UrbanThread Women Dress 193,Dress,Women,UrbanThread,StyleMart,2694.0,1751.1,35.0,Monsoon,3.9,146
+P0193,UrbanThread Women Dress 193,Dress,Women,UrbanThread,TrendCart,2694.0,862.08,68.0,Monsoon,3.9,77
+P0193,UrbanThread Women Dress 193,Dress,Women,UrbanThread,MegaWear,2694.0,1778.04,34.0,Monsoon,3.9,88
+P0194,StyleWorks Men T-Shirt 194,T-Shirt,Men,StyleWorks,FashionHub,932.0,456.68,51.0,Monsoon,3.8,4
+P0194,StyleWorks Men T-Shirt 194,T-Shirt,Men,StyleWorks,TrendCart,932.0,754.92,19.0,Monsoon,3.8,86
+P0194,StyleWorks Men T-Shirt 194,T-Shirt,Men,StyleWorks,StyleMart,932.0,288.92,69.0,Monsoon,3.8,23
+P0195,StyleWorks Kids Jacket 195,Jacket,Kids,StyleWorks,TrendCart,2648.0,1191.6,55.0,Monsoon,3.5,23
+P0195,StyleWorks Kids Jacket 195,Jacket,Kids,StyleWorks,FashionHub,2648.0,2118.4,20.0,Monsoon,3.5,37
+P0195,StyleWorks Kids Jacket 195,Jacket,Kids,StyleWorks,StyleMart,2648.0,953.28,64.0,Monsoon,3.5,142
+P0196,ModeLane Women Jeans 196,Jeans,Women,ModeLane,TrendCart,5157.0,2578.5,50.0,Winter,3.3,39
+P0196,ModeLane Women Jeans 196,Jeans,Women,ModeLane,StyleMart,5157.0,2733.21,47.0,Winter,3.3,87
+P0196,ModeLane Women Jeans 196,Jeans,Women,ModeLane,MegaWear,5157.0,2372.22,54.0,Winter,3.3,150
+P0197,Everyday Co. Kids T-Shirt 197,T-Shirt,Kids,Everyday Co.,MegaWear,2307.0,1407.27,39.0,Monsoon,4.7,100
+P0197,Everyday Co. Kids T-Shirt 197,T-Shirt,Kids,Everyday Co.,StyleMart,2307.0,945.87,59.0,Monsoon,4.7,33
+P0197,Everyday Co. Kids T-Shirt 197,T-Shirt,Kids,Everyday Co.,FashionHub,2307.0,1730.25,25.0,Monsoon,4.7,141
+P0198,ModeLane Kids Dress 198,Dress,Kids,ModeLane,MegaWear,5915.0,3134.95,47.0,All Season,4.6,82
+P0198,ModeLane Kids Dress 198,Dress,Kids,ModeLane,TrendCart,5915.0,5323.5,10.0,All Season,4.6,84
+P0198,ModeLane Kids Dress 198,Dress,Kids,ModeLane,StyleMart,5915.0,4968.6,16.0,All Season,4.6,76
+P0199,ModeLane Women Jeans 199,Jeans,Women,ModeLane,MegaWear,4199.0,3485.17,17.0,Monsoon,3.5,80
+P0199,ModeLane Women Jeans 199,Jeans,Women,ModeLane,TrendCart,4199.0,1637.61,61.0,Monsoon,3.5,148
+P0199,ModeLane Women Jeans 199,Jeans,Women,ModeLane,FashionHub,4199.0,2771.34,34.0,Monsoon,3.5,8
+P0200,ClassicFit Women Top 200,Top,Women,ClassicFit,TrendCart,3501.0,1295.37,63.0,Summer,3.5,41
+P0200,ClassicFit Women Top 200,Top,Women,ClassicFit,MegaWear,3501.0,1750.5,50.0,Summer,3.5,9
+P0200,ClassicFit Women Top 200,Top,Women,ClassicFit,FashionHub,3501.0,3325.95,5.0,Summer,3.5,8
+P0201,UrbanThread Women Handbag 201,Handbag,Women,UrbanThread,StyleMart,523.0,345.18,34.0,All Season,3.1,57
+P0201,UrbanThread Women Handbag 201,Handbag,Women,UrbanThread,FashionHub,523.0,475.93,9.0,All Season,3.1,68
+P0201,UrbanThread Women Handbag 201,Handbag,Women,UrbanThread,MegaWear,523.0,224.89,57.0,All Season,3.1,94
+P0202,Everyday Co. Men Sneakers 202,Sneakers,Men,Everyday Co.,MegaWear,1399.0,587.58,58.0,Monsoon,4.0,99
+P0202,Everyday Co. Men Sneakers 202,Sneakers,Men,Everyday Co.,StyleMart,1399.0,1203.14,14.0,Monsoon,4.0,109
+P0202,Everyday Co. Men Sneakers 202,Sneakers,Men,Everyday Co.,FashionHub,1399.0,1161.17,17.0,Monsoon,4.0,90
+P0203,ModeLane Kids Jacket 203,Jacket,Kids,ModeLane,TrendCart,3532.0,3249.44,8.0,Winter,3.8,15
+P0203,ModeLane Kids Jacket 203,Jacket,Kids,ModeLane,MegaWear,3532.0,2543.04,28.0,Winter,3.8,72
+P0203,ModeLane Kids Jacket 203,Jacket,Kids,ModeLane,StyleMart,3532.0,1730.68,51.0,Winter,3.8,54
+P0204,Everyday Co. Women Dress 204,Dress,Women,Everyday Co.,TrendCart,4005.0,3684.6,8.0,Summer,4.5,15
+P0204,Everyday Co. Women Dress 204,Dress,Women,Everyday Co.,MegaWear,4005.0,1521.9,62.0,Summer,4.5,71
+P0204,Everyday Co. Women Dress 204,Dress,Women,Everyday Co.,StyleMart,4005.0,2202.75,45.0,Summer,4.5,91
+P0205,UrbanThread Men T-Shirt 205,T-Shirt,Men,UrbanThread,StyleMart,5241.0,2148.81,59.0,Summer,3.8,85
+P0205,UrbanThread Men T-Shirt 205,T-Shirt,Men,UrbanThread,TrendCart,5241.0,1781.94,66.0,Summer,3.8,65
+P0205,UrbanThread Men T-Shirt 205,T-Shirt,Men,UrbanThread,FashionHub,5241.0,4297.62,18.0,Summer,3.8,91
+P0206,CottonCraft Men Sneakers 206,Sneakers,Men,CottonCraft,StyleMart,5578.0,4629.74,17.0,Monsoon,2.8,136
+P0206,CottonCraft Men Sneakers 206,Sneakers,Men,CottonCraft,MegaWear,5578.0,4462.4,20.0,Monsoon,2.8,146
+P0206,CottonCraft Men Sneakers 206,Sneakers,Men,CottonCraft,TrendCart,5578.0,4629.74,17.0,Monsoon,2.8,83
+P0207,NovaWear Men T-Shirt 207,T-Shirt,Men,NovaWear,FashionHub,737.0,626.45,15.0,Monsoon,4.2,100
+P0207,NovaWear Men T-Shirt 207,T-Shirt,Men,NovaWear,MegaWear,737.0,346.39,53.0,Monsoon,4.2,107
+P0207,NovaWear Men T-Shirt 207,T-Shirt,Men,NovaWear,StyleMart,737.0,670.67,9.0,Monsoon,4.2,106
+P0208,Everyday Co. Kids Shoes 208,Shoes,Kids,Everyday Co.,TrendCart,3044.0,2861.36,6.0,Monsoon,3.5,55
+P0208,Everyday Co. Kids Shoes 208,Shoes,Kids,Everyday Co.,MegaWear,3044.0,943.64,69.0,Monsoon,3.5,26
+P0208,Everyday Co. Kids Shoes 208,Shoes,Kids,Everyday Co.,StyleMart,3044.0,2161.24,29.0,Monsoon,3.5,33
+P0209,ClassicFit Women Jeans 209,Jeans,Women,ClassicFit,TrendCart,3316.0,1293.24,61.0,Monsoon,3.3,118
+P0209,ClassicFit Women Jeans 209,Jeans,Women,ClassicFit,StyleMart,3316.0,2652.8,20.0,Monsoon,3.3,89
+P0209,ClassicFit Women Jeans 209,Jeans,Women,ClassicFit,MegaWear,3316.0,1823.8,45.0,Monsoon,3.3,72
+P0210,UrbanThread Men Sneakers 210,Sneakers,Men,UrbanThread,StyleMart,4279.0,1668.81,61.0,Monsoon,3.1,51
+P0210,UrbanThread Men Sneakers 210,Sneakers,Men,UrbanThread,MegaWear,4279.0,3209.25,25.0,Monsoon,3.1,10
+P0210,UrbanThread Men Sneakers 210,Sneakers,Men,UrbanThread,FashionHub,4279.0,2909.72,32.0,Monsoon,3.1,71
+P0211,NorthPeak Women Dress 211,Dress,Women,NorthPeak,MegaWear,3263.0,2153.58,34.0,Winter,4.7,120
+P0211,NorthPeak Women Dress 211,Dress,Women,NorthPeak,StyleMart,3263.0,1076.79,67.0,Winter,4.7,37
+P0211,NorthPeak Women Dress 211,Dress,Women,NorthPeak,TrendCart,3263.0,1729.39,47.0,Winter,4.7,28
+P0212,BlueOak Kids T-Shirt 212,T-Shirt,Kids,BlueOak,MegaWear,3138.0,1882.8,40.0,Winter,3.1,43
+P0212,BlueOak Kids T-Shirt 212,T-Shirt,Kids,BlueOak,TrendCart,3138.0,2039.7,35.0,Winter,3.1,21
+P0212,BlueOak Kids T-Shirt 212,T-Shirt,Kids,BlueOak,FashionHub,3138.0,2573.16,18.0,Winter,3.1,66
+P0213,Everyday Co. Women Jeans 213,Jeans,Women,Everyday Co.,TrendCart,1904.0,1009.12,47.0,Winter,2.9,114
+P0213,Everyday Co. Women Jeans 213,Jeans,Women,Everyday Co.,StyleMart,1904.0,1675.52,12.0,Winter,2.9,62
+P0213,Everyday Co. Women Jeans 213,Jeans,Women,Everyday Co.,MegaWear,1904.0,1808.8,5.0,Winter,2.9,68
+P0214,CottonCraft Women Top 214,Top,Women,CottonCraft,TrendCart,2605.0,2240.3,14.0,All Season,3.6,3
+P0214,CottonCraft Women Top 214,Top,Women,CottonCraft,MegaWear,2605.0,1406.7,46.0,All Season,3.6,77
+P0214,CottonCraft Women Top 214,Top,Women,CottonCraft,StyleMart,2605.0,1198.3,54.0,All Season,3.6,52
+P0215,StyleWorks Women Kurti 215,Kurti,Women,StyleWorks,TrendCart,943.0,424.35,55.0,All Season,4.9,136
+P0215,StyleWorks Women Kurti 215,Kurti,Women,StyleWorks,FashionHub,943.0,726.11,23.0,All Season,4.9,116
+P0215,StyleWorks Women Kurti 215,Kurti,Women,StyleWorks,MegaWear,943.0,414.92,56.0,All Season,4.9,75
+P0216,ClassicFit Kids Shoes 216,Shoes,Kids,ClassicFit,TrendCart,5892.0,2533.56,57.0,Monsoon,3.8,50
+P0216,ClassicFit Kids Shoes 216,Shoes,Kids,ClassicFit,FashionHub,5892.0,5243.88,11.0,Monsoon,3.8,149
+P0216,ClassicFit Kids Shoes 216,Shoes,Kids,ClassicFit,MegaWear,5892.0,4890.36,17.0,Monsoon,3.8,2
+P0217,NovaWear Women Dress 217,Dress,Women,NovaWear,StyleMart,3268.0,2843.16,13.0,Winter,3.9,31
+P0217,NovaWear Women Dress 217,Dress,Women,NovaWear,FashionHub,3268.0,3006.56,8.0,Winter,3.9,109
+P0217,NovaWear Women Dress 217,Dress,Women,NovaWear,MegaWear,3268.0,1078.44,67.0,Winter,3.9,148
+P0218,UrbanThread Women Top 218,Top,Women,UrbanThread,FashionHub,906.0,280.86,69.0,Monsoon,4.8,39
+P0218,UrbanThread Women Top 218,Top,Women,UrbanThread,MegaWear,906.0,335.22,63.0,Monsoon,4.8,76
+P0218,UrbanThread Women Top 218,Top,Women,UrbanThread,TrendCart,906.0,434.88,52.0,Monsoon,4.8,129
+P0219,NorthPeak Women Dress 219,Dress,Women,NorthPeak,StyleMart,2714.0,2252.62,17.0,All Season,3.7,106
+P0219,NorthPeak Women Dress 219,Dress,Women,NorthPeak,FashionHub,2714.0,2062.64,24.0,All Season,3.7,30
+P0219,NorthPeak Women Dress 219,Dress,Women,NorthPeak,TrendCart,2714.0,2524.02,7.0,All Season,3.7,60
+P0220,TrendStreet Men Jeans 220,Jeans,Men,TrendStreet,TrendCart,4207.0,2902.83,31.0,Winter,4.3,52
+P0220,TrendStreet Men Jeans 220,Jeans,Men,TrendStreet,FashionHub,4207.0,3155.25,25.0,Winter,4.3,108
+P0220,TrendStreet Men Jeans 220,Jeans,Men,TrendStreet,StyleMart,4207.0,2734.55,35.0,Winter,4.3,70
+P0221,NovaWear Men T-Shirt 221,T-Shirt,Men,NovaWear,FashionHub,710.0,660.3,7.0,Monsoon,3.3,85
+P0221,NovaWear Men T-Shirt 221,T-Shirt,Men,NovaWear,StyleMart,710.0,447.3,37.0,Monsoon,3.3,83
+P0221,NovaWear Men T-Shirt 221,T-Shirt,Men,NovaWear,MegaWear,710.0,617.7,13.0,Monsoon,3.3,143
+P0222,CottonCraft Women Top 222,Top,Women,CottonCraft,MegaWear,1131.0,769.08,32.0,Winter,4.9,107
+P0222,CottonCraft Women Top 222,Top,Women,CottonCraft,FashionHub,1131.0,565.5,50.0,Winter,4.9,149
+P0222,CottonCraft Women Top 222,Top,Women,CottonCraft,StyleMart,1131.0,712.53,37.0,Winter,4.9,51
+P0223,Everyday Co. Men T-Shirt 223,T-Shirt,Men,Everyday Co.,StyleMart,5021.0,1707.14,66.0,Monsoon,3.2,91
+P0223,Everyday Co. Men T-Shirt 223,T-Shirt,Men,Everyday Co.,TrendCart,5021.0,3916.38,22.0,Monsoon,3.2,39
+P0223,Everyday Co. Men T-Shirt 223,T-Shirt,Men,Everyday Co.,FashionHub,5021.0,4669.53,7.0,Monsoon,3.2,142
+P0224,CottonCraft Men T-Shirt 224,T-Shirt,Men,CottonCraft,MegaWear,1932.0,1313.76,32.0,All Season,3.4,58
+P0224,CottonCraft Men T-Shirt 224,T-Shirt,Men,CottonCraft,FashionHub,1932.0,598.92,69.0,All Season,3.4,51
+P0224,CottonCraft Men T-Shirt 224,T-Shirt,Men,CottonCraft,TrendCart,1932.0,1410.36,27.0,All Season,3.4,49
+P0225,UrbanThread Men Jacket 225,Jacket,Men,UrbanThread,MegaWear,1664.0,1031.68,38.0,Summer,4.5,120
+P0225,UrbanThread Men Jacket 225,Jacket,Men,UrbanThread,StyleMart,1664.0,998.4,40.0,Summer,4.5,140
+P0225,UrbanThread Men Jacket 225,Jacket,Men,UrbanThread,TrendCart,1664.0,1248.0,25.0,Summer,4.5,5
+P0226,TrendStreet Women Kurti 226,Kurti,Women,TrendStreet,StyleMart,5126.0,2306.7,55.0,Winter,3.8,46
+P0226,TrendStreet Women Kurti 226,Kurti,Women,TrendStreet,FashionHub,5126.0,4664.66,9.0,Winter,3.8,140
+P0226,TrendStreet Women Kurti 226,Kurti,Women,TrendStreet,TrendCart,5126.0,3229.38,37.0,Winter,3.8,14
+P0227,TrendStreet Kids Dress 227,Dress,Kids,TrendStreet,FashionHub,602.0,258.86,57.0,Summer,4.2,121
+P0227,TrendStreet Kids Dress 227,Dress,Kids,TrendStreet,MegaWear,602.0,337.12,44.0,Summer,4.2,78
+P0227,TrendStreet Kids Dress 227,Dress,Kids,TrendStreet,TrendCart,602.0,234.78,61.0,Summer,4.2,52
+P0228,ClassicFit Men T-Shirt 228,T-Shirt,Men,ClassicFit,StyleMart,2718.0,1060.02,61.0,All Season,3.8,64
+P0228,ClassicFit Men T-Shirt 228,T-Shirt,Men,ClassicFit,FashionHub,2718.0,2500.56,8.0,All Season,3.8,132
+P0228,ClassicFit Men T-Shirt 228,T-Shirt,Men,ClassicFit,TrendCart,2718.0,2255.94,17.0,All Season,3.8,40
+P0229,ModeLane Kids Jacket 229,Jacket,Kids,ModeLane,StyleMart,4638.0,2875.56,38.0,Winter,3.9,7
+P0229,ModeLane Kids Jacket 229,Jacket,Kids,ModeLane,TrendCart,4638.0,3942.3,15.0,Winter,3.9,115
+P0229,ModeLane Kids Jacket 229,Jacket,Kids,ModeLane,FashionHub,4638.0,3339.36,28.0,Winter,3.9,91
+P0230,ModeLane Women Jeans 230,Jeans,Women,ModeLane,FashionHub,5012.0,2856.84,43.0,All Season,4.9,126
+P0230,ModeLane Women Jeans 230,Jeans,Women,ModeLane,TrendCart,5012.0,4260.2,15.0,All Season,4.9,21
+P0230,ModeLane Women Jeans 230,Jeans,Women,ModeLane,MegaWear,5012.0,1704.08,66.0,All Season,4.9,79
+P0231,NovaWear Men Jeans 231,Jeans,Men,NovaWear,MegaWear,2097.0,1216.26,42.0,Monsoon,3.4,57
+P0231,NovaWear Men Jeans 231,Jeans,Men,NovaWear,TrendCart,2097.0,1006.56,52.0,Monsoon,3.4,39
+P0231,NovaWear Men Jeans 231,Jeans,Men,NovaWear,FashionHub,2097.0,1929.24,8.0,Monsoon,3.4,50
+P0232,UrbanThread Kids Dress 232,Dress,Kids,UrbanThread,MegaWear,777.0,536.13,31.0,Monsoon,3.4,141
+P0232,UrbanThread Kids Dress 232,Dress,Kids,UrbanThread,StyleMart,777.0,606.06,22.0,Monsoon,3.4,135
+P0232,UrbanThread Kids Dress 232,Dress,Kids,UrbanThread,FashionHub,777.0,606.06,22.0,Monsoon,3.4,28
+P0233,Everyday Co. Men T-Shirt 233,T-Shirt,Men,Everyday Co.,TrendCart,2266.0,679.8,70.0,Monsoon,3.8,115
+P0233,Everyday Co. Men T-Shirt 233,T-Shirt,Men,Everyday Co.,MegaWear,2266.0,1472.9,35.0,Monsoon,3.8,47
+P0233,Everyday Co. Men T-Shirt 233,T-Shirt,Men,Everyday Co.,FashionHub,2266.0,861.08,62.0,Monsoon,3.8,38
+P0234,ClassicFit Kids Dress 234,Dress,Kids,ClassicFit,TrendCart,890.0,658.6,26.0,All Season,4.8,53
+P0234,ClassicFit Kids Dress 234,Dress,Kids,ClassicFit,FashionHub,890.0,445.0,50.0,All Season,4.8,68
+P0234,ClassicFit Kids Dress 234,Dress,Kids,ClassicFit,StyleMart,890.0,418.3,53.0,All Season,4.8,62
+P0235,NovaWear Men Shirt 235,Shirt,Men,NovaWear,FashionHub,5209.0,2708.68,48.0,Winter,4.4,15
+P0235,NovaWear Men Shirt 235,Shirt,Men,NovaWear,MegaWear,5209.0,3802.57,27.0,Winter,4.4,88
+P0235,NovaWear Men Shirt 235,Shirt,Men,NovaWear,StyleMart,5209.0,2708.68,48.0,Winter,4.4,67
+P0236,NovaWear Kids T-Shirt 236,T-Shirt,Kids,NovaWear,MegaWear,4590.0,1744.2,62.0,Winter,3.1,81
+P0236,NovaWear Kids T-Shirt 236,T-Shirt,Kids,NovaWear,StyleMart,4590.0,2983.5,35.0,Winter,3.1,44
+P0236,NovaWear Kids T-Shirt 236,T-Shirt,Kids,NovaWear,TrendCart,4590.0,1836.0,60.0,Winter,3.1,9
+P0237,NorthPeak Men Shirt 237,Shirt,Men,NorthPeak,TrendCart,4120.0,2884.0,30.0,Winter,3.2,36
+P0237,NorthPeak Men Shirt 237,Shirt,Men,NorthPeak,StyleMart,4120.0,3007.6,27.0,Winter,3.2,104
+P0237,NorthPeak Men Shirt 237,Shirt,Men,NorthPeak,FashionHub,4120.0,2472.0,40.0,Winter,3.2,150
+P0238,NorthPeak Men Jacket 238,Jacket,Men,NorthPeak,StyleMart,3689.0,2656.08,28.0,Winter,3.9,8
+P0238,NorthPeak Men Jacket 238,Jacket,Men,NorthPeak,FashionHub,3689.0,1807.61,51.0,Winter,3.9,64
+P0238,NorthPeak Men Jacket 238,Jacket,Men,NorthPeak,TrendCart,3689.0,1106.7,70.0,Winter,3.9,105
+P0239,ModeLane Kids Jacket 239,Jacket,Kids,ModeLane,MegaWear,504.0,312.48,38.0,Summer,4.0,12
+P0239,ModeLane Kids Jacket 239,Jacket,Kids,ModeLane,FashionHub,504.0,241.92,52.0,Summer,4.0,125
+P0239,ModeLane Kids Jacket 239,Jacket,Kids,ModeLane,TrendCart,504.0,191.52,62.0,Summer,4.0,90
+P0240,ModeLane Women Kurti 240,Kurti,Women,ModeLane,TrendCart,4624.0,2265.76,51.0,Monsoon,4.7,32
+P0240,ModeLane Women Kurti 240,Kurti,Women,ModeLane,FashionHub,4624.0,3930.4,15.0,Monsoon,4.7,129
+P0240,ModeLane Women Kurti 240,Kurti,Women,ModeLane,StyleMart,4624.0,2127.04,54.0,Monsoon,4.7,97
+P0241,StyleWorks Women Dress 241,Dress,Women,StyleWorks,MegaWear,5422.0,2006.14,63.0,Winter,4.3,107
+P0241,StyleWorks Women Dress 241,Dress,Women,StyleWorks,TrendCart,5422.0,2439.9,55.0,Winter,4.3,12
+P0241,StyleWorks Women Dress 241,Dress,Women,StyleWorks,FashionHub,5422.0,4446.04,18.0,Winter,4.3,41
+P0242,StyleWorks Kids Shorts 242,Shorts,Kids,StyleWorks,MegaWear,4364.0,3971.24,9.0,Monsoon,3.5,110
+P0242,StyleWorks Kids Shorts 242,Shorts,Kids,StyleWorks,StyleMart,4364.0,2400.2,45.0,Monsoon,3.5,6
+P0242,StyleWorks Kids Shorts 242,Shorts,Kids,StyleWorks,TrendCart,4364.0,1571.04,64.0,Monsoon,3.5,0
+P0243,ClassicFit Women Handbag 243,Handbag,Women,ClassicFit,TrendCart,2152.0,1592.48,26.0,All Season,3.8,118
+P0243,ClassicFit Women Handbag 243,Handbag,Women,ClassicFit,FashionHub,2152.0,1312.72,39.0,All Season,3.8,84
+P0243,ClassicFit Women Handbag 243,Handbag,Women,ClassicFit,StyleMart,2152.0,1441.84,33.0,All Season,3.8,44
+P0244,BlueOak Kids Dress 244,Dress,Kids,BlueOak,MegaWear,5971.0,5135.06,14.0,All Season,3.6,43
+P0244,BlueOak Kids Dress 244,Dress,Kids,BlueOak,FashionHub,5971.0,4597.67,23.0,All Season,3.6,26
+P0244,BlueOak Kids Dress 244,Dress,Kids,BlueOak,TrendCart,5971.0,5314.19,11.0,All Season,3.6,115
+P0245,ClassicFit Women Kurti 245,Kurti,Women,ClassicFit,StyleMart,5117.0,3991.26,22.0,Summer,2.9,60
+P0245,ClassicFit Women Kurti 245,Kurti,Women,ClassicFit,MegaWear,5117.0,1535.1,70.0,Summer,2.9,50
+P0245,ClassicFit Women Kurti 245,Kurti,Women,ClassicFit,FashionHub,5117.0,4195.94,18.0,Summer,2.9,18
+P0246,ModeLane Women Dress 246,Dress,Women,ModeLane,FashionHub,3187.0,1497.89,53.0,All Season,3.6,64
+P0246,ModeLane Women Dress 246,Dress,Women,ModeLane,TrendCart,3187.0,2836.43,11.0,All Season,3.6,104
+P0246,ModeLane Women Dress 246,Dress,Women,ModeLane,StyleMart,3187.0,2613.34,18.0,All Season,3.6,131
+P0247,Everyday Co. Men Shirt 247,Shirt,Men,Everyday Co.,StyleMart,4058.0,3084.08,24.0,Summer,3.2,1
+P0247,Everyday Co. Men Shirt 247,Shirt,Men,Everyday Co.,FashionHub,4058.0,1947.84,52.0,Summer,3.2,0
+P0247,Everyday Co. Men Shirt 247,Shirt,Men,Everyday Co.,MegaWear,4058.0,3692.78,9.0,Summer,3.2,149
+P0248,UrbanThread Kids Jacket 248,Jacket,Kids,UrbanThread,StyleMart,897.0,574.08,36.0,Winter,2.9,82
+P0248,UrbanThread Kids Jacket 248,Jacket,Kids,UrbanThread,FashionHub,897.0,403.65,55.0,Winter,2.9,64
+P0248,UrbanThread Kids Jacket 248,Jacket,Kids,UrbanThread,TrendCart,897.0,690.69,23.0,Winter,2.9,120
+P0249,Everyday Co. Women Dress 249,Dress,Women,Everyday Co.,MegaWear,5379.0,3442.56,36.0,All Season,3.1,14
+P0249,Everyday Co. Women Dress 249,Dress,Women,Everyday Co.,TrendCart,5379.0,1990.23,63.0,All Season,3.1,16
+P0249,Everyday Co. Women Dress 249,Dress,Women,Everyday Co.,StyleMart,5379.0,2797.08,48.0,All Season,3.1,138
+P0250,NovaWear Men Jacket 250,Jacket,Men,NovaWear,StyleMart,2743.0,1371.5,50.0,Summer,3.9,46
+P0250,NovaWear Men Jacket 250,Jacket,Men,NovaWear,FashionHub,2743.0,1234.35,55.0,Summer,3.9,37
+P0250,NovaWear Men Jacket 250,Jacket,Men,NovaWear,MegaWear,2743.0,1042.34,62.0,Summer,3.9,55
+P0251,NovaWear Men Sneakers 251,Sneakers,Men,NovaWear,MegaWear,1586.0,1268.8,20.0,Monsoon,3.1,65
+P0251,NovaWear Men Sneakers 251,Sneakers,Men,NovaWear,FashionHub,1586.0,1363.96,14.0,Monsoon,3.1,86
+P0251,NovaWear Men Sneakers 251,Sneakers,Men,NovaWear,TrendCart,1586.0,1506.7,5.0,Monsoon,3.1,17
+P0252,StyleWorks Women Dress 252,Dress,Women,StyleWorks,FashionHub,5927.0,4326.71,27.0,Winter,4.4,114
+P0252,StyleWorks Women Dress 252,Dress,Women,StyleWorks,MegaWear,5927.0,2370.8,60.0,Winter,4.4,54
+P0252,StyleWorks Women Dress 252,Dress,Women,StyleWorks,TrendCart,5927.0,3437.66,42.0,Winter,4.4,1
+P0253,ClassicFit Women Dress 253,Dress,Women,ClassicFit,StyleMart,5837.0,3268.72,44.0,Winter,3.2,33
+P0253,ClassicFit Women Dress 253,Dress,Women,ClassicFit,TrendCart,5837.0,2509.91,57.0,Winter,3.2,104
+P0253,ClassicFit Women Dress 253,Dress,Women,ClassicFit,FashionHub,5837.0,2685.02,54.0,Winter,3.2,70
+P0254,NorthPeak Kids Jacket 254,Jacket,Kids,NorthPeak,StyleMart,1783.0,1069.8,40.0,Monsoon,3.5,102
+P0254,NorthPeak Kids Jacket 254,Jacket,Kids,NorthPeak,TrendCart,1783.0,641.88,64.0,Monsoon,3.5,147
+P0254,NorthPeak Kids Jacket 254,Jacket,Kids,NorthPeak,MegaWear,1783.0,1123.29,37.0,Monsoon,3.5,62
+P0255,ModeLane Women Handbag 255,Handbag,Women,ModeLane,FashionHub,2350.0,799.0,66.0,Summer,3.3,115
+P0255,ModeLane Women Handbag 255,Handbag,Women,ModeLane,MegaWear,2350.0,2044.5,13.0,Summer,3.3,14
+P0255,ModeLane Women Handbag 255,Handbag,Women,ModeLane,StyleMart,2350.0,1927.0,18.0,Summer,3.3,113
+P0256,StyleWorks Men Jacket 256,Jacket,Men,StyleWorks,StyleMart,5440.0,4243.2,22.0,All Season,3.0,114
+P0256,StyleWorks Men Jacket 256,Jacket,Men,StyleWorks,FashionHub,5440.0,5004.8,8.0,All Season,3.0,125
+P0256,StyleWorks Men Jacket 256,Jacket,Men,StyleWorks,MegaWear,5440.0,2012.8,63.0,All Season,3.0,108
+P0257,CottonCraft Women Jeans 257,Jeans,Women,CottonCraft,TrendCart,5560.0,3725.2,33.0,Monsoon,4.9,101
+P0257,CottonCraft Women Jeans 257,Jeans,Women,CottonCraft,FashionHub,5560.0,2557.6,54.0,Monsoon,4.9,57
+P0257,CottonCraft Women Jeans 257,Jeans,Women,CottonCraft,StyleMart,5560.0,1668.0,70.0,Monsoon,4.9,75
+P0258,BlueOak Men T-Shirt 258,T-Shirt,Men,BlueOak,TrendCart,3419.0,1333.41,61.0,Winter,4.1,88
+P0258,BlueOak Men T-Shirt 258,T-Shirt,Men,BlueOak,FashionHub,3419.0,1572.74,54.0,Winter,4.1,88
+P0258,BlueOak Men T-Shirt 258,T-Shirt,Men,BlueOak,MegaWear,3419.0,2495.87,27.0,Winter,4.1,99
+P0259,BlueOak Women Dress 259,Dress,Women,BlueOak,StyleMart,1997.0,1777.33,11.0,All Season,4.2,15
+P0259,BlueOak Women Dress 259,Dress,Women,BlueOak,FashionHub,1997.0,1537.69,23.0,All Season,4.2,127
+P0259,BlueOak Women Dress 259,Dress,Women,BlueOak,MegaWear,1997.0,1218.17,39.0,All Season,4.2,147
+P0260,CottonCraft Women Handbag 260,Handbag,Women,CottonCraft,StyleMart,905.0,633.5,30.0,Winter,3.3,89
+P0260,CottonCraft Women Handbag 260,Handbag,Women,CottonCraft,FashionHub,905.0,289.6,68.0,Winter,3.3,89
+P0260,CottonCraft Women Handbag 260,Handbag,Women,CottonCraft,MegaWear,905.0,687.8,24.0,Winter,3.3,51
+P0261,NovaWear Women Handbag 261,Handbag,Women,NovaWear,TrendCart,599.0,515.14,14.0,Monsoon,3.9,56
+P0261,NovaWear Women Handbag 261,Handbag,Women,NovaWear,StyleMart,599.0,497.17,17.0,Monsoon,3.9,24
+P0261,NovaWear Women Handbag 261,Handbag,Women,NovaWear,FashionHub,599.0,425.29,29.0,Monsoon,3.9,138
+P0262,ClassicFit Women Handbag 262,Handbag,Women,ClassicFit,MegaWear,1714.0,685.6,60.0,All Season,3.5,116
+P0262,ClassicFit Women Handbag 262,Handbag,Women,ClassicFit,FashionHub,1714.0,737.02,57.0,All Season,3.5,121
+P0262,ClassicFit Women Handbag 262,Handbag,Women,ClassicFit,TrendCart,1714.0,994.12,42.0,All Season,3.5,16
+P0263,ClassicFit Women Handbag 263,Handbag,Women,ClassicFit,StyleMart,1447.0,882.67,39.0,Winter,2.9,149
+P0263,ClassicFit Women Handbag 263,Handbag,Women,ClassicFit,MegaWear,1447.0,853.73,41.0,Winter,2.9,97
+P0263,ClassicFit Women Handbag 263,Handbag,Women,ClassicFit,TrendCart,1447.0,1186.54,18.0,Winter,2.9,112
+P0264,StyleWorks Women Handbag 264,Handbag,Women,StyleWorks,MegaWear,588.0,235.2,60.0,Monsoon,4.9,8
+P0264,StyleWorks Women Handbag 264,Handbag,Women,StyleWorks,StyleMart,588.0,329.28,44.0,Monsoon,4.9,141
+P0264,StyleWorks Women Handbag 264,Handbag,Women,StyleWorks,TrendCart,588.0,305.76,48.0,Monsoon,4.9,141
+P0265,BlueOak Women Kurti 265,Kurti,Women,BlueOak,TrendCart,5330.0,4264.0,20.0,Winter,3.7,47
+P0265,BlueOak Women Kurti 265,Kurti,Women,BlueOak,FashionHub,5330.0,2132.0,60.0,Winter,3.7,54
+P0265,BlueOak Women Kurti 265,Kurti,Women,BlueOak,StyleMart,5330.0,4583.8,14.0,Winter,3.7,3
+P0266,ClassicFit Women Top 266,Top,Women,ClassicFit,FashionHub,1603.0,1218.28,24.0,Winter,4.0,137
+P0266,ClassicFit Women Top 266,Top,Women,ClassicFit,MegaWear,1603.0,1074.01,33.0,Winter,4.0,22
+P0266,ClassicFit Women Top 266,Top,Women,ClassicFit,StyleMart,1603.0,512.96,68.0,Winter,4.0,137
+P0267,NovaWear Kids Jacket 267,Jacket,Kids,NovaWear,StyleMart,1826.0,1716.44,6.0,Monsoon,4.2,5
+P0267,NovaWear Kids Jacket 267,Jacket,Kids,NovaWear,MegaWear,1826.0,584.32,68.0,Monsoon,4.2,137
+P0267,NovaWear Kids Jacket 267,Jacket,Kids,NovaWear,TrendCart,1826.0,1040.82,43.0,Monsoon,4.2,26
+P0268,CottonCraft Men Jacket 268,Jacket,Men,CottonCraft,TrendCart,468.0,191.88,59.0,All Season,3.9,37
+P0268,CottonCraft Men Jacket 268,Jacket,Men,CottonCraft,StyleMart,468.0,402.48,14.0,All Season,3.9,79
+P0268,CottonCraft Men Jacket 268,Jacket,Men,CottonCraft,FashionHub,468.0,173.16,63.0,All Season,3.9,56
+P0269,StyleWorks Kids Dress 269,Dress,Kids,StyleWorks,FashionHub,3846.0,2038.38,47.0,Winter,3.4,114
+P0269,StyleWorks Kids Dress 269,Dress,Kids,StyleWorks,StyleMart,3846.0,1269.18,67.0,Winter,3.4,49
+P0269,StyleWorks Kids Dress 269,Dress,Kids,StyleWorks,MegaWear,3846.0,2961.42,23.0,Winter,3.4,82
+P0270,NorthPeak Men Jacket 270,Jacket,Men,NorthPeak,FashionHub,1868.0,1643.84,12.0,Winter,2.9,112
+P0270,NorthPeak Men Jacket 270,Jacket,Men,NorthPeak,TrendCart,1868.0,1475.72,21.0,Winter,2.9,78
+P0270,NorthPeak Men Jacket 270,Jacket,Men,NorthPeak,MegaWear,1868.0,952.68,49.0,Winter,2.9,91
+P0271,UrbanThread Women Jeans 271,Jeans,Women,UrbanThread,StyleMart,4464.0,2633.76,41.0,Summer,4.2,96
+P0271,UrbanThread Women Jeans 271,Jeans,Women,UrbanThread,MegaWear,4464.0,2053.44,54.0,Summer,4.2,71
+P0271,UrbanThread Women Jeans 271,Jeans,Women,UrbanThread,FashionHub,4464.0,1830.24,59.0,Summer,4.2,55
+P0272,NorthPeak Women Jeans 272,Jeans,Women,NorthPeak,TrendCart,4300.0,3311.0,23.0,All Season,3.1,126
+P0272,NorthPeak Women Jeans 272,Jeans,Women,NorthPeak,StyleMart,4300.0,3096.0,28.0,All Season,3.1,11
+P0272,NorthPeak Women Jeans 272,Jeans,Women,NorthPeak,FashionHub,4300.0,2064.0,52.0,All Season,3.1,29
+P0273,ModeLane Men Jacket 273,Jacket,Men,ModeLane,FashionHub,5254.0,2364.3,55.0,Winter,3.2,96
+P0273,ModeLane Men Jacket 273,Jacket,Men,ModeLane,TrendCart,5254.0,1943.98,63.0,Winter,3.2,117
+P0273,ModeLane Men Jacket 273,Jacket,Men,ModeLane,StyleMart,5254.0,2732.08,48.0,Winter,3.2,130
+P0274,TrendStreet Men T-Shirt 274,T-Shirt,Men,TrendStreet,FashionHub,5513.0,3693.71,33.0,Winter,3.7,62
+P0274,TrendStreet Men T-Shirt 274,T-Shirt,Men,TrendStreet,TrendCart,5513.0,2205.2,60.0,Winter,3.7,100
+P0274,TrendStreet Men T-Shirt 274,T-Shirt,Men,TrendStreet,MegaWear,5513.0,3362.93,39.0,Winter,3.7,68
+P0275,UrbanThread Women Jeans 275,Jeans,Women,UrbanThread,TrendCart,969.0,697.68,28.0,Summer,4.2,45
+P0275,UrbanThread Women Jeans 275,Jeans,Women,UrbanThread,StyleMart,969.0,358.53,63.0,Summer,4.2,139
+P0275,UrbanThread Women Jeans 275,Jeans,Women,UrbanThread,FashionHub,969.0,397.29,59.0,Summer,4.2,79
+P0276,UrbanThread Women Jeans 276,Jeans,Women,UrbanThread,FashionHub,1917.0,670.95,65.0,Summer,3.2,136
+P0276,UrbanThread Women Jeans 276,Jeans,Women,UrbanThread,TrendCart,1917.0,1380.24,28.0,Summer,3.2,132
+P0276,UrbanThread Women Jeans 276,Jeans,Women,UrbanThread,StyleMart,1917.0,670.95,65.0,Summer,3.2,144
+P0277,ClassicFit Men Shirt 277,Shirt,Men,ClassicFit,TrendCart,5442.0,4135.92,24.0,Monsoon,3.7,101
+P0277,ClassicFit Men Shirt 277,Shirt,Men,ClassicFit,StyleMart,5442.0,4353.6,20.0,Monsoon,3.7,150
+P0277,ClassicFit Men Shirt 277,Shirt,Men,ClassicFit,MegaWear,5442.0,4897.8,10.0,Monsoon,3.7,88
+P0278,Everyday Co. Kids Dress 278,Dress,Kids,Everyday Co.,TrendCart,3927.0,3102.33,21.0,Monsoon,3.7,124
+P0278,Everyday Co. Kids Dress 278,Dress,Kids,Everyday Co.,StyleMart,3927.0,2788.17,29.0,Monsoon,3.7,29
+P0278,Everyday Co. Kids Dress 278,Dress,Kids,Everyday Co.,FashionHub,3927.0,1884.96,52.0,Monsoon,3.7,108
+P0279,Everyday Co. Women Handbag 279,Handbag,Women,Everyday Co.,StyleMart,2005.0,862.15,57.0,All Season,3.4,0
+P0279,Everyday Co. Women Handbag 279,Handbag,Women,Everyday Co.,MegaWear,2005.0,1042.6,48.0,All Season,3.4,25
+P0279,Everyday Co. Women Handbag 279,Handbag,Women,Everyday Co.,TrendCart,2005.0,802.0,60.0,All Season,3.4,10
+P0280,NorthPeak Women Handbag 280,Handbag,Women,NorthPeak,MegaWear,4956.0,3370.08,32.0,Winter,3.8,85
+P0280,NorthPeak Women Handbag 280,Handbag,Women,NorthPeak,TrendCart,4956.0,2973.6,40.0,Winter,3.8,15
+P0280,NorthPeak Women Handbag 280,Handbag,Women,NorthPeak,StyleMart,4956.0,2230.2,55.0,Winter,3.8,34
+P0281,CottonCraft Kids Shoes 281,Shoes,Kids,CottonCraft,StyleMart,5508.0,1982.88,64.0,Winter,3.3,91
+P0281,CottonCraft Kids Shoes 281,Shoes,Kids,CottonCraft,FashionHub,5508.0,5012.28,9.0,Winter,3.3,111
+P0281,CottonCraft Kids Shoes 281,Shoes,Kids,CottonCraft,MegaWear,5508.0,3194.64,42.0,Winter,3.3,58
+P0282,Everyday Co. Women Jeans 282,Jeans,Women,Everyday Co.,TrendCart,2903.0,2525.61,13.0,Winter,3.8,71
+P0282,Everyday Co. Women Jeans 282,Jeans,Women,Everyday Co.,MegaWear,2903.0,1277.32,56.0,Winter,3.8,123
+P0282,Everyday Co. Women Jeans 282,Jeans,Women,Everyday Co.,FashionHub,2903.0,1451.5,50.0,Winter,3.8,112
+P0283,NovaWear Men Jacket 283,Jacket,Men,NovaWear,MegaWear,3662.0,1721.14,53.0,All Season,3.1,54
+P0283,NovaWear Men Jacket 283,Jacket,Men,NovaWear,StyleMart,3662.0,2929.6,20.0,All Season,3.1,112
+P0283,NovaWear Men Jacket 283,Jacket,Men,NovaWear,FashionHub,3662.0,1867.62,49.0,All Season,3.1,25
+P0284,StyleWorks Women Top 284,Top,Women,StyleWorks,FashionHub,5711.0,4797.24,16.0,Winter,4.7,25
+P0284,StyleWorks Women Top 284,Top,Women,StyleWorks,TrendCart,5711.0,2455.73,57.0,Winter,4.7,123
+P0284,StyleWorks Women Top 284,Top,Women,StyleWorks,MegaWear,5711.0,3426.6,40.0,Winter,4.7,4
+P0285,NovaWear Women Handbag 285,Handbag,Women,NovaWear,FashionHub,5167.0,2531.83,51.0,Monsoon,4.0,3
+P0285,NovaWear Women Handbag 285,Handbag,Women,NovaWear,StyleMart,5167.0,3358.55,35.0,Monsoon,4.0,76
+P0285,NovaWear Women Handbag 285,Handbag,Women,NovaWear,MegaWear,5167.0,1911.79,63.0,Monsoon,4.0,46
+P0286,Everyday Co. Men Jeans 286,Jeans,Men,Everyday Co.,FashionHub,3998.0,3758.12,6.0,All Season,3.3,129
+P0286,Everyday Co. Men Jeans 286,Jeans,Men,Everyday Co.,StyleMart,3998.0,1279.36,68.0,All Season,3.3,34
+P0286,Everyday Co. Men Jeans 286,Jeans,Men,Everyday Co.,TrendCart,3998.0,2958.52,26.0,All Season,3.3,75
+P0287,UrbanThread Kids Dress 287,Dress,Kids,UrbanThread,StyleMart,2766.0,1880.88,32.0,Monsoon,3.9,64
+P0287,UrbanThread Kids Dress 287,Dress,Kids,UrbanThread,TrendCart,2766.0,2323.44,16.0,Monsoon,3.9,38
+P0287,UrbanThread Kids Dress 287,Dress,Kids,UrbanThread,MegaWear,2766.0,1300.02,53.0,Monsoon,3.9,127
+P0288,StyleWorks Men Jacket 288,Jacket,Men,StyleWorks,TrendCart,2602.0,2419.86,7.0,Monsoon,2.8,50
+P0288,StyleWorks Men Jacket 288,Jacket,Men,StyleWorks,MegaWear,2602.0,1535.18,41.0,Monsoon,2.8,41
+P0288,StyleWorks Men Jacket 288,Jacket,Men,StyleWorks,StyleMart,2602.0,1457.12,44.0,Monsoon,2.8,69
+P0289,Everyday Co. Men T-Shirt 289,T-Shirt,Men,Everyday Co.,StyleMart,1837.0,1543.08,16.0,Monsoon,4.1,32
+P0289,Everyday Co. Men T-Shirt 289,T-Shirt,Men,Everyday Co.,FashionHub,1837.0,826.65,55.0,Monsoon,4.1,129
+P0289,Everyday Co. Men T-Shirt 289,T-Shirt,Men,Everyday Co.,TrendCart,1837.0,1322.64,28.0,Monsoon,4.1,71
+P0290,TrendStreet Men Jacket 290,Jacket,Men,TrendStreet,TrendCart,1444.0,866.4,40.0,All Season,2.9,126
+P0290,TrendStreet Men Jacket 290,Jacket,Men,TrendStreet,MegaWear,1444.0,1270.72,12.0,All Season,2.9,12
+P0290,TrendStreet Men Jacket 290,Jacket,Men,TrendStreet,FashionHub,1444.0,837.52,42.0,All Season,2.9,133
+P0291,NovaWear Women Handbag 291,Handbag,Women,NovaWear,StyleMart,3247.0,1136.45,65.0,Monsoon,4.3,92
+P0291,NovaWear Women Handbag 291,Handbag,Women,NovaWear,TrendCart,3247.0,2889.83,11.0,Monsoon,4.3,88
+P0291,NovaWear Women Handbag 291,Handbag,Women,NovaWear,MegaWear,3247.0,2435.25,25.0,Monsoon,4.3,4
+P0292,Everyday Co. Kids T-Shirt 292,T-Shirt,Kids,Everyday Co.,MegaWear,2892.0,2197.92,24.0,Summer,4.7,120
+P0292,Everyday Co. Kids T-Shirt 292,T-Shirt,Kids,Everyday Co.,TrendCart,2892.0,2342.52,19.0,Summer,4.7,134
+P0292,Everyday Co. Kids T-Shirt 292,T-Shirt,Kids,Everyday Co.,StyleMart,2892.0,2458.2,15.0,Summer,4.7,7
+P0293,CottonCraft Women Kurti 293,Kurti,Women,CottonCraft,MegaWear,4072.0,3583.36,12.0,Monsoon,3.9,118
+P0293,CottonCraft Women Kurti 293,Kurti,Women,CottonCraft,TrendCart,4072.0,3624.08,11.0,Monsoon,3.9,13
+P0293,CottonCraft Women Kurti 293,Kurti,Women,CottonCraft,FashionHub,4072.0,2158.16,47.0,Monsoon,3.9,33
+P0294,TrendStreet Men Jeans 294,Jeans,Men,TrendStreet,TrendCart,4273.0,2563.8,40.0,Summer,4.0,126
+P0294,TrendStreet Men Jeans 294,Jeans,Men,TrendStreet,StyleMart,4273.0,2093.77,51.0,Summer,4.0,11
+P0294,TrendStreet Men Jeans 294,Jeans,Men,TrendStreet,MegaWear,4273.0,2777.45,35.0,Summer,4.0,111
+P0295,NovaWear Kids Jacket 295,Jacket,Kids,NovaWear,StyleMart,856.0,385.2,55.0,Monsoon,4.2,50
+P0295,NovaWear Kids Jacket 295,Jacket,Kids,NovaWear,MegaWear,856.0,256.8,70.0,Monsoon,4.2,1
+P0295,NovaWear Kids Jacket 295,Jacket,Kids,NovaWear,TrendCart,856.0,539.28,37.0,Monsoon,4.2,91
+P0296,BlueOak Women Dress 296,Dress,Women,BlueOak,StyleMart,1065.0,383.4,64.0,Winter,3.5,25
+P0296,BlueOak Women Dress 296,Dress,Women,BlueOak,FashionHub,1065.0,1001.1,6.0,Winter,3.5,6
+P0296,BlueOak Women Dress 296,Dress,Women,BlueOak,MegaWear,1065.0,873.3,18.0,Winter,3.5,131
+P0297,UrbanThread Women Jeans 297,Jeans,Women,UrbanThread,TrendCart,2886.0,1933.62,33.0,Summer,4.0,16
+P0297,UrbanThread Women Jeans 297,Jeans,Women,UrbanThread,StyleMart,2886.0,1010.1,65.0,Summer,4.0,113
+P0297,UrbanThread Women Jeans 297,Jeans,Women,UrbanThread,FashionHub,2886.0,2222.22,23.0,Summer,4.0,101
+P0298,NovaWear Men Jacket 298,Jacket,Men,NovaWear,FashionHub,5751.0,2357.91,59.0,All Season,4.4,122
+P0298,NovaWear Men Jacket 298,Jacket,Men,NovaWear,TrendCart,5751.0,3508.11,39.0,All Season,4.4,111
+P0298,NovaWear Men Jacket 298,Jacket,Men,NovaWear,StyleMart,5751.0,5003.37,13.0,All Season,4.4,33
+P0299,ModeLane Women Jeans 299,Jeans,Women,ModeLane,TrendCart,1531.0,1194.18,22.0,All Season,4.3,78
+P0299,ModeLane Women Jeans 299,Jeans,Women,ModeLane,FashionHub,1531.0,1087.01,29.0,All Season,4.3,92
+P0299,ModeLane Women Jeans 299,Jeans,Women,ModeLane,StyleMart,1531.0,1408.52,8.0,All Season,4.3,28
+P0300,Everyday Co. Women Kurti 300,Kurti,Women,Everyday Co.,StyleMart,2853.0,1626.21,43.0,All Season,3.3,9
+P0300,Everyday Co. Women Kurti 300,Kurti,Women,Everyday Co.,FashionHub,2853.0,2596.23,9.0,All Season,3.3,115
+P0300,Everyday Co. Women Kurti 300,Kurti,Women,Everyday Co.,MegaWear,2853.0,1369.44,52.0,All Season,3.3,56
+P0301,ModeLane Women Top 301,Top,Women,ModeLane,MegaWear,2145.0,1115.4,48.0,All Season,3.5,144
+P0301,ModeLane Women Top 301,Top,Women,ModeLane,StyleMart,2145.0,1437.15,33.0,All Season,3.5,30
+P0301,ModeLane Women Top 301,Top,Women,ModeLane,TrendCart,2145.0,986.7,54.0,All Season,3.5,0
+P0302,BlueOak Women Jeans 302,Jeans,Women,BlueOak,StyleMart,3340.0,1336.0,60.0,Summer,3.0,61
+P0302,BlueOak Women Jeans 302,Jeans,Women,BlueOak,FashionHub,3340.0,1770.2,47.0,Summer,3.0,84
+P0302,BlueOak Women Jeans 302,Jeans,Women,BlueOak,TrendCart,3340.0,2538.4,24.0,Summer,3.0,140
+P0303,BlueOak Men Jacket 303,Jacket,Men,BlueOak,TrendCart,5386.0,4362.66,19.0,Winter,2.8,18
+P0303,BlueOak Men Jacket 303,Jacket,Men,BlueOak,MegaWear,5386.0,4147.22,23.0,Winter,2.8,21
+P0303,BlueOak Men Jacket 303,Jacket,Men,BlueOak,FashionHub,5386.0,3716.34,31.0,Winter,2.8,49
+P0304,StyleWorks Men Shirt 304,Shirt,Men,StyleWorks,FashionHub,1305.0,965.7,26.0,Summer,4.0,33
+P0304,StyleWorks Men Shirt 304,Shirt,Men,StyleWorks,StyleMart,1305.0,887.4,32.0,Summer,4.0,3
+P0304,StyleWorks Men Shirt 304,Shirt,Men,StyleWorks,MegaWear,1305.0,822.15,37.0,Summer,4.0,142
+P0305,StyleWorks Men Jacket 305,Jacket,Men,StyleWorks,StyleMart,1483.0,444.9,70.0,Summer,5.0,110
+P0305,StyleWorks Men Jacket 305,Jacket,Men,StyleWorks,TrendCart,1483.0,1334.7,10.0,Summer,5.0,59
+P0305,StyleWorks Men Jacket 305,Jacket,Men,StyleWorks,MegaWear,1483.0,459.73,69.0,Summer,5.0,60
+P0306,Everyday Co. Women Top 306,Top,Women,Everyday Co.,FashionHub,2751.0,1760.64,36.0,Summer,4.8,57
+P0306,Everyday Co. Women Top 306,Top,Women,Everyday Co.,TrendCart,2751.0,1403.01,49.0,Summer,4.8,97
+P0306,Everyday Co. Women Top 306,Top,Women,Everyday Co.,MegaWear,2751.0,2090.76,24.0,Summer,4.8,146
+P0307,ClassicFit Men Shirt 307,Shirt,Men,ClassicFit,MegaWear,2601.0,1326.51,49.0,Monsoon,4.3,17
+P0307,ClassicFit Men Shirt 307,Shirt,Men,ClassicFit,StyleMart,2601.0,1690.65,35.0,Monsoon,4.3,49
+P0307,ClassicFit Men Shirt 307,Shirt,Men,ClassicFit,FashionHub,2601.0,2210.85,15.0,Monsoon,4.3,124
+P0308,NovaWear Kids Shorts 308,Shorts,Kids,NovaWear,MegaWear,592.0,520.96,12.0,Winter,5.0,101
+P0308,NovaWear Kids Shorts 308,Shorts,Kids,NovaWear,StyleMart,592.0,331.52,44.0,Winter,5.0,9
+P0308,NovaWear Kids Shorts 308,Shorts,Kids,NovaWear,FashionHub,592.0,497.28,16.0,Winter,5.0,89
+P0309,Everyday Co. Women Jeans 309,Jeans,Women,Everyday Co.,TrendCart,3058.0,1773.64,42.0,Winter,4.3,108
+P0309,Everyday Co. Women Jeans 309,Jeans,Women,Everyday Co.,MegaWear,3058.0,1131.46,63.0,Winter,4.3,139
+P0309,Everyday Co. Women Jeans 309,Jeans,Women,Everyday Co.,StyleMart,3058.0,1559.58,49.0,Winter,4.3,118
+P0310,TrendStreet Men Shirt 310,Shirt,Men,TrendStreet,MegaWear,879.0,764.73,13.0,All Season,2.8,123
+P0310,TrendStreet Men Shirt 310,Shirt,Men,TrendStreet,FashionHub,879.0,263.7,70.0,All Season,2.8,25
+P0310,TrendStreet Men Shirt 310,Shirt,Men,TrendStreet,TrendCart,879.0,457.08,48.0,All Season,2.8,42
+P0311,CottonCraft Women Dress 311,Dress,Women,CottonCraft,MegaWear,3415.0,1502.6,56.0,All Season,4.9,28
+P0311,CottonCraft Women Dress 311,Dress,Women,CottonCraft,TrendCart,3415.0,2936.9,14.0,All Season,4.9,70
+P0311,CottonCraft Women Dress 311,Dress,Women,CottonCraft,StyleMart,3415.0,1195.25,65.0,All Season,4.9,120
+P0312,BlueOak Men Shirt 312,Shirt,Men,BlueOak,TrendCart,1278.0,664.56,48.0,Monsoon,3.3,146
+P0312,BlueOak Men Shirt 312,Shirt,Men,BlueOak,MegaWear,1278.0,447.3,65.0,Monsoon,3.3,15
+P0312,BlueOak Men Shirt 312,Shirt,Men,BlueOak,FashionHub,1278.0,587.88,54.0,Monsoon,3.3,89
+P0313,Everyday Co. Men Sneakers 313,Sneakers,Men,Everyday Co.,StyleMart,2294.0,1491.1,35.0,Winter,3.4,30
+P0313,Everyday Co. Men Sneakers 313,Sneakers,Men,Everyday Co.,TrendCart,2294.0,1215.82,47.0,Winter,3.4,38
+P0313,Everyday Co. Men Sneakers 313,Sneakers,Men,Everyday Co.,FashionHub,2294.0,1995.78,13.0,Winter,3.4,39
+P0314,ModeLane Women Handbag 314,Handbag,Women,ModeLane,StyleMart,4988.0,4189.92,16.0,Summer,4.4,92
+P0314,ModeLane Women Handbag 314,Handbag,Women,ModeLane,MegaWear,4988.0,2045.08,59.0,Summer,4.4,42
+P0314,ModeLane Women Handbag 314,Handbag,Women,ModeLane,FashionHub,4988.0,2294.48,54.0,Summer,4.4,15
+P0315,UrbanThread Women Dress 315,Dress,Women,UrbanThread,MegaWear,4573.0,2515.15,45.0,Summer,2.9,91
+P0315,UrbanThread Women Dress 315,Dress,Women,UrbanThread,TrendCart,4573.0,1966.39,57.0,Summer,2.9,140
+P0315,UrbanThread Women Dress 315,Dress,Women,UrbanThread,StyleMart,4573.0,1874.93,59.0,Summer,2.9,21
+P0316,NovaWear Women Top 316,Top,Women,NovaWear,FashionHub,3551.0,1633.46,54.0,Summer,4.2,14
+P0316,NovaWear Women Top 316,Top,Women,NovaWear,MegaWear,3551.0,1953.05,45.0,Summer,4.2,125
+P0316,NovaWear Women Top 316,Top,Women,NovaWear,TrendCart,3551.0,1882.03,47.0,Summer,4.2,89
+P0317,TrendStreet Men Jeans 317,Jeans,Men,TrendStreet,MegaWear,789.0,710.1,10.0,Summer,4.5,114
+P0317,TrendStreet Men Jeans 317,Jeans,Men,TrendStreet,TrendCart,789.0,362.94,54.0,Summer,4.5,38
+P0317,TrendStreet Men Jeans 317,Jeans,Men,TrendStreet,StyleMart,789.0,599.64,24.0,Summer,4.5,47
+P0318,ModeLane Women Handbag 318,Handbag,Women,ModeLane,MegaWear,4308.0,2455.56,43.0,Monsoon,4.4,49
+P0318,ModeLane Women Handbag 318,Handbag,Women,ModeLane,TrendCart,4308.0,2886.36,33.0,Monsoon,4.4,35
+P0318,ModeLane Women Handbag 318,Handbag,Women,ModeLane,FashionHub,4308.0,2972.52,31.0,Monsoon,4.4,59
+P0319,ModeLane Women Jeans 319,Jeans,Women,ModeLane,StyleMart,1030.0,401.7,61.0,Monsoon,3.5,0
+P0319,ModeLane Women Jeans 319,Jeans,Women,ModeLane,MegaWear,1030.0,576.8,44.0,Monsoon,3.5,96
+P0319,ModeLane Women Jeans 319,Jeans,Women,ModeLane,FashionHub,1030.0,731.3,29.0,Monsoon,3.5,70
+P0320,CottonCraft Men Jacket 320,Jacket,Men,CottonCraft,FashionHub,1820.0,637.0,65.0,Winter,5.0,0
+P0320,CottonCraft Men Jacket 320,Jacket,Men,CottonCraft,MegaWear,1820.0,1383.2,24.0,Winter,5.0,27
+P0320,CottonCraft Men Jacket 320,Jacket,Men,CottonCraft,TrendCart,1820.0,1037.4,43.0,Winter,5.0,95
+P0321,ClassicFit Men Jeans 321,Jeans,Men,ClassicFit,MegaWear,4167.0,2708.55,35.0,All Season,3.8,47
+P0321,ClassicFit Men Jeans 321,Jeans,Men,ClassicFit,FashionHub,4167.0,2208.51,47.0,All Season,3.8,102
+P0321,ClassicFit Men Jeans 321,Jeans,Men,ClassicFit,TrendCart,4167.0,1458.45,65.0,All Season,3.8,119
+P0322,ModeLane Kids Shorts 322,Shorts,Kids,ModeLane,MegaWear,945.0,614.25,35.0,All Season,4.5,93
+P0322,ModeLane Kids Shorts 322,Shorts,Kids,ModeLane,StyleMart,945.0,774.9,18.0,All Season,4.5,22
+P0322,ModeLane Kids Shorts 322,Shorts,Kids,ModeLane,TrendCart,945.0,378.0,60.0,All Season,4.5,32
+P0323,Everyday Co. Men Jeans 323,Jeans,Men,Everyday Co.,StyleMart,4892.0,3228.72,34.0,Winter,3.3,138
+P0323,Everyday Co. Men Jeans 323,Jeans,Men,Everyday Co.,FashionHub,4892.0,3326.56,32.0,Winter,3.3,98
+P0323,Everyday Co. Men Jeans 323,Jeans,Men,Everyday Co.,MegaWear,4892.0,4060.36,17.0,Winter,3.3,21
+P0324,CottonCraft Women Kurti 324,Kurti,Women,CottonCraft,TrendCart,490.0,465.5,5.0,Monsoon,4.6,136
+P0324,CottonCraft Women Kurti 324,Kurti,Women,CottonCraft,MegaWear,490.0,254.8,48.0,Monsoon,4.6,50
+P0324,CottonCraft Women Kurti 324,Kurti,Women,CottonCraft,StyleMart,490.0,465.5,5.0,Monsoon,4.6,92
+P0325,NorthPeak Women Kurti 325,Kurti,Women,NorthPeak,FashionHub,1735.0,780.75,55.0,Summer,3.1,81
+P0325,NorthPeak Women Kurti 325,Kurti,Women,NorthPeak,StyleMart,1735.0,1301.25,25.0,Summer,3.1,140
+P0325,NorthPeak Women Kurti 325,Kurti,Women,NorthPeak,TrendCart,1735.0,1422.7,18.0,Summer,3.1,70
+P0326,TrendStreet Women Jeans 326,Jeans,Women,TrendStreet,StyleMart,5545.0,4824.15,13.0,Winter,4.8,70
+P0326,TrendStreet Women Jeans 326,Jeans,Women,TrendStreet,TrendCart,5545.0,1996.2,64.0,Winter,4.8,7
+P0326,TrendStreet Women Jeans 326,Jeans,Women,TrendStreet,FashionHub,5545.0,4325.1,22.0,Winter,4.8,12
+P0327,NorthPeak Women Kurti 327,Kurti,Women,NorthPeak,FashionHub,1287.0,579.15,55.0,Summer,4.9,43
+P0327,NorthPeak Women Kurti 327,Kurti,Women,NorthPeak,MegaWear,1287.0,682.11,47.0,Summer,4.9,9
+P0327,NorthPeak Women Kurti 327,Kurti,Women,NorthPeak,TrendCart,1287.0,656.37,49.0,Summer,4.9,87
+P0328,ModeLane Women Top 328,Top,Women,ModeLane,StyleMart,1444.0,808.64,44.0,Summer,3.5,99
+P0328,ModeLane Women Top 328,Top,Women,ModeLane,TrendCart,1444.0,1371.8,5.0,Summer,3.5,68
+P0328,ModeLane Women Top 328,Top,Women,ModeLane,MegaWear,1444.0,924.16,36.0,Summer,3.5,95
+P0329,BlueOak Men Jacket 329,Jacket,Men,BlueOak,TrendCart,4941.0,3656.34,26.0,Winter,3.4,119
+P0329,BlueOak Men Jacket 329,Jacket,Men,BlueOak,FashionHub,4941.0,3261.06,34.0,Winter,3.4,9
+P0329,BlueOak Men Jacket 329,Jacket,Men,BlueOak,StyleMart,4941.0,4101.03,17.0,Winter,3.4,103
+P0330,NorthPeak Women Dress 330,Dress,Women,NorthPeak,TrendCart,1120.0,672.0,40.0,Monsoon,4.9,14
+P0330,NorthPeak Women Dress 330,Dress,Women,NorthPeak,FashionHub,1120.0,560.0,50.0,Monsoon,4.9,6
+P0330,NorthPeak Women Dress 330,Dress,Women,NorthPeak,StyleMart,1120.0,862.4,23.0,Monsoon,4.9,108
+P0331,NovaWear Women Jeans 331,Jeans,Women,NovaWear,TrendCart,3549.0,2981.16,16.0,Summer,4.5,70
+P0331,NovaWear Women Jeans 331,Jeans,Women,NovaWear,StyleMart,3549.0,1064.7,70.0,Summer,4.5,10
+P0331,NovaWear Women Jeans 331,Jeans,Women,NovaWear,FashionHub,3549.0,3229.59,9.0,Summer,4.5,40
+P0332,UrbanThread Women Handbag 332,Handbag,Women,UrbanThread,TrendCart,4515.0,3837.75,15.0,Summer,4.7,90
+P0332,UrbanThread Women Handbag 332,Handbag,Women,UrbanThread,StyleMart,4515.0,3431.4,24.0,Summer,4.7,53
+P0332,UrbanThread Women Handbag 332,Handbag,Women,UrbanThread,FashionHub,4515.0,1896.3,58.0,Summer,4.7,18
+P0333,CottonCraft Men Shirt 333,Shirt,Men,CottonCraft,TrendCart,657.0,203.67,69.0,Summer,2.9,18
+P0333,CottonCraft Men Shirt 333,Shirt,Men,CottonCraft,MegaWear,657.0,210.24,68.0,Summer,2.9,142
+P0333,CottonCraft Men Shirt 333,Shirt,Men,CottonCraft,StyleMart,657.0,565.02,14.0,Summer,2.9,8
+P0334,UrbanThread Women Kurti 334,Kurti,Women,UrbanThread,FashionHub,4266.0,3242.16,24.0,Summer,3.2,148
+P0334,UrbanThread Women Kurti 334,Kurti,Women,UrbanThread,StyleMart,4266.0,2218.32,48.0,Summer,3.2,101
+P0334,UrbanThread Women Kurti 334,Kurti,Women,UrbanThread,TrendCart,4266.0,3583.44,16.0,Summer,3.2,107
+P0335,BlueOak Kids Dress 335,Dress,Kids,BlueOak,MegaWear,2309.0,1431.58,38.0,Summer,4.7,94
+P0335,BlueOak Kids Dress 335,Dress,Kids,BlueOak,TrendCart,2309.0,785.06,66.0,Summer,4.7,114
+P0335,BlueOak Kids Dress 335,Dress,Kids,BlueOak,StyleMart,2309.0,1824.11,21.0,Summer,4.7,123
+P0336,UrbanThread Men Shirt 336,Shirt,Men,UrbanThread,MegaWear,722.0,418.76,42.0,All Season,4.4,43
+P0336,UrbanThread Men Shirt 336,Shirt,Men,UrbanThread,TrendCart,722.0,548.72,24.0,All Season,4.4,29
+P0336,UrbanThread Men Shirt 336,Shirt,Men,UrbanThread,FashionHub,722.0,397.1,45.0,All Season,4.4,4
+P0337,BlueOak Women Jeans 337,Jeans,Women,BlueOak,MegaWear,1609.0,1367.65,15.0,Monsoon,3.7,85
+P0337,BlueOak Women Jeans 337,Jeans,Women,BlueOak,StyleMart,1609.0,547.06,66.0,Monsoon,3.7,81
+P0337,BlueOak Women Jeans 337,Jeans,Women,BlueOak,FashionHub,1609.0,724.05,55.0,Monsoon,3.7,46
+P0338,TrendStreet Kids Jacket 338,Jacket,Kids,TrendStreet,FashionHub,4035.0,3308.7,18.0,Monsoon,3.7,16
+P0338,TrendStreet Kids Jacket 338,Jacket,Kids,TrendStreet,TrendCart,4035.0,1250.85,69.0,Monsoon,3.7,14
+P0338,TrendStreet Kids Jacket 338,Jacket,Kids,TrendStreet,StyleMart,4035.0,2178.9,46.0,Monsoon,3.7,53
+P0339,TrendStreet Women Handbag 339,Handbag,Women,TrendStreet,StyleMart,5860.0,5567.0,5.0,Monsoon,3.1,123
+P0339,TrendStreet Women Handbag 339,Handbag,Women,TrendStreet,TrendCart,5860.0,4512.2,23.0,Monsoon,3.1,11
+P0339,TrendStreet Women Handbag 339,Handbag,Women,TrendStreet,MegaWear,5860.0,4336.4,26.0,Monsoon,3.1,126
+P0340,UrbanThread Kids Shorts 340,Shorts,Kids,UrbanThread,StyleMart,4654.0,3025.1,35.0,Winter,3.1,29
+P0340,UrbanThread Kids Shorts 340,Shorts,Kids,UrbanThread,MegaWear,4654.0,3537.04,24.0,Winter,3.1,97
+P0340,UrbanThread Kids Shorts 340,Shorts,Kids,UrbanThread,TrendCart,4654.0,3397.42,27.0,Winter,3.1,73
+P0341,StyleWorks Women Top 341,Top,Women,StyleWorks,FashionHub,1137.0,375.21,67.0,Monsoon,3.0,36
+P0341,StyleWorks Women Top 341,Top,Women,StyleWorks,TrendCart,1137.0,875.49,23.0,Monsoon,3.0,36
+P0341,StyleWorks Women Top 341,Top,Women,StyleWorks,StyleMart,1137.0,818.64,28.0,Monsoon,3.0,108
+P0342,ClassicFit Kids Shorts 342,Shorts,Kids,ClassicFit,StyleMart,3551.0,2698.76,24.0,Monsoon,3.5,52
+P0342,ClassicFit Kids Shorts 342,Shorts,Kids,ClassicFit,FashionHub,3551.0,2734.27,23.0,Monsoon,3.5,121
+P0342,ClassicFit Kids Shorts 342,Shorts,Kids,ClassicFit,TrendCart,3551.0,1953.05,45.0,Monsoon,3.5,132
+P0343,ClassicFit Women Dress 343,Dress,Women,ClassicFit,MegaWear,3265.0,1371.3,58.0,Monsoon,3.4,13
+P0343,ClassicFit Women Dress 343,Dress,Women,ClassicFit,TrendCart,3265.0,2905.85,11.0,Monsoon,3.4,122
+P0343,ClassicFit Women Dress 343,Dress,Women,ClassicFit,StyleMart,3265.0,2448.75,25.0,Monsoon,3.4,41
+P0344,UrbanThread Men Shirt 344,Shirt,Men,UrbanThread,FashionHub,843.0,767.13,9.0,Summer,3.0,34
+P0344,UrbanThread Men Shirt 344,Shirt,Men,UrbanThread,StyleMart,843.0,531.09,37.0,Summer,3.0,28
+P0344,UrbanThread Men Shirt 344,Shirt,Men,UrbanThread,TrendCart,843.0,261.33,69.0,Summer,3.0,115
+P0345,StyleWorks Kids Shorts 345,Shorts,Kids,StyleWorks,FashionHub,5653.0,2769.97,51.0,All Season,4.1,83
+P0345,StyleWorks Kids Shorts 345,Shorts,Kids,StyleWorks,StyleMart,5653.0,2317.73,59.0,All Season,4.1,27
+P0345,StyleWorks Kids Shorts 345,Shorts,Kids,StyleWorks,MegaWear,5653.0,3617.92,36.0,All Season,4.1,62
+P0346,ClassicFit Men Shirt 346,Shirt,Men,ClassicFit,FashionHub,988.0,839.8,15.0,Monsoon,2.9,28
+P0346,ClassicFit Men Shirt 346,Shirt,Men,ClassicFit,TrendCart,988.0,395.2,60.0,Monsoon,2.9,96
+P0346,ClassicFit Men Shirt 346,Shirt,Men,ClassicFit,StyleMart,988.0,918.84,7.0,Monsoon,2.9,94
+P0347,UrbanThread Women Dress 347,Dress,Women,UrbanThread,StyleMart,1141.0,718.83,37.0,Winter,3.6,35
+P0347,UrbanThread Women Dress 347,Dress,Women,UrbanThread,TrendCart,1141.0,718.83,37.0,Winter,3.6,1
+P0347,UrbanThread Women Dress 347,Dress,Women,UrbanThread,MegaWear,1141.0,365.12,68.0,Winter,3.6,55
+P0348,NovaWear Women Kurti 348,Kurti,Women,NovaWear,TrendCart,3082.0,1171.16,62.0,Summer,4.9,150
+P0348,NovaWear Women Kurti 348,Kurti,Women,NovaWear,FashionHub,3082.0,2773.8,10.0,Summer,4.9,108
+P0348,NovaWear Women Kurti 348,Kurti,Women,NovaWear,StyleMart,3082.0,2249.86,27.0,Summer,4.9,7
+P0349,UrbanThread Men Jeans 349,Jeans,Men,UrbanThread,FashionHub,3038.0,1792.42,41.0,Monsoon,3.0,118
+P0349,UrbanThread Men Jeans 349,Jeans,Men,UrbanThread,MegaWear,3038.0,1670.9,45.0,Monsoon,3.0,65
+P0349,UrbanThread Men Jeans 349,Jeans,Men,UrbanThread,TrendCart,3038.0,2308.88,24.0,Monsoon,3.0,73
+P0350,NovaWear Women Dress 350,Dress,Women,NovaWear,MegaWear,969.0,416.67,57.0,Summer,3.5,106
+P0350,NovaWear Women Dress 350,Dress,Women,NovaWear,FashionHub,969.0,833.34,14.0,Summer,3.5,121
+P0350,NovaWear Women Dress 350,Dress,Women,NovaWear,TrendCart,969.0,571.71,41.0,Summer,3.5,91
+P0351,ModeLane Kids Jacket 351,Jacket,Kids,ModeLane,FashionHub,916.0,705.32,23.0,All Season,3.9,104
+P0351,ModeLane Kids Jacket 351,Jacket,Kids,ModeLane,StyleMart,916.0,861.04,6.0,All Season,3.9,12
+P0351,ModeLane Kids Jacket 351,Jacket,Kids,ModeLane,TrendCart,916.0,723.64,21.0,All Season,3.9,68
+P0352,CottonCraft Men Jeans 352,Jeans,Men,CottonCraft,MegaWear,3337.0,1568.39,53.0,Monsoon,3.4,124
+P0352,CottonCraft Men Jeans 352,Jeans,Men,CottonCraft,TrendCart,3337.0,2369.27,29.0,Monsoon,3.4,23
+P0352,CottonCraft Men Jeans 352,Jeans,Men,CottonCraft,StyleMart,3337.0,2769.71,17.0,Monsoon,3.4,15
+P0353,BlueOak Women Jeans 353,Jeans,Women,BlueOak,StyleMart,5039.0,4686.27,7.0,All Season,4.1,79
+P0353,BlueOak Women Jeans 353,Jeans,Women,BlueOak,TrendCart,5039.0,4434.32,12.0,All Season,4.1,135
+P0353,BlueOak Women Jeans 353,Jeans,Women,BlueOak,MegaWear,5039.0,4686.27,7.0,All Season,4.1,3
+P0354,NorthPeak Women Top 354,Top,Women,NorthPeak,TrendCart,2394.0,933.66,61.0,Monsoon,3.9,48
+P0354,NorthPeak Women Top 354,Top,Women,NorthPeak,MegaWear,2394.0,2010.96,16.0,Monsoon,3.9,52
+P0354,NorthPeak Women Top 354,Top,Women,NorthPeak,StyleMart,2394.0,1843.38,23.0,Monsoon,3.9,88
+P0355,CottonCraft Women Dress 355,Dress,Women,CottonCraft,StyleMart,4259.0,2810.94,34.0,Winter,4.3,0
+P0355,CottonCraft Women Dress 355,Dress,Women,CottonCraft,TrendCart,4259.0,1575.83,63.0,Winter,4.3,79
+P0355,CottonCraft Women Dress 355,Dress,Women,CottonCraft,FashionHub,4259.0,3960.87,7.0,Winter,4.3,131
+P0356,CottonCraft Men Sneakers 356,Sneakers,Men,CottonCraft,TrendCart,3239.0,2461.64,24.0,Monsoon,2.8,144
+P0356,CottonCraft Men Sneakers 356,Sneakers,Men,CottonCraft,FashionHub,3239.0,3012.27,7.0,Monsoon,2.8,43
+P0356,CottonCraft Men Sneakers 356,Sneakers,Men,CottonCraft,StyleMart,3239.0,2785.54,14.0,Monsoon,2.8,130
+P0357,Everyday Co. Kids Shoes 357,Shoes,Kids,Everyday Co.,StyleMart,3296.0,2208.32,33.0,Summer,4.3,21
+P0357,Everyday Co. Kids Shoes 357,Shoes,Kids,Everyday Co.,MegaWear,3296.0,2570.88,22.0,Summer,4.3,132
+P0357,Everyday Co. Kids Shoes 357,Shoes,Kids,Everyday Co.,TrendCart,3296.0,2834.56,14.0,Summer,4.3,59
+P0358,BlueOak Kids Shoes 358,Shoes,Kids,BlueOak,MegaWear,557.0,501.3,10.0,Summer,4.8,104
+P0358,BlueOak Kids Shoes 358,Shoes,Kids,BlueOak,StyleMart,557.0,356.48,36.0,Summer,4.8,97
+P0358,BlueOak Kids Shoes 358,Shoes,Kids,BlueOak,FashionHub,557.0,217.23,61.0,Summer,4.8,10
+P0359,Everyday Co. Kids Dress 359,Dress,Kids,Everyday Co.,TrendCart,3186.0,2516.94,21.0,All Season,4.7,132
+P0359,Everyday Co. Kids Dress 359,Dress,Kids,Everyday Co.,StyleMart,3186.0,1975.32,38.0,All Season,4.7,109
+P0359,Everyday Co. Kids Dress 359,Dress,Kids,Everyday Co.,MegaWear,3186.0,2835.54,11.0,All Season,4.7,119
+P0360,Everyday Co. Men Jacket 360,Jacket,Men,Everyday Co.,FashionHub,3261.0,2967.51,9.0,Monsoon,3.5,118
+P0360,Everyday Co. Men Jacket 360,Jacket,Men,Everyday Co.,TrendCart,3261.0,1565.28,52.0,Monsoon,3.5,8
+P0360,Everyday Co. Men Jacket 360,Jacket,Men,Everyday Co.,StyleMart,3261.0,2967.51,9.0,Monsoon,3.5,128
+P0361,CottonCraft Kids Dress 361,Dress,Kids,CottonCraft,FashionHub,1930.0,1737.0,10.0,Monsoon,3.7,131
+P0361,CottonCraft Kids Dress 361,Dress,Kids,CottonCraft,StyleMart,1930.0,733.4,62.0,Monsoon,3.7,104
+P0361,CottonCraft Kids Dress 361,Dress,Kids,CottonCraft,MegaWear,1930.0,656.2,66.0,Monsoon,3.7,64
+P0362,StyleWorks Women Handbag 362,Handbag,Women,StyleWorks,FashionHub,3521.0,1056.3,70.0,All Season,3.3,49
+P0362,StyleWorks Women Handbag 362,Handbag,Women,StyleWorks,MegaWear,3521.0,2323.86,34.0,All Season,3.3,48
+P0362,StyleWorks Women Handbag 362,Handbag,Women,StyleWorks,StyleMart,3521.0,2323.86,34.0,All Season,3.3,1
+P0363,NorthPeak Women Top 363,Top,Women,NorthPeak,MegaWear,4663.0,3403.99,27.0,Summer,2.9,3
+P0363,NorthPeak Women Top 363,Top,Women,NorthPeak,StyleMart,4663.0,2378.13,49.0,Summer,2.9,105
+P0363,NorthPeak Women Top 363,Top,Women,NorthPeak,FashionHub,4663.0,2144.98,54.0,Summer,2.9,39
+P0364,UrbanThread Kids Shorts 364,Shorts,Kids,UrbanThread,TrendCart,4273.0,2307.42,46.0,All Season,2.8,118
+P0364,UrbanThread Kids Shorts 364,Shorts,Kids,UrbanThread,FashionHub,4273.0,3247.48,24.0,All Season,2.8,141
+P0364,UrbanThread Kids Shorts 364,Shorts,Kids,UrbanThread,StyleMart,4273.0,3503.86,18.0,All Season,2.8,136
+P0365,TrendStreet Men T-Shirt 365,T-Shirt,Men,TrendStreet,StyleMart,1840.0,846.4,54.0,Winter,4.5,13
+P0365,TrendStreet Men T-Shirt 365,T-Shirt,Men,TrendStreet,MegaWear,1840.0,791.2,57.0,Winter,4.5,10
+P0365,TrendStreet Men T-Shirt 365,T-Shirt,Men,TrendStreet,FashionHub,1840.0,1012.0,45.0,Winter,4.5,58
+P0366,TrendStreet Men Jeans 366,Jeans,Men,TrendStreet,TrendCart,5812.0,4126.52,29.0,All Season,3.8,83
+P0366,TrendStreet Men Jeans 366,Jeans,Men,TrendStreet,FashionHub,5812.0,2906.0,50.0,All Season,3.8,65
+P0366,TrendStreet Men Jeans 366,Jeans,Men,TrendStreet,MegaWear,5812.0,2441.04,58.0,All Season,3.8,124
+P0367,ClassicFit Kids T-Shirt 367,T-Shirt,Kids,ClassicFit,FashionHub,2045.0,1186.1,42.0,Monsoon,3.8,82
+P0367,ClassicFit Kids T-Shirt 367,T-Shirt,Kids,ClassicFit,MegaWear,2045.0,1002.05,51.0,Monsoon,3.8,30
+P0367,ClassicFit Kids T-Shirt 367,T-Shirt,Kids,ClassicFit,TrendCart,2045.0,940.7,54.0,Monsoon,3.8,33
+P0368,TrendStreet Women Kurti 368,Kurti,Women,TrendStreet,FashionHub,1567.0,955.87,39.0,Monsoon,4.1,92
+P0368,TrendStreet Women Kurti 368,Kurti,Women,TrendStreet,MegaWear,1567.0,1112.57,29.0,Monsoon,4.1,19
+P0368,TrendStreet Women Kurti 368,Kurti,Women,TrendStreet,TrendCart,1567.0,908.86,42.0,Monsoon,4.1,123
+P0369,TrendStreet Women Kurti 369,Kurti,Women,TrendStreet,TrendCart,2303.0,2187.85,5.0,Winter,4.7,92
+P0369,TrendStreet Women Kurti 369,Kurti,Women,TrendStreet,StyleMart,2303.0,1220.59,47.0,Winter,4.7,146
+P0369,TrendStreet Women Kurti 369,Kurti,Women,TrendStreet,MegaWear,2303.0,1105.44,52.0,Winter,4.7,4
+P0370,ModeLane Women Jeans 370,Jeans,Women,ModeLane,StyleMart,4934.0,4292.58,13.0,Monsoon,3.4,149
+P0370,ModeLane Women Jeans 370,Jeans,Women,ModeLane,TrendCart,4934.0,3897.86,21.0,Monsoon,3.4,146
+P0370,ModeLane Women Jeans 370,Jeans,Women,ModeLane,MegaWear,4934.0,3256.44,34.0,Monsoon,3.4,138
+P0371,BlueOak Women Handbag 371,Handbag,Women,BlueOak,StyleMart,5152.0,1957.76,62.0,Summer,4.0,127
+P0371,BlueOak Women Handbag 371,Handbag,Women,BlueOak,TrendCart,5152.0,4533.76,12.0,Summer,4.0,89
+P0371,BlueOak Women Handbag 371,Handbag,Women,BlueOak,MegaWear,5152.0,3606.4,30.0,Summer,4.0,120
+P0372,BlueOak Women Jeans 372,Jeans,Women,BlueOak,StyleMart,1007.0,312.17,69.0,All Season,4.6,2
+P0372,BlueOak Women Jeans 372,Jeans,Women,BlueOak,FashionHub,1007.0,946.58,6.0,All Season,4.6,71
+P0372,BlueOak Women Jeans 372,Jeans,Women,BlueOak,MegaWear,1007.0,956.65,5.0,All Season,4.6,24
+P0373,TrendStreet Women Top 373,Top,Women,TrendStreet,FashionHub,3802.0,1406.74,63.0,Summer,4.1,110
+P0373,TrendStreet Women Top 373,Top,Women,TrendStreet,TrendCart,3802.0,2281.2,40.0,Summer,4.1,81
+P0373,TrendStreet Women Top 373,Top,Women,TrendStreet,StyleMart,3802.0,1406.74,63.0,Summer,4.1,67
+P0374,BlueOak Men Jeans 374,Jeans,Men,BlueOak,TrendCart,3036.0,1973.4,35.0,Winter,5.0,130
+P0374,BlueOak Men Jeans 374,Jeans,Men,BlueOak,MegaWear,3036.0,1609.08,47.0,Winter,5.0,83
+P0374,BlueOak Men Jeans 374,Jeans,Men,BlueOak,FashionHub,3036.0,2337.72,23.0,Winter,5.0,51
+P0375,NorthPeak Women Top 375,Top,Women,NorthPeak,TrendCart,620.0,384.4,38.0,All Season,3.9,78
+P0375,NorthPeak Women Top 375,Top,Women,NorthPeak,StyleMart,620.0,303.8,51.0,All Season,3.9,91
+P0375,NorthPeak Women Top 375,Top,Women,NorthPeak,MegaWear,620.0,384.4,38.0,All Season,3.9,11
+P0376,NorthPeak Men Sneakers 376,Sneakers,Men,NorthPeak,StyleMart,5849.0,4737.69,19.0,Winter,4.7,46
+P0376,NorthPeak Men Sneakers 376,Sneakers,Men,NorthPeak,TrendCart,5849.0,4913.16,16.0,Winter,4.7,115
+P0376,NorthPeak Men Sneakers 376,Sneakers,Men,NorthPeak,FashionHub,5849.0,1754.7,70.0,Winter,4.7,21
+P0377,ModeLane Men Sneakers 377,Sneakers,Men,ModeLane,StyleMart,1977.0,909.42,54.0,Winter,3.7,23
+P0377,ModeLane Men Sneakers 377,Sneakers,Men,ModeLane,MegaWear,1977.0,1799.07,9.0,Winter,3.7,6
+P0377,ModeLane Men Sneakers 377,Sneakers,Men,ModeLane,FashionHub,1977.0,889.65,55.0,Winter,3.7,94
+P0378,Everyday Co. Women Kurti 378,Kurti,Women,Everyday Co.,MegaWear,4444.0,2044.24,54.0,Winter,4.6,117
+P0378,Everyday Co. Women Kurti 378,Kurti,Women,Everyday Co.,TrendCart,4444.0,3110.8,30.0,Winter,4.6,44
+P0378,Everyday Co. Women Kurti 378,Kurti,Women,Everyday Co.,StyleMart,4444.0,2933.04,34.0,Winter,4.6,121
+P0379,NovaWear Men Jeans 379,Jeans,Men,NovaWear,FashionHub,3029.0,1120.73,63.0,Summer,2.9,46
+P0379,NovaWear Men Jeans 379,Jeans,Men,NovaWear,MegaWear,3029.0,999.57,67.0,Summer,2.9,36
+P0379,NovaWear Men Jeans 379,Jeans,Men,NovaWear,TrendCart,3029.0,2029.43,33.0,Summer,2.9,102
+P0380,UrbanThread Men Jeans 380,Jeans,Men,UrbanThread,TrendCart,3205.0,2531.95,21.0,All Season,4.9,37
+P0380,UrbanThread Men Jeans 380,Jeans,Men,UrbanThread,FashionHub,3205.0,1762.75,45.0,All Season,4.9,30
+P0380,UrbanThread Men Jeans 380,Jeans,Men,UrbanThread,MegaWear,3205.0,2531.95,21.0,All Season,4.9,34
+P0381,CottonCraft Women Top 381,Top,Women,CottonCraft,MegaWear,3297.0,2340.87,29.0,Monsoon,4.8,53
+P0381,CottonCraft Women Top 381,Top,Women,CottonCraft,StyleMart,3297.0,2802.45,15.0,Monsoon,4.8,127
+P0381,CottonCraft Women Top 381,Top,Women,CottonCraft,TrendCart,3297.0,2439.78,26.0,Monsoon,4.8,42
+P0382,NorthPeak Women Handbag 382,Handbag,Women,NorthPeak,FashionHub,1953.0,859.32,56.0,Monsoon,4.6,133
+P0382,NorthPeak Women Handbag 382,Handbag,Women,NorthPeak,MegaWear,1953.0,1601.46,18.0,Monsoon,4.6,101
+P0382,NorthPeak Women Handbag 382,Handbag,Women,NorthPeak,StyleMart,1953.0,683.55,65.0,Monsoon,4.6,97
+P0383,StyleWorks Men Jeans 383,Jeans,Men,StyleWorks,TrendCart,4619.0,4203.29,9.0,All Season,4.1,85
+P0383,StyleWorks Men Jeans 383,Jeans,Men,StyleWorks,StyleMart,4619.0,1893.79,59.0,All Season,4.1,11
+P0383,StyleWorks Men Jeans 383,Jeans,Men,StyleWorks,MegaWear,4619.0,3741.39,19.0,All Season,4.1,39
+P0384,BlueOak Women Handbag 384,Handbag,Women,BlueOak,TrendCart,1947.0,992.97,49.0,Monsoon,4.6,114
+P0384,BlueOak Women Handbag 384,Handbag,Women,BlueOak,FashionHub,1947.0,1499.19,23.0,Monsoon,4.6,52
+P0384,BlueOak Women Handbag 384,Handbag,Women,BlueOak,StyleMart,1947.0,1557.6,20.0,Monsoon,4.6,58
+P0385,NovaWear Men Shirt 385,Shirt,Men,NovaWear,MegaWear,4670.0,3502.5,25.0,Winter,3.3,131
+P0385,NovaWear Men Shirt 385,Shirt,Men,NovaWear,FashionHub,4670.0,4203.0,10.0,Winter,3.3,75
+P0385,NovaWear Men Shirt 385,Shirt,Men,NovaWear,StyleMart,4670.0,3969.5,15.0,Winter,3.3,134
+P0386,Everyday Co. Kids Dress 386,Dress,Kids,Everyday Co.,TrendCart,719.0,503.3,30.0,Summer,4.8,36
+P0386,Everyday Co. Kids Dress 386,Dress,Kids,Everyday Co.,StyleMart,719.0,568.01,21.0,Summer,4.8,63
+P0386,Everyday Co. Kids Dress 386,Dress,Kids,Everyday Co.,FashionHub,719.0,524.87,27.0,Summer,4.8,31
+P0387,CottonCraft Men Sneakers 387,Sneakers,Men,CottonCraft,MegaWear,1000.0,730.0,27.0,Monsoon,3.6,139
+P0387,CottonCraft Men Sneakers 387,Sneakers,Men,CottonCraft,TrendCart,1000.0,430.0,57.0,Monsoon,3.6,118
+P0387,CottonCraft Men Sneakers 387,Sneakers,Men,CottonCraft,StyleMart,1000.0,380.0,62.0,Monsoon,3.6,56
+P0388,NorthPeak Women Top 388,Top,Women,NorthPeak,MegaWear,1956.0,919.32,53.0,All Season,4.4,73
+P0388,NorthPeak Women Top 388,Top,Women,NorthPeak,FashionHub,1956.0,1760.4,10.0,All Season,4.4,27
+P0388,NorthPeak Women Top 388,Top,Women,NorthPeak,TrendCart,1956.0,880.2,55.0,All Season,4.4,14
+P0389,ClassicFit Men Jeans 389,Jeans,Men,ClassicFit,StyleMart,3792.0,3374.88,11.0,Monsoon,3.6,118
+P0389,ClassicFit Men Jeans 389,Jeans,Men,ClassicFit,TrendCart,3792.0,2275.2,40.0,Monsoon,3.6,35
+P0389,ClassicFit Men Jeans 389,Jeans,Men,ClassicFit,FashionHub,3792.0,1744.32,54.0,Monsoon,3.6,149
+P0390,Everyday Co. Men Shirt 390,Shirt,Men,Everyday Co.,MegaWear,664.0,451.52,32.0,Winter,3.7,86
+P0390,Everyday Co. Men Shirt 390,Shirt,Men,Everyday Co.,TrendCart,664.0,199.2,70.0,Winter,3.7,103
+P0390,Everyday Co. Men Shirt 390,Shirt,Men,Everyday Co.,FashionHub,664.0,398.4,40.0,Winter,3.7,9
+P0391,CottonCraft Men Jacket 391,Jacket,Men,CottonCraft,MegaWear,1748.0,786.6,55.0,Monsoon,3.8,144
+P0391,CottonCraft Men Jacket 391,Jacket,Men,CottonCraft,StyleMart,1748.0,524.4,70.0,Monsoon,3.8,87
+P0391,CottonCraft Men Jacket 391,Jacket,Men,CottonCraft,TrendCart,1748.0,804.08,54.0,Monsoon,3.8,134
+P0392,CottonCraft Kids Jacket 392,Jacket,Kids,CottonCraft,TrendCart,4488.0,2603.04,42.0,Winter,4.9,77
+P0392,CottonCraft Kids Jacket 392,Jacket,Kids,CottonCraft,MegaWear,4488.0,2288.88,49.0,Winter,4.9,128
+P0392,CottonCraft Kids Jacket 392,Jacket,Kids,CottonCraft,StyleMart,4488.0,3859.68,14.0,Winter,4.9,65
+P0393,TrendStreet Kids Shoes 393,Shoes,Kids,TrendStreet,StyleMart,5187.0,1763.58,66.0,All Season,3.3,31
+P0393,TrendStreet Kids Shoes 393,Shoes,Kids,TrendStreet,MegaWear,5187.0,1867.32,64.0,All Season,3.3,67
+P0393,TrendStreet Kids Shoes 393,Shoes,Kids,TrendStreet,FashionHub,5187.0,3008.46,42.0,All Season,3.3,99
+P0394,TrendStreet Men Shirt 394,Shirt,Men,TrendStreet,MegaWear,5858.0,3104.74,47.0,Summer,4.4,31
+P0394,TrendStreet Men Shirt 394,Shirt,Men,TrendStreet,FashionHub,5858.0,3807.7,35.0,Summer,4.4,28
+P0394,TrendStreet Men Shirt 394,Shirt,Men,TrendStreet,TrendCart,5858.0,5506.52,6.0,Summer,4.4,129
+P0395,UrbanThread Women Dress 395,Dress,Women,UrbanThread,TrendCart,1024.0,839.68,18.0,Monsoon,3.4,129
+P0395,UrbanThread Women Dress 395,Dress,Women,UrbanThread,MegaWear,1024.0,921.6,10.0,Monsoon,3.4,112
+P0395,UrbanThread Women Dress 395,Dress,Women,UrbanThread,StyleMart,1024.0,634.88,38.0,Monsoon,3.4,114
+P0396,BlueOak Women Jeans 396,Jeans,Women,BlueOak,StyleMart,3000.0,2400.0,20.0,Winter,3.4,24
+P0396,BlueOak Women Jeans 396,Jeans,Women,BlueOak,MegaWear,3000.0,2580.0,14.0,Winter,3.4,149
+P0396,BlueOak Women Jeans 396,Jeans,Women,BlueOak,FashionHub,3000.0,1920.0,36.0,Winter,3.4,49
+P0397,NorthPeak Men Jeans 397,Jeans,Men,NorthPeak,FashionHub,4897.0,2546.44,48.0,Summer,4.5,44
+P0397,NorthPeak Men Jeans 397,Jeans,Men,NorthPeak,StyleMart,4897.0,2644.38,46.0,Summer,4.5,99
+P0397,NorthPeak Men Jeans 397,Jeans,Men,NorthPeak,MegaWear,4897.0,1616.01,67.0,Summer,4.5,55
+P0398,BlueOak Women Handbag 398,Handbag,Women,BlueOak,TrendCart,4978.0,2090.76,58.0,Winter,3.9,114
+P0398,BlueOak Women Handbag 398,Handbag,Women,BlueOak,StyleMart,4978.0,4430.42,11.0,Winter,3.9,145
+P0398,BlueOak Women Handbag 398,Handbag,Women,BlueOak,MegaWear,4978.0,2588.56,48.0,Winter,3.9,12
+P0399,ClassicFit Kids Shorts 399,Shorts,Kids,ClassicFit,StyleMart,2742.0,2385.54,13.0,Summer,4.0,139
+P0399,ClassicFit Kids Shorts 399,Shorts,Kids,ClassicFit,MegaWear,2742.0,1974.24,28.0,Summer,4.0,93
+P0399,ClassicFit Kids Shorts 399,Shorts,Kids,ClassicFit,FashionHub,2742.0,1343.58,51.0,Summer,4.0,2
+P0400,UrbanThread Men Jeans 400,Jeans,Men,UrbanThread,FashionHub,529.0,333.27,37.0,All Season,4.0,117
+P0400,UrbanThread Men Jeans 400,Jeans,Men,UrbanThread,TrendCart,529.0,280.37,47.0,All Season,4.0,62
+P0400,UrbanThread Men Jeans 400,Jeans,Men,UrbanThread,MegaWear,529.0,497.26,6.0,All Season,4.0,41
+P0401,NorthPeak Men Jeans 401,Jeans,Men,NorthPeak,MegaWear,828.0,430.56,48.0,Winter,3.2,119
+P0401,NorthPeak Men Jeans 401,Jeans,Men,NorthPeak,TrendCart,828.0,447.12,46.0,Winter,3.2,93
+P0401,NorthPeak Men Jeans 401,Jeans,Men,NorthPeak,FashionHub,828.0,281.52,66.0,Winter,3.2,38
+P0402,NovaWear Women Kurti 402,Kurti,Women,NovaWear,MegaWear,1169.0,350.7,70.0,All Season,2.9,64
+P0402,NovaWear Women Kurti 402,Kurti,Women,NovaWear,TrendCart,1169.0,1052.1,10.0,All Season,2.9,42
+P0402,NovaWear Women Kurti 402,Kurti,Women,NovaWear,StyleMart,1169.0,1005.34,14.0,All Season,2.9,103
+P0403,TrendStreet Kids Shoes 403,Shoes,Kids,TrendStreet,FashionHub,2735.0,1641.0,40.0,Monsoon,4.0,43
+P0403,TrendStreet Kids Shoes 403,Shoes,Kids,TrendStreet,StyleMart,2735.0,2133.3,22.0,Monsoon,4.0,19
+P0403,TrendStreet Kids Shoes 403,Shoes,Kids,TrendStreet,MegaWear,2735.0,2023.9,26.0,Monsoon,4.0,121
+P0404,BlueOak Women Handbag 404,Handbag,Women,BlueOak,MegaWear,3064.0,2757.6,10.0,Winter,3.7,66
+P0404,BlueOak Women Handbag 404,Handbag,Women,BlueOak,TrendCart,3064.0,1470.72,52.0,Winter,3.7,103
+P0404,BlueOak Women Handbag 404,Handbag,Women,BlueOak,StyleMart,3064.0,919.2,70.0,Winter,3.7,6
+P0405,NorthPeak Women Jeans 405,Jeans,Women,NorthPeak,FashionHub,2398.0,767.36,68.0,Monsoon,4.2,134
+P0405,NorthPeak Women Jeans 405,Jeans,Women,NorthPeak,StyleMart,2398.0,1486.76,38.0,Monsoon,4.2,56
+P0405,NorthPeak Women Jeans 405,Jeans,Women,NorthPeak,MegaWear,2398.0,1127.06,53.0,Monsoon,4.2,96
+P0406,UrbanThread Men Jacket 406,Jacket,Men,UrbanThread,MegaWear,1985.0,1310.1,34.0,Monsoon,3.4,91
+P0406,UrbanThread Men Jacket 406,Jacket,Men,UrbanThread,FashionHub,1985.0,1548.3,22.0,Monsoon,3.4,33
+P0406,UrbanThread Men Jacket 406,Jacket,Men,UrbanThread,StyleMart,1985.0,1389.5,30.0,Monsoon,3.4,121
+P0407,TrendStreet Women Kurti 407,Kurti,Women,TrendStreet,FashionHub,2831.0,2066.63,27.0,Summer,3.8,33
+P0407,TrendStreet Women Kurti 407,Kurti,Women,TrendStreet,StyleMart,2831.0,934.23,67.0,Summer,3.8,83
+P0407,TrendStreet Women Kurti 407,Kurti,Women,TrendStreet,TrendCart,2831.0,2094.94,26.0,Summer,3.8,41
+P0408,StyleWorks Men Shirt 408,Shirt,Men,StyleWorks,MegaWear,3871.0,1625.82,58.0,Monsoon,3.6,18
+P0408,StyleWorks Men Shirt 408,Shirt,Men,StyleWorks,TrendCart,3871.0,2206.47,43.0,Monsoon,3.6,150
+P0408,StyleWorks Men Shirt 408,Shirt,Men,StyleWorks,FashionHub,3871.0,2051.63,47.0,Monsoon,3.6,62
+P0409,ClassicFit Men T-Shirt 409,T-Shirt,Men,ClassicFit,MegaWear,1203.0,577.44,52.0,Summer,3.7,132
+P0409,ClassicFit Men T-Shirt 409,T-Shirt,Men,ClassicFit,FashionHub,1203.0,781.95,35.0,Summer,3.7,42
+P0409,ClassicFit Men T-Shirt 409,T-Shirt,Men,ClassicFit,TrendCart,1203.0,372.93,69.0,Summer,3.7,34
+P0410,UrbanThread Kids T-Shirt 410,T-Shirt,Kids,UrbanThread,StyleMart,5155.0,3299.2,36.0,All Season,3.4,77
+P0410,UrbanThread Kids T-Shirt 410,T-Shirt,Kids,UrbanThread,MegaWear,5155.0,2474.4,52.0,All Season,3.4,78
+P0410,UrbanThread Kids T-Shirt 410,T-Shirt,Kids,UrbanThread,FashionHub,5155.0,2062.0,60.0,All Season,3.4,139
+P0411,CottonCraft Women Kurti 411,Kurti,Women,CottonCraft,TrendCart,612.0,257.04,58.0,Winter,3.1,114
+P0411,CottonCraft Women Kurti 411,Kurti,Women,CottonCraft,FashionHub,612.0,299.88,51.0,Winter,3.1,35
+P0411,CottonCraft Women Kurti 411,Kurti,Women,CottonCraft,StyleMart,612.0,367.2,40.0,Winter,3.1,15
+P0412,UrbanThread Women Top 412,Top,Women,UrbanThread,TrendCart,4951.0,4653.94,6.0,Winter,4.0,71
+P0412,UrbanThread Women Top 412,Top,Women,UrbanThread,MegaWear,4951.0,2079.42,58.0,Winter,4.0,130
+P0412,UrbanThread Women Top 412,Top,Women,UrbanThread,StyleMart,4951.0,3812.27,23.0,Winter,4.0,58
+P0413,CottonCraft Women Dress 413,Dress,Women,CottonCraft,TrendCart,2661.0,2155.41,19.0,Monsoon,4.0,130
+P0413,CottonCraft Women Dress 413,Dress,Women,CottonCraft,FashionHub,2661.0,1011.18,62.0,Monsoon,4.0,26
+P0413,CottonCraft Women Dress 413,Dress,Women,CottonCraft,StyleMart,2661.0,1942.53,27.0,Monsoon,4.0,41
+P0414,CottonCraft Men Sneakers 414,Sneakers,Men,CottonCraft,TrendCart,3535.0,1838.2,48.0,Summer,4.6,80
+P0414,CottonCraft Men Sneakers 414,Sneakers,Men,CottonCraft,FashionHub,3535.0,1520.05,57.0,Summer,4.6,88
+P0414,CottonCraft Men Sneakers 414,Sneakers,Men,CottonCraft,StyleMart,3535.0,2828.0,20.0,Summer,4.6,77
+P0415,ModeLane Men Jacket 415,Jacket,Men,ModeLane,FashionHub,788.0,701.32,11.0,Winter,3.6,54
+P0415,ModeLane Men Jacket 415,Jacket,Men,ModeLane,TrendCart,788.0,717.08,9.0,Winter,3.6,140
+P0415,ModeLane Men Jacket 415,Jacket,Men,ModeLane,StyleMart,788.0,654.04,17.0,Winter,3.6,123
+P0416,NovaWear Women Dress 416,Dress,Women,NovaWear,StyleMart,1394.0,543.66,61.0,Summer,3.3,44
+P0416,NovaWear Women Dress 416,Dress,Women,NovaWear,MegaWear,1394.0,1226.72,12.0,Summer,3.3,64
+P0416,NovaWear Women Dress 416,Dress,Women,NovaWear,FashionHub,1394.0,1017.62,27.0,Summer,3.3,144
+P0417,TrendStreet Kids Shoes 417,Shoes,Kids,TrendStreet,FashionHub,1025.0,912.25,11.0,Summer,4.1,8
+P0417,TrendStreet Kids Shoes 417,Shoes,Kids,TrendStreet,MegaWear,1025.0,707.25,31.0,Summer,4.1,51
+P0417,TrendStreet Kids Shoes 417,Shoes,Kids,TrendStreet,TrendCart,1025.0,768.75,25.0,Summer,4.1,79
+P0418,ClassicFit Women Dress 418,Dress,Women,ClassicFit,TrendCart,1932.0,1603.56,17.0,All Season,3.0,65
+P0418,ClassicFit Women Dress 418,Dress,Women,ClassicFit,FashionHub,1932.0,1758.12,9.0,All Season,3.0,21
+P0418,ClassicFit Women Dress 418,Dress,Women,ClassicFit,StyleMart,1932.0,1043.28,46.0,All Season,3.0,144
+P0419,Everyday Co. Men Sneakers 419,Sneakers,Men,Everyday Co.,TrendCart,4413.0,3795.18,14.0,Summer,3.0,103
+P0419,Everyday Co. Men Sneakers 419,Sneakers,Men,Everyday Co.,FashionHub,4413.0,2780.19,37.0,Summer,3.0,146
+P0419,Everyday Co. Men Sneakers 419,Sneakers,Men,Everyday Co.,StyleMart,4413.0,2294.76,48.0,Summer,3.0,56
+P0420,UrbanThread Women Dress 420,Dress,Women,UrbanThread,TrendCart,3653.0,3178.11,13.0,Summer,3.6,70
+P0420,UrbanThread Women Dress 420,Dress,Women,UrbanThread,FashionHub,3653.0,3324.23,9.0,Summer,3.6,149
+P0420,UrbanThread Women Dress 420,Dress,Women,UrbanThread,MegaWear,3653.0,2337.92,36.0,Summer,3.6,150
+P0421,ModeLane Kids Dress 421,Dress,Kids,ModeLane,TrendCart,4430.0,3942.7,11.0,Summer,3.5,127
+P0421,ModeLane Kids Dress 421,Dress,Kids,ModeLane,MegaWear,4430.0,2923.8,34.0,Summer,3.5,108
+P0421,ModeLane Kids Dress 421,Dress,Kids,ModeLane,FashionHub,4430.0,3233.9,27.0,Summer,3.5,19
+P0422,NorthPeak Women Dress 422,Dress,Women,NorthPeak,MegaWear,2398.0,2182.18,9.0,All Season,3.3,74
+P0422,NorthPeak Women Dress 422,Dress,Women,NorthPeak,StyleMart,2398.0,1031.14,57.0,All Season,3.3,23
+P0422,NorthPeak Women Dress 422,Dress,Women,NorthPeak,FashionHub,2398.0,1654.62,31.0,All Season,3.3,24
+P0423,NorthPeak Women Top 423,Top,Women,NorthPeak,TrendCart,5974.0,3524.66,41.0,Summer,4.8,97
+P0423,NorthPeak Women Top 423,Top,Women,NorthPeak,StyleMart,5974.0,4719.46,21.0,Summer,4.8,122
+P0423,NorthPeak Women Top 423,Top,Women,NorthPeak,FashionHub,5974.0,3942.84,34.0,Summer,4.8,145
+P0424,NovaWear Women Dress 424,Dress,Women,NovaWear,FashionHub,1640.0,1295.6,21.0,All Season,3.5,142
+P0424,NovaWear Women Dress 424,Dress,Women,NovaWear,StyleMart,1640.0,1098.8,33.0,All Season,3.5,98
+P0424,NovaWear Women Dress 424,Dress,Women,NovaWear,TrendCart,1640.0,803.6,51.0,All Season,3.5,100
+P0425,ClassicFit Women Kurti 425,Kurti,Women,ClassicFit,StyleMart,2581.0,2245.47,13.0,Monsoon,3.6,9
+P0425,ClassicFit Women Kurti 425,Kurti,Women,ClassicFit,FashionHub,2581.0,1806.7,30.0,Monsoon,3.6,99
+P0425,ClassicFit Women Kurti 425,Kurti,Women,ClassicFit,MegaWear,2581.0,1935.75,25.0,Monsoon,3.6,123
+P0426,UrbanThread Men Sneakers 426,Sneakers,Men,UrbanThread,FashionHub,4999.0,2299.54,54.0,All Season,4.5,72
+P0426,UrbanThread Men Sneakers 426,Sneakers,Men,UrbanThread,MegaWear,4999.0,3049.39,39.0,All Season,4.5,39
+P0426,UrbanThread Men Sneakers 426,Sneakers,Men,UrbanThread,TrendCart,4999.0,2599.48,48.0,All Season,4.5,36
+P0427,CottonCraft Men Jeans 427,Jeans,Men,CottonCraft,TrendCart,863.0,569.58,34.0,Monsoon,4.9,98
+P0427,CottonCraft Men Jeans 427,Jeans,Men,CottonCraft,FashionHub,863.0,353.83,59.0,Monsoon,4.9,47
+P0427,CottonCraft Men Jeans 427,Jeans,Men,CottonCraft,MegaWear,863.0,336.57,61.0,Monsoon,4.9,27
+P0428,StyleWorks Kids Shorts 428,Shorts,Kids,StyleWorks,MegaWear,2611.0,1723.26,34.0,Winter,4.9,88
+P0428,StyleWorks Kids Shorts 428,Shorts,Kids,StyleWorks,StyleMart,2611.0,2141.02,18.0,Winter,4.9,17
+P0428,StyleWorks Kids Shorts 428,Shorts,Kids,StyleWorks,TrendCart,2611.0,2271.57,13.0,Winter,4.9,119
+P0429,BlueOak Men Jacket 429,Jacket,Men,BlueOak,StyleMart,4971.0,3380.28,32.0,All Season,3.2,150
+P0429,BlueOak Men Jacket 429,Jacket,Men,BlueOak,TrendCart,4971.0,4175.64,16.0,All Season,3.2,14
+P0429,BlueOak Men Jacket 429,Jacket,Men,BlueOak,MegaWear,4971.0,4672.74,6.0,All Season,3.2,122
+P0430,ModeLane Women Jeans 430,Jeans,Women,ModeLane,StyleMart,3613.0,2745.88,24.0,Summer,3.8,110
+P0430,ModeLane Women Jeans 430,Jeans,Women,ModeLane,FashionHub,3613.0,3179.44,12.0,Summer,3.8,46
+P0430,ModeLane Women Jeans 430,Jeans,Women,ModeLane,MegaWear,3613.0,2348.45,35.0,Summer,3.8,81
+P0431,Everyday Co. Kids Shorts 431,Shorts,Kids,Everyday Co.,TrendCart,524.0,235.8,55.0,Monsoon,3.0,86
+P0431,Everyday Co. Kids Shorts 431,Shorts,Kids,Everyday Co.,FashionHub,524.0,209.6,60.0,Monsoon,3.0,65
+P0431,Everyday Co. Kids Shorts 431,Shorts,Kids,Everyday Co.,StyleMart,524.0,434.92,17.0,Monsoon,3.0,22
+P0432,NorthPeak Men Jeans 432,Jeans,Men,NorthPeak,TrendCart,3709.0,2114.13,43.0,Summer,4.3,99
+P0432,NorthPeak Men Jeans 432,Jeans,Men,NorthPeak,StyleMart,3709.0,2485.03,33.0,Summer,4.3,84
+P0432,NorthPeak Men Jeans 432,Jeans,Men,NorthPeak,MegaWear,3709.0,2373.76,36.0,Summer,4.3,46
+P0433,UrbanThread Kids Shoes 433,Shoes,Kids,UrbanThread,TrendCart,5786.0,4281.64,26.0,Monsoon,4.4,93
+P0433,UrbanThread Kids Shoes 433,Shoes,Kids,UrbanThread,StyleMart,5786.0,2372.26,59.0,Monsoon,4.4,134
+P0433,UrbanThread Kids Shoes 433,Shoes,Kids,UrbanThread,MegaWear,5786.0,2603.7,55.0,Monsoon,4.4,92
+P0434,CottonCraft Women Jeans 434,Jeans,Women,CottonCraft,TrendCart,1899.0,930.51,51.0,All Season,4.7,143
+P0434,CottonCraft Women Jeans 434,Jeans,Women,CottonCraft,StyleMart,1899.0,1120.41,41.0,All Season,4.7,120
+P0434,CottonCraft Women Jeans 434,Jeans,Women,CottonCraft,MegaWear,1899.0,1063.44,44.0,All Season,4.7,133
+P0435,ClassicFit Women Jeans 435,Jeans,Women,ClassicFit,StyleMart,3823.0,1376.28,64.0,Summer,3.9,96
+P0435,ClassicFit Women Jeans 435,Jeans,Women,ClassicFit,MegaWear,3823.0,1796.81,53.0,Summer,3.9,118
+P0435,ClassicFit Women Jeans 435,Jeans,Women,ClassicFit,TrendCart,3823.0,2064.42,46.0,Summer,3.9,7
+P0436,StyleWorks Women Jeans 436,Jeans,Women,StyleWorks,FashionHub,3251.0,2730.84,16.0,Winter,3.9,120
+P0436,StyleWorks Women Jeans 436,Jeans,Women,StyleWorks,MegaWear,3251.0,1755.54,46.0,Winter,3.9,58
+P0436,StyleWorks Women Jeans 436,Jeans,Women,StyleWorks,TrendCart,3251.0,3088.45,5.0,Winter,3.9,79
+P0437,CottonCraft Men T-Shirt 437,T-Shirt,Men,CottonCraft,FashionHub,3263.0,2186.21,33.0,Winter,3.4,11
+P0437,CottonCraft Men T-Shirt 437,T-Shirt,Men,CottonCraft,MegaWear,3263.0,2218.84,32.0,Winter,3.4,148
+P0437,CottonCraft Men T-Shirt 437,T-Shirt,Men,CottonCraft,TrendCart,3263.0,2577.77,21.0,Winter,3.4,74
+P0438,ModeLane Women Jeans 438,Jeans,Women,ModeLane,MegaWear,3053.0,1557.03,49.0,Monsoon,2.8,68
+P0438,ModeLane Women Jeans 438,Jeans,Women,ModeLane,TrendCart,3053.0,2442.4,20.0,Monsoon,2.8,31
+P0438,ModeLane Women Jeans 438,Jeans,Women,ModeLane,StyleMart,3053.0,1587.56,48.0,Monsoon,2.8,79
+P0439,NovaWear Men Shirt 439,Shirt,Men,NovaWear,TrendCart,2171.0,1497.99,31.0,Winter,4.2,60
+P0439,NovaWear Men Shirt 439,Shirt,Men,NovaWear,MegaWear,2171.0,1302.6,40.0,Winter,4.2,96
+P0439,NovaWear Men Shirt 439,Shirt,Men,NovaWear,FashionHub,2171.0,1411.15,35.0,Winter,4.2,133
+P0440,CottonCraft Women Handbag 440,Handbag,Women,CottonCraft,FashionHub,5974.0,3524.66,41.0,Winter,4.5,148
+P0440,CottonCraft Women Handbag 440,Handbag,Women,CottonCraft,TrendCart,5974.0,2031.16,66.0,Winter,4.5,98
+P0440,CottonCraft Women Handbag 440,Handbag,Women,CottonCraft,MegaWear,5974.0,3046.74,49.0,Winter,4.5,135
+P0441,StyleWorks Women Kurti 441,Kurti,Women,StyleWorks,FashionHub,5334.0,4747.26,11.0,Monsoon,3.9,138
+P0441,StyleWorks Women Kurti 441,Kurti,Women,StyleWorks,MegaWear,5334.0,4640.58,13.0,Monsoon,3.9,25
+P0441,StyleWorks Women Kurti 441,Kurti,Women,StyleWorks,TrendCart,5334.0,4853.94,9.0,Monsoon,3.9,143
+P0442,ModeLane Men Shirt 442,Shirt,Men,ModeLane,StyleMart,4451.0,1513.34,66.0,All Season,4.6,17
+P0442,ModeLane Men Shirt 442,Shirt,Men,ModeLane,MegaWear,4451.0,3961.39,11.0,All Season,4.6,133
+P0442,ModeLane Men Shirt 442,Shirt,Men,ModeLane,TrendCart,4451.0,2270.01,49.0,All Season,4.6,26
+P0443,NorthPeak Men Jacket 443,Jacket,Men,NorthPeak,FashionHub,794.0,365.24,54.0,All Season,3.0,34
+P0443,NorthPeak Men Jacket 443,Jacket,Men,NorthPeak,StyleMart,794.0,659.02,17.0,All Season,3.0,102
+P0443,NorthPeak Men Jacket 443,Jacket,Men,NorthPeak,TrendCart,794.0,722.54,9.0,All Season,3.0,81
+P0444,TrendStreet Men Shirt 444,Shirt,Men,TrendStreet,FashionHub,4314.0,3882.6,10.0,Summer,3.8,28
+P0444,TrendStreet Men Shirt 444,Shirt,Men,TrendStreet,TrendCart,4314.0,3882.6,10.0,Summer,3.8,102
+P0444,TrendStreet Men Shirt 444,Shirt,Men,TrendStreet,MegaWear,4314.0,3149.22,27.0,Summer,3.8,10
+P0445,BlueOak Kids Shorts 445,Shorts,Kids,BlueOak,TrendCart,3022.0,2447.82,19.0,Summer,2.8,85
+P0445,BlueOak Kids Shorts 445,Shorts,Kids,BlueOak,MegaWear,3022.0,1148.36,62.0,Summer,2.8,107
+P0445,BlueOak Kids Shorts 445,Shorts,Kids,BlueOak,StyleMart,3022.0,1692.32,44.0,Summer,2.8,134
+P0446,ModeLane Women Dress 446,Dress,Women,ModeLane,StyleMart,1831.0,897.19,51.0,Monsoon,2.9,10
+P0446,ModeLane Women Dress 446,Dress,Women,ModeLane,TrendCart,1831.0,1080.29,41.0,Monsoon,2.9,25
+P0446,ModeLane Women Dress 446,Dress,Women,ModeLane,MegaWear,1831.0,1153.53,37.0,Monsoon,2.9,58
+P0447,Everyday Co. Kids Dress 447,Dress,Kids,Everyday Co.,FashionHub,3905.0,2421.1,38.0,Monsoon,4.5,79
+P0447,Everyday Co. Kids Dress 447,Dress,Kids,Everyday Co.,StyleMart,3905.0,1874.4,52.0,Monsoon,4.5,63
+P0447,Everyday Co. Kids Dress 447,Dress,Kids,Everyday Co.,MegaWear,3905.0,3045.9,22.0,Monsoon,4.5,69
+P0448,ClassicFit Men Sneakers 448,Sneakers,Men,ClassicFit,FashionHub,1495.0,971.75,35.0,Monsoon,3.5,80
+P0448,ClassicFit Men Sneakers 448,Sneakers,Men,ClassicFit,TrendCart,1495.0,1405.3,6.0,Monsoon,3.5,127
+P0448,ClassicFit Men Sneakers 448,Sneakers,Men,ClassicFit,StyleMart,1495.0,762.45,49.0,Monsoon,3.5,10
+P0449,ModeLane Men Shirt 449,Shirt,Men,ModeLane,MegaWear,3210.0,2471.7,23.0,All Season,3.4,77
+P0449,ModeLane Men Shirt 449,Shirt,Men,ModeLane,StyleMart,3210.0,1348.2,58.0,All Season,3.4,140
+P0449,ModeLane Men Shirt 449,Shirt,Men,ModeLane,TrendCart,3210.0,1605.0,50.0,All Season,3.4,106
+P0450,ModeLane Women Jeans 450,Jeans,Women,ModeLane,TrendCart,4965.0,4319.55,13.0,Monsoon,4.5,121
+P0450,ModeLane Women Jeans 450,Jeans,Women,ModeLane,StyleMart,4965.0,2432.85,51.0,Monsoon,4.5,130
+P0450,ModeLane Women Jeans 450,Jeans,Women,ModeLane,MegaWear,4965.0,4418.85,11.0,Monsoon,4.5,31
